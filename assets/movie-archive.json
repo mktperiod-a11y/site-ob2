@@ -3,6 +3,50 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20265146",
+      "title": "옵세션",
+      "titleEn": "Obsession",
+      "titleOriginal": "",
+      "openedAt": "2026-09-02",
+      "audienceAcc": 959153,
+      "genres": [
+        "공포(호러)"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20260902",
+      "lastSeenAt": "20261013",
+      "days": 41,
+      "bestRank": 2,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 108,
+      "directors": [
+        "커리 바커"
+      ],
+      "cast": [
+        "마이클 존스턴",
+        "인디 네버레티",
+        "쿠퍼 톰린슨",
+        "메간 롤리스"
+      ],
+      "producers": [],
+      "distributors": [
+        "유니버설픽쳐스인터내셔널 코리아(유)"
+      ],
+      "rating": "청소년관람불가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20265146.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "‘니키’를 짝사랑하던 ‘베어’는 골동품 상점에서 구입한 ‘원 위시 윌로우’에 ‘니키’가 자신을 가장 사랑하게 해달라고 소원을 빈다. 그날 밤, 두 사람은 연인이 되지만 벗어날 수 없는 끔찍한 일과 마주하게 되는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1339713,
+      "score": 8.2,
+      "scoreBy": "TMDB",
+      "voteCount": 5771,
+      "showing": false
+    },
+    {
       "movieCd": "20266850",
       "title": "극장판 래브라도: 망고축제를 지켜라",
       "titleEn": "Sheriff Labrador: Save the Mango Festival",
