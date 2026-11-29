@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-11-28",
-  "latestDt": "20261128",
+  "updatedAt": "2026-11-29",
+  "latestDt": "20261129",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3142609,
+      "audienceAcc": 3169493,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261128",
-      "days": 63,
+      "lastSeenAt": "20261129",
+      "days": 64,
       "bestRank": 1,
-      "rank": 4,
-      "audienceDay": 26146,
+      "rank": 3,
+      "audienceDay": 26886,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -58,18 +58,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 717139,
+      "audienceAcc": 802915,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261128",
-      "days": 12,
+      "lastSeenAt": "20261129",
+      "days": 13,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 93460,
+      "audienceDay": 85765,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -108,18 +108,18 @@
       "titleEn": "Fall 2: Deadpoint",
       "titleOriginal": "",
       "openedAt": "2026-11-11",
-      "audienceAcc": 269948,
+      "audienceAcc": 276693,
       "genres": [
         "스릴러",
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261111",
-      "lastSeenAt": "20261128",
-      "days": 18,
+      "lastSeenAt": "20261129",
+      "days": 19,
       "bestRank": 1,
-      "rank": 7,
-      "audienceDay": 7748,
+      "rank": 6,
+      "audienceDay": 6742,
       "runtime": 98,
       "directors": [
         "마이클 스피어리그",
@@ -155,17 +155,17 @@
       "titleEn": "Tristes Tropiques",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 108048,
+      "audienceAcc": 133547,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261128",
-      "days": 4,
+      "lastSeenAt": "20261129",
+      "days": 5,
       "bestRank": 2,
-      "rank": 3,
-      "audienceDay": 32487,
+      "rank": 4,
+      "audienceDay": 25484,
       "runtime": 107,
       "directors": [
         "박훈정"
@@ -204,17 +204,17 @@
       "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 87309,
+      "audienceAcc": 93331,
       "genres": [
         "공연"
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261128",
-      "days": 11,
+      "lastSeenAt": "20261129",
+      "days": 12,
       "bestRank": 2,
-      "rank": 6,
-      "audienceDay": 7937,
+      "rank": 7,
+      "audienceDay": 6022,
       "runtime": 144,
       "directors": [
         "오윤동",
@@ -250,7 +250,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 142045,
+      "audienceAcc": 153641,
       "genres": [
         "액션",
         "스릴러",
@@ -258,11 +258,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261128",
-      "days": 11,
+      "lastSeenAt": "20261129",
+      "days": 12,
       "bestRank": 2,
       "rank": 5,
-      "audienceDay": 14207,
+      "audienceDay": 11595,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -301,17 +301,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 108457,
+      "audienceAcc": 162533,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261128",
-      "days": 4,
+      "lastSeenAt": "20261129",
+      "days": 5,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 55655,
+      "audienceDay": 54069,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -345,17 +345,17 @@
       "titleEn": "Focker In-Law",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 20780,
+      "audienceAcc": 24122,
       "genres": [
         "코미디"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261128",
-      "days": 4,
+      "lastSeenAt": "20261129",
+      "days": 5,
       "bestRank": 6,
-      "rank": 9,
-      "audienceDay": 3917,
+      "rank": 10,
+      "audienceDay": 3341,
       "runtime": 105,
       "directors": [
         "존 햄버그"
@@ -389,18 +389,18 @@
       "titleEn": "Attack on Titan: The Wings of Freedom",
       "titleOriginal": "進撃の巨人 後編～自由の翼～",
       "openedAt": "2015-12-10",
-      "audienceAcc": 21583,
+      "audienceAcc": 25162,
       "genres": [
         "애니메이션",
         "판타지"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261128",
-      "days": 4,
+      "lastSeenAt": "20261129",
+      "days": 5,
       "bestRank": 7,
-      "rank": 8,
-      "audienceDay": 4556,
+      "rank": 9,
+      "audienceDay": 3579,
       "runtime": 120,
       "directors": [
         "아라키 테츠로"
@@ -432,67 +432,22 @@
       "showing": true
     },
     {
-      "movieCd": "20268441",
-      "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
-      "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
-      "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
-      "openedAt": "2026-12-03",
-      "audienceAcc": 3769,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261128",
-      "lastSeenAt": "20261128",
-      "days": 1,
-      "bestRank": 10,
-      "rank": 10,
-      "audienceDay": 3769,
-      "runtime": 100,
-      "directors": [
-        "와타나베 마사키"
-      ],
-      "cast": [
-        "박영남",
-        "소연",
-        "김환진",
-        "여민정",
-        "김기흥"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)씨제이이엔엠"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "showing": true,
-      "synopsis": "전국 각지에서 기묘한 현상이 목격되며 세상이 떠들썩한 가운데, 방학을 맞은 짱구 가족은 아빠의 고향, 친할아버지 집으로 휴가를 떠난다. 그런데 시골집에서의 둘째 날 아침, 집안 곳곳에서 수상한 초대장이 발견된다. ‘여름방학 마을에서는 초코비 무한 리필, 수박 공짜’ 초코비 무한 리필에 대흥분한 짱구는 엄마, 아빠, 짱아, 흰둥이와 함께 깊은 산속의 여름방학 마을을 찾아간다. 하지만 이곳은 인간의 출입이 금지된 ‘요괴 나라’로 통하는 입구! 치안 유지대 가파라파에게 인간이라는 사실을 들킨 엄마 봉미선과 아빠 신영식은 엉덩이 구슬을 뺏겨 요괴가 되어버린다. 그리고 짱구와 짱아마저 요괴가 될 위기에 놓이는데! 요괴로 변해 인간의 기억을 서서히 잃어가는 엄마, 아빠! 짱구는 엄마, 아빠의 엉덩이 구슬을 되찾고 무사히 집으로 돌아갈 수 있을까?!",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1598766,
-      "score": 10,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
-      "poster": "assets/posters/20268441.webp",
-      "posterCredit": "TMDB"
-    },
-    {
       "movieCd": "20050082",
       "title": "이터널 선샤인",
       "titleEn": "Eternal Sunshine",
       "titleOriginal": "Eternal Sunshine Of The Spotless Mind",
       "openedAt": "2005-11-10",
-      "audienceAcc": 606327,
+      "audienceAcc": 614784,
       "genres": [
         "멜로/로맨스"
       ],
       "type": "영화",
       "firstSeenAt": "20261127",
-      "lastSeenAt": "20261127",
-      "days": 1,
-      "bestRank": 9,
-      "rank": null,
-      "audienceDay": null,
+      "lastSeenAt": "20261129",
+      "days": 2,
+      "bestRank": 8,
+      "rank": 8,
+      "audienceDay": 5126,
       "runtime": 107,
       "directors": [
         "미셸 공드리"
@@ -523,6 +478,51 @@
       "score": 8.1,
       "scoreBy": "TMDB",
       "voteCount": 17040,
+      "showing": true
+    },
+    {
+      "movieCd": "20268441",
+      "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+      "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
+      "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
+      "openedAt": "2026-12-03",
+      "audienceAcc": 3769,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261128",
+      "lastSeenAt": "20261128",
+      "days": 1,
+      "bestRank": 10,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 100,
+      "directors": [
+        "와타나베 마사키"
+      ],
+      "cast": [
+        "박영남",
+        "소연",
+        "김환진",
+        "여민정",
+        "김기흥"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)씨제이이엔엠"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20268441.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "전국 각지에서 기묘한 현상이 목격되며 세상이 떠들썩한 가운데, 방학을 맞은 짱구 가족은 아빠의 고향, 친할아버지 집으로 휴가를 떠난다. 그런데 시골집에서의 둘째 날 아침, 집안 곳곳에서 수상한 초대장이 발견된다. ‘여름방학 마을에서는 초코비 무한 리필, 수박 공짜’ 초코비 무한 리필에 대흥분한 짱구는 엄마, 아빠, 짱아, 흰둥이와 함께 깊은 산속의 여름방학 마을을 찾아간다. 하지만 이곳은 인간의 출입이 금지된 ‘요괴 나라’로 통하는 입구! 치안 유지대 가파라파에게 인간이라는 사실을 들킨 엄마 봉미선과 아빠 신영식은 엉덩이 구슬을 뺏겨 요괴가 되어버린다. 그리고 짱구와 짱아마저 요괴가 될 위기에 놓이는데! 요괴로 변해 인간의 기억을 서서히 잃어가는 엄마, 아빠! 짱구는 엄마, 아빠의 엉덩이 구슬을 되찾고 무사히 집으로 돌아갈 수 있을까?!",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1598766,
+      "score": 10,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
       "showing": false
     },
     {
