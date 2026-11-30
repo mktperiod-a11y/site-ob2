@@ -8,6 +8,7 @@ const BLOCKED = [
   ["애플파일", "applefile"],
   ["스마트파일", "smartfile"],
   ["피디팝", "pdpop"],
+  ["꿀파일", "ggulfile"],
 ];
 const SKIP = new Set(["scripts/check-blocked.mjs", "CLAUDE.md"]);
 const TEXT = /\.(html|js|mjs|json|txt|xml|css|svg|yml|md)$/;
