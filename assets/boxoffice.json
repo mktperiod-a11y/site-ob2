@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-11-29",
-  "latestDt": "20261129",
+  "updatedAt": "2026-11-30",
+  "latestDt": "20261130",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3169493,
+      "audienceAcc": 3173941,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261129",
-      "days": 64,
+      "lastSeenAt": "20261130",
+      "days": 65,
       "bestRank": 1,
-      "rank": 3,
-      "audienceDay": 26886,
+      "rank": 5,
+      "audienceDay": 4455,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -58,18 +58,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 802915,
+      "audienceAcc": 839092,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261129",
-      "days": 13,
+      "lastSeenAt": "20261130",
+      "days": 14,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 85765,
+      "audienceDay": 36179,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -108,18 +108,18 @@
       "titleEn": "Fall 2: Deadpoint",
       "titleOriginal": "",
       "openedAt": "2026-11-11",
-      "audienceAcc": 276693,
+      "audienceAcc": 279586,
       "genres": [
         "스릴러",
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261111",
-      "lastSeenAt": "20261129",
-      "days": 19,
+      "lastSeenAt": "20261130",
+      "days": 20,
       "bestRank": 1,
       "rank": 6,
-      "audienceDay": 6742,
+      "audienceDay": 2893,
       "runtime": 98,
       "directors": [
         "마이클 스피어리그",
@@ -155,17 +155,17 @@
       "titleEn": "Tristes Tropiques",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 133547,
+      "audienceAcc": 144280,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261129",
-      "days": 5,
+      "lastSeenAt": "20261130",
+      "days": 6,
       "bestRank": 2,
-      "rank": 4,
-      "audienceDay": 25484,
+      "rank": 2,
+      "audienceDay": 10730,
       "runtime": 107,
       "directors": [
         "박훈정"
@@ -204,17 +204,17 @@
       "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 93331,
+      "audienceAcc": 95639,
       "genres": [
         "공연"
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261129",
-      "days": 12,
+      "lastSeenAt": "20261130",
+      "days": 13,
       "bestRank": 2,
       "rank": 7,
-      "audienceDay": 6022,
+      "audienceDay": 2308,
       "runtime": 144,
       "directors": [
         "오윤동",
@@ -250,7 +250,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 153641,
+      "audienceAcc": 158327,
       "genres": [
         "액션",
         "스릴러",
@@ -258,11 +258,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261129",
-      "days": 12,
+      "lastSeenAt": "20261130",
+      "days": 13,
       "bestRank": 2,
-      "rank": 5,
-      "audienceDay": 11595,
+      "rank": 4,
+      "audienceDay": 4683,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -301,17 +301,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 162533,
+      "audienceAcc": 170778,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261129",
-      "days": 5,
+      "lastSeenAt": "20261130",
+      "days": 6,
       "bestRank": 2,
-      "rank": 2,
-      "audienceDay": 54069,
+      "rank": 3,
+      "audienceDay": 8219,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -340,22 +340,69 @@
       "showing": true
     },
     {
+      "movieCd": "20167904",
+      "title": "라라랜드",
+      "titleEn": "LA LA LAND",
+      "titleOriginal": "",
+      "openedAt": "2016-12-07",
+      "audienceAcc": 3924884,
+      "genres": [
+        "드라마",
+        "뮤지컬",
+        "멜로/로맨스"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261111",
+      "lastSeenAt": "20261130",
+      "days": 15,
+      "bestRank": 3,
+      "rank": 10,
+      "audienceDay": 1590,
+      "runtime": 127,
+      "directors": [
+        "데이미언 셔젤"
+      ],
+      "cast": [
+        "엠마 스톤",
+        "라이언 고슬링",
+        "핀 위트록",
+        "J.K. 시몬스",
+        "로즈마리 드윗"
+      ],
+      "producers": [],
+      "distributors": [
+        "판씨네마(주)"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20167904.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "차들로 빽빽이 들어찬 LA의 고속도로. 거북이 걸음이던 도로가 뚫리기 시작하지만 미아 지금 손에 든 연기 오디션 대본을 놓지 못한다. 세바스찬은 경적을 누르며 미아를 노려보고는 사라진다. 악연의 시작. 이후 미아는 감미로운 피아노 선율에 이끌려 재즈바로 향하는데, 연주자가 바로 세바스찬이다. 미아가 세바스찬에게 인사를 건네려고 다가가던 순간은 하필 그가 재즈바의 레퍼토리를 무시하고 연주한 탓에 해고된 직후. 세바스찬은 인사를 건네려 다가온 미아를 쌩하니 스쳐 지나가버린다. 세 번째로 두 사람은 파티에 온 손님과 출장 밴드의 키보드 연주자로 다시 만나는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 313369,
+      "score": 7.9,
+      "scoreBy": "TMDB",
+      "voteCount": 18723,
+      "showing": true
+    },
+    {
       "movieCd": "20263271",
       "title": "미트 페어런츠 4",
       "titleEn": "Focker In-Law",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 24122,
+      "audienceAcc": 25925,
       "genres": [
         "코미디"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261129",
-      "days": 5,
+      "lastSeenAt": "20261130",
+      "days": 6,
       "bestRank": 6,
-      "rank": 10,
-      "audienceDay": 3341,
+      "rank": 8,
+      "audienceDay": 1809,
       "runtime": 105,
       "directors": [
         "존 햄버그"
@@ -384,70 +431,22 @@
       "showing": true
     },
     {
-      "movieCd": "20158492",
-      "title": "진격의 거인: 자유의 날개",
-      "titleEn": "Attack on Titan: The Wings of Freedom",
-      "titleOriginal": "進撃の巨人 後編～自由の翼～",
-      "openedAt": "2015-12-10",
-      "audienceAcc": 25162,
-      "genres": [
-        "애니메이션",
-        "판타지"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261125",
-      "lastSeenAt": "20261129",
-      "days": 5,
-      "bestRank": 7,
-      "rank": 9,
-      "audienceDay": 3579,
-      "runtime": 120,
-      "directors": [
-        "아라키 테츠로"
-      ],
-      "cast": [
-        "카지 유키",
-        "이시카와 유이",
-        "이노우에 마리나",
-        "카미야 히로시",
-        "오노 다이스케",
-        "박로미"
-      ],
-      "producers": [],
-      "distributors": [
-        "씨제이 씨지브이(CJ CGV)(주)",
-        "(주)박수엔터테인먼트"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20158492.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "거인이 모든 것을 지배하는 세계, 사람들의 평온한 일상은 무너졌다. “한 마리도 남김없이 쓸어버리겠어.” 그 각오와는 정반대로 갑자기 거인으로 변해버린 주인공 엘런. 자신이 누구인지 갈등하던 와중에 엘런은 그 능력을 써서 인류를 구하게 된다. 어떤 이는 그를 ‘구세주’라 칭송하고, 어떤 이는 그를 ‘악마’라 두려워한다. 다음으로 그들 앞에 나타난 것은 다른 거인들과는 명백히 다르게 지성을 가진 여성형 거인. 그녀는 대체 무엇인가... 엘런에게 숨겨진 능력의 비밀은...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 330081,
-      "score": 8.2,
-      "scoreBy": "TMDB",
-      "voteCount": 398,
-      "showing": true
-    },
-    {
       "movieCd": "20050082",
       "title": "이터널 선샤인",
       "titleEn": "Eternal Sunshine",
       "titleOriginal": "Eternal Sunshine Of The Spotless Mind",
       "openedAt": "2005-11-10",
-      "audienceAcc": 614784,
+      "audienceAcc": 616495,
       "genres": [
         "멜로/로맨스"
       ],
       "type": "영화",
       "firstSeenAt": "20261127",
-      "lastSeenAt": "20261129",
-      "days": 2,
+      "lastSeenAt": "20261130",
+      "days": 3,
       "bestRank": 8,
-      "rank": 8,
-      "audienceDay": 5126,
+      "rank": 9,
+      "audienceDay": 1711,
       "runtime": 107,
       "directors": [
         "미셸 공드리"
@@ -479,6 +478,54 @@
       "scoreBy": "TMDB",
       "voteCount": 17040,
       "showing": true
+    },
+    {
+      "movieCd": "20158492",
+      "title": "진격의 거인: 자유의 날개",
+      "titleEn": "Attack on Titan: The Wings of Freedom",
+      "titleOriginal": "進撃の巨人 後編～自由の翼～",
+      "openedAt": "2015-12-10",
+      "audienceAcc": 25162,
+      "genres": [
+        "애니메이션",
+        "판타지"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261125",
+      "lastSeenAt": "20261129",
+      "days": 5,
+      "bestRank": 7,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 120,
+      "directors": [
+        "아라키 테츠로"
+      ],
+      "cast": [
+        "카지 유키",
+        "이시카와 유이",
+        "이노우에 마리나",
+        "카미야 히로시",
+        "오노 다이스케",
+        "박로미"
+      ],
+      "producers": [],
+      "distributors": [
+        "씨제이 씨지브이(CJ CGV)(주)",
+        "(주)박수엔터테인먼트"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20158492.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "거인이 모든 것을 지배하는 세계, 사람들의 평온한 일상은 무너졌다. “한 마리도 남김없이 쓸어버리겠어.” 그 각오와는 정반대로 갑자기 거인으로 변해버린 주인공 엘런. 자신이 누구인지 갈등하던 와중에 엘런은 그 능력을 써서 인류를 구하게 된다. 어떤 이는 그를 ‘구세주’라 칭송하고, 어떤 이는 그를 ‘악마’라 두려워한다. 다음으로 그들 앞에 나타난 것은 다른 거인들과는 명백히 다르게 지성을 가진 여성형 거인. 그녀는 대체 무엇인가... 엘런에게 숨겨진 능력의 비밀은...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 330081,
+      "score": 8.2,
+      "scoreBy": "TMDB",
+      "voteCount": 398,
+      "showing": false
     },
     {
       "movieCd": "20268441",
@@ -705,53 +752,6 @@
       "score": 7.3,
       "scoreBy": "TMDB",
       "voteCount": 358,
-      "showing": false
-    },
-    {
-      "movieCd": "20167904",
-      "title": "라라랜드",
-      "titleEn": "LA LA LAND",
-      "titleOriginal": "",
-      "openedAt": "2016-12-07",
-      "audienceAcc": 3910122,
-      "genres": [
-        "드라마",
-        "뮤지컬",
-        "멜로/로맨스"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261111",
-      "lastSeenAt": "20261124",
-      "days": 14,
-      "bestRank": 3,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 127,
-      "directors": [
-        "데이미언 셔젤"
-      ],
-      "cast": [
-        "엠마 스톤",
-        "라이언 고슬링",
-        "핀 위트록",
-        "J.K. 시몬스",
-        "로즈마리 드윗"
-      ],
-      "producers": [],
-      "distributors": [
-        "판씨네마(주)"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20167904.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "차들로 빽빽이 들어찬 LA의 고속도로. 거북이 걸음이던 도로가 뚫리기 시작하지만 미아 지금 손에 든 연기 오디션 대본을 놓지 못한다. 세바스찬은 경적을 누르며 미아를 노려보고는 사라진다. 악연의 시작. 이후 미아는 감미로운 피아노 선율에 이끌려 재즈바로 향하는데, 연주자가 바로 세바스찬이다. 미아가 세바스찬에게 인사를 건네려고 다가가던 순간은 하필 그가 재즈바의 레퍼토리를 무시하고 연주한 탓에 해고된 직후. 세바스찬은 인사를 건네려 다가온 미아를 쌩하니 스쳐 지나가버린다. 세 번째로 두 사람은 파티에 온 손님과 출장 밴드의 키보드 연주자로 다시 만나는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 313369,
-      "score": 7.9,
-      "scoreBy": "TMDB",
-      "voteCount": 18723,
       "showing": false
     },
     {
