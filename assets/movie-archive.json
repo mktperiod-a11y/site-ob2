@@ -3,6 +3,55 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20224573",
+      "title": "부활남: 더 레드",
+      "titleEn": "REAWAKENED MAN",
+      "titleOriginal": "",
+      "openedAt": "2026-09-30",
+      "audienceAcc": 326734,
+      "genres": [
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20260918",
+      "lastSeenAt": "20261018",
+      "days": 18,
+      "bestRank": 4,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 101,
+      "directors": [
+        "백"
+      ],
+      "cast": [
+        "구교환",
+        "신승호",
+        "강기영",
+        "김시아",
+        "김성령"
+      ],
+      "producers": [
+        "씨제이이엔엠스튜디오스(주)용필름지점",
+        "주식회사 슈퍼픽션",
+        "주식회사 와이랩"
+      ],
+      "distributors": [
+        "롯데컬처웍스(주)롯데엔터테인먼트"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20224573.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "근거 없는 자신감이 유일한 스펙인 취준생 ‘석환’이 죽은 뒤 72시간이면 부활하는 능력을 갖고 있다는 걸 알게 된 후 의문의 추격을 당하며 펼쳐지는 이야기",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 961214,
+      "score": 5,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
+      "showing": false
+    },
+    {
       "movieCd": "20265146",
       "title": "옵세션",
       "titleEn": "Obsession",

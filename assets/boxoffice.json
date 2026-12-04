@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-03",
-  "latestDt": "20261202",
+  "updatedAt": "2026-12-04",
+  "latestDt": "20261203",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3183302,
+      "audienceAcc": 3186399,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261202",
-      "days": 67,
+      "lastSeenAt": "20261203",
+      "days": 68,
       "bestRank": 1,
-      "rank": 5,
-      "audienceDay": 5388,
+      "rank": 7,
+      "audienceDay": 3097,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -58,18 +58,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 899479,
+      "audienceAcc": 926667,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261202",
-      "days": 16,
+      "lastSeenAt": "20261203",
+      "days": 17,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 31859,
+      "audienceDay": 27192,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -103,50 +103,48 @@
       "showing": true
     },
     {
-      "movieCd": "20264957",
-      "title": "폴2: 데드포인트",
-      "titleEn": "Fall 2: Deadpoint",
-      "titleOriginal": "",
-      "openedAt": "2026-11-11",
-      "audienceAcc": 285462,
+      "movieCd": "20268441",
+      "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+      "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
+      "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
+      "openedAt": "2026-12-03",
+      "audienceAcc": 30871,
       "genres": [
-        "스릴러",
-        "액션"
+        "애니메이션"
       ],
       "type": "영화",
-      "firstSeenAt": "20261111",
-      "lastSeenAt": "20261202",
-      "days": 22,
-      "bestRank": 1,
-      "rank": 9,
-      "audienceDay": 3299,
-      "runtime": 98,
+      "firstSeenAt": "20261128",
+      "lastSeenAt": "20261203",
+      "days": 2,
+      "bestRank": 2,
+      "rank": 2,
+      "audienceDay": 24017,
+      "runtime": 100,
       "directors": [
-        "마이클 스피어리그",
-        "피터 스피어이그"
+        "와타나베 마사키"
       ],
       "cast": [
-        "버지니아 가드너",
-        "그레이스 캐롤라인 커리",
-        "해리엇 슬레이터",
-        "아르세마 토마스",
-        "톰 브리트니"
+        "박영남",
+        "소연",
+        "김환진",
+        "여민정",
+        "김기흥"
       ],
       "producers": [],
       "distributors": [
-        "(주)바이포엠스튜디오"
+        "(주)씨제이이엔엠"
       ],
-      "rating": "15세이상관람가",
+      "rating": "전체관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "poster": "assets/posters/20264957.webp",
+      "poster": "assets/posters/20268441.webp",
       "posterCredit": "TMDB",
-      "synopsis": "고도 제한 해제. 숨쉬기조차 힘든 해발 3,300m. 수십 년간 출입이 금지된 가장 위험한 산, '콴'. 한 번의 실수가 죽음으로 이어지는 곳. 이곳에선 비명마저 공중분해 된다.",
+      "synopsis": "전국 각지에서 기묘한 현상이 목격되며 세상이 떠들썩한 가운데, 방학을 맞은 짱구 가족은 아빠의 고향, 친할아버지 집으로 휴가를 떠난다. 그런데 시골집에서의 둘째 날 아침, 집안 곳곳에서 수상한 초대장이 발견된다. ‘여름방학 마을에서는 초코비 무한 리필, 수박 공짜’ 초코비 무한 리필에 대흥분한 짱구는 엄마, 아빠, 짱아, 흰둥이와 함께 깊은 산속의 여름방학 마을을 찾아간다. 하지만 이곳은 인간의 출입이 금지된 ‘요괴 나라’로 통하는 입구! 치안 유지대 가파라파에게 인간이라는 사실을 들킨 엄마 봉미선과 아빠 신영식은 엉덩이 구슬을 뺏겨 요괴가 되어버린다. 그리고 짱구와 짱아마저 요괴가 될 위기에 놓이는데! 요괴로 변해 인간의 기억을 서서히 잃어가는 엄마, 아빠! 짱구는 엄마, 아빠의 엉덩이 구슬을 되찾고 무사히 집으로 돌아갈 수 있을까?!",
       "synopsisCredit": "TMDB",
-      "tmdbId": 1101412,
-      "score": 7.3,
+      "tmdbId": 1598766,
+      "score": 10,
       "scoreBy": "TMDB",
-      "voteCount": 766,
+      "voteCount": 1,
       "showing": true
     },
     {
@@ -155,17 +153,17 @@
       "titleEn": "Tristes Tropiques",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 164537,
+      "audienceAcc": 171061,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261202",
-      "days": 8,
+      "lastSeenAt": "20261203",
+      "days": 9,
       "bestRank": 2,
-      "rank": 3,
-      "audienceDay": 8224,
+      "rank": 4,
+      "audienceDay": 6524,
       "runtime": 107,
       "directors": [
         "박훈정"
@@ -204,7 +202,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 166242,
+      "audienceAcc": 168876,
       "genres": [
         "액션",
         "스릴러",
@@ -212,11 +210,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261202",
-      "days": 15,
+      "lastSeenAt": "20261203",
+      "days": 16,
       "bestRank": 2,
       "rank": 8,
-      "audienceDay": 3765,
+      "audienceDay": 2634,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -255,17 +253,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 190211,
+      "audienceAcc": 199313,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261202",
-      "days": 8,
+      "lastSeenAt": "20261203",
+      "days": 9,
       "bestRank": 2,
-      "rank": 2,
-      "audienceDay": 10773,
+      "rank": 3,
+      "audienceDay": 9104,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -299,17 +297,17 @@
       "titleEn": "Until We Meet Again",
       "titleOriginal": "ほどなく、お別れです",
       "openedAt": "2026-12-02",
-      "audienceAcc": 6673,
+      "audienceAcc": 10145,
       "genres": [
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261202",
-      "days": 1,
+      "lastSeenAt": "20261203",
+      "days": 2,
       "bestRank": 4,
-      "rank": 4,
-      "audienceDay": 6020,
+      "rank": 6,
+      "audienceDay": 3472,
       "runtime": 124,
       "directors": [
         "미키 타카히로"
@@ -325,15 +323,196 @@
       "rating": "12세이상관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20264836.webp",
+      "posterCredit": "TMDB",
       "synopsis": "오늘도 불합격 통보를 받은 취준생 미소라는 조문을 간 장례식장에서 한 임산부와 눈이 마주친다. 영혼이 보이는 것을 감추고 살아온 미소라는 한눈에 그녀가 이 세상 사람이 아님을 눈치챘지만 두고 온 물건을 찾아 달라는 거절 할 수 없는 부탁을 받게 된다. 미소라는 식을 준비 중인 장례 플래너 레이지에게 차마 고인의 부탁이라는 것을 밝히지 못한 채 어렵게 말을 전한다. 그러나 미소라의 특별함을 단번에 알아본 레이지는 고인의 못다 한 이야기를 들어줄 유일한 적임자로 그녀를 스카우트한다. 영혼을 보는 신입 장례 플래너 미소라와 베테랑 선배 레이지는 떠나는 이들과 남겨진 사람들의 마음에 매듭을 지어주는 가장 특별하고 아름다운 이별을 준비하게 되는데…",
       "synopsisCredit": "TMDB",
       "tmdbId": 1559123,
       "score": 5.3,
       "scoreBy": "TMDB",
       "voteCount": 3,
-      "poster": "assets/posters/20264836.webp",
+      "showing": true
+    },
+    {
+      "movieCd": "20269088",
+      "title": "듄: 파트 2 특별판",
+      "titleEn": "Dune: Part Two",
+      "titleOriginal": "",
+      "openedAt": "2026-12-02",
+      "audienceAcc": 10040,
+      "genres": [
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261202",
+      "lastSeenAt": "20261203",
+      "days": 2,
+      "bestRank": 5,
+      "rank": 5,
+      "audienceDay": 4678,
+      "runtime": 175,
+      "directors": [
+        "드니 빌뇌브"
+      ],
+      "cast": [
+        "티모시 샬라메",
+        "젠데이아 콜먼",
+        "레베카 퍼거슨",
+        "조슈 브롤린",
+        "오스틴 버틀러",
+        "플로렌스 퓨"
+      ],
+      "producers": [],
+      "distributors": [
+        "워너브러더스 코리아(주)"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20269088.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "황제의 모략으로 멸문한 가문의 유일한 후계자 폴. 어머니 레이디 제시카와 간신히 목숨만 부지한 채 사막으로 도망친다. 그곳에서 만난 반란군들과 숨어 지내다 그들과 함께 황제의 모든 것을 파괴할 전투를 준비한다. 한편 반란군들의 기세가 높아질수록 불안해진 황제와 귀족 가문은 잔혹한 암살자 페이드 로타를 보내 반란군을 몰살하려 하는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 693134,
+      "score": 8.1,
+      "scoreBy": "TMDB",
+      "voteCount": 9114,
+      "showing": true
+    },
+    {
+      "movieCd": "20158492",
+      "title": "진격의 거인: 자유의 날개",
+      "titleEn": "Attack on Titan: The Wings of Freedom",
+      "titleOriginal": "進撃の巨人 後編～自由の翼～",
+      "openedAt": "2015-12-10",
+      "audienceAcc": 30598,
+      "genres": [
+        "애니메이션",
+        "판타지"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261125",
+      "lastSeenAt": "20261203",
+      "days": 6,
+      "bestRank": 7,
+      "rank": 9,
+      "audienceDay": 2386,
+      "runtime": 120,
+      "directors": [
+        "아라키 테츠로"
+      ],
+      "cast": [
+        "카지 유키",
+        "이시카와 유이",
+        "이노우에 마리나",
+        "카미야 히로시",
+        "오노 다이스케",
+        "박로미"
+      ],
+      "producers": [],
+      "distributors": [
+        "씨제이 씨지브이(CJ CGV)(주)",
+        "(주)박수엔터테인먼트"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20158492.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "거인이 모든 것을 지배하는 세계, 사람들의 평온한 일상은 무너졌다. “한 마리도 남김없이 쓸어버리겠어.” 그 각오와는 정반대로 갑자기 거인으로 변해버린 주인공 엘런. 자신이 누구인지 갈등하던 와중에 엘런은 그 능력을 써서 인류를 구하게 된다. 어떤 이는 그를 ‘구세주’라 칭송하고, 어떤 이는 그를 ‘악마’라 두려워한다. 다음으로 그들 앞에 나타난 것은 다른 거인들과는 명백히 다르게 지성을 가진 여성형 거인. 그녀는 대체 무엇인가... 엘런에게 숨겨진 능력의 비밀은...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 330081,
+      "score": 8.2,
+      "scoreBy": "TMDB",
+      "voteCount": 398,
+      "showing": true
+    },
+    {
+      "movieCd": "20267390",
+      "title": "서울의 밤",
+      "titleEn": "The Seoul Guardians",
+      "titleOriginal": "",
+      "openedAt": "2026-12-03",
+      "audienceAcc": 3051,
+      "genres": [
+        "다큐멘터리"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261203",
+      "lastSeenAt": "20261203",
+      "days": 1,
+      "bestRank": 10,
+      "rank": 10,
+      "audienceDay": 2212,
+      "runtime": 72,
+      "directors": [
+        "조철영",
+        "김신완",
+        "김종우"
+      ],
+      "cast": [],
+      "producers": [
+        "(주)MBC"
+      ],
+      "distributors": [
+        "영화로운 형제"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "showing": true,
+      "synopsis": "2024년 12월 밤 10시 28분 서울, 대통령이 계엄령을 선포한다. 정치적 위기를 돌파하기 위해 자행된 친위 쿠데타였다. 모든 정치활동과 집회를 금지하는 포고령이 발표되고, 국회 장악을 위해 계엄군이 국회로 향한다. 그사이 뉴스를 들은 시민들은 계엄군을 막기 위해 국회로 몰려들고, 국회의원들은 바리케이드가 쳐진 국회 정문을 뚫고 담을 넘는다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1600554,
+      "poster": "assets/posters/20267390.webp",
       "posterCredit": "TMDB"
+    },
+    {
+      "movieCd": "20264957",
+      "title": "폴2: 데드포인트",
+      "titleEn": "Fall 2: Deadpoint",
+      "titleOriginal": "",
+      "openedAt": "2026-11-11",
+      "audienceAcc": 285462,
+      "genres": [
+        "스릴러",
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261111",
+      "lastSeenAt": "20261202",
+      "days": 22,
+      "bestRank": 1,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 98,
+      "directors": [
+        "마이클 스피어리그",
+        "피터 스피어이그"
+      ],
+      "cast": [
+        "버지니아 가드너",
+        "그레이스 캐롤라인 커리",
+        "해리엇 슬레이터",
+        "아르세마 토마스",
+        "톰 브리트니"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)바이포엠스튜디오"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20264957.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "고도 제한 해제. 숨쉬기조차 힘든 해발 3,300m. 수십 년간 출입이 금지된 가장 위험한 산, '콴'. 한 번의 실수가 죽음으로 이어지는 곳. 이곳에선 비명마저 공중분해 된다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1101412,
+      "score": 7.3,
+      "scoreBy": "TMDB",
+      "voteCount": 766,
+      "showing": false
     },
     {
       "movieCd": "20210087",
@@ -350,8 +529,8 @@
       "lastSeenAt": "20261202",
       "days": 8,
       "bestRank": 6,
-      "rank": 10,
-      "audienceDay": 3170,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 155,
       "directors": [
         "드니 빌뇌브"
@@ -379,53 +558,7 @@
       "score": 7.8,
       "scoreBy": "TMDB",
       "voteCount": 15928,
-      "showing": true
-    },
-    {
-      "movieCd": "20269088",
-      "title": "듄: 파트 2 특별판",
-      "titleEn": "Dune: Part Two",
-      "titleOriginal": "",
-      "openedAt": "2026-12-02",
-      "audienceAcc": 5362,
-      "genres": [
-        "액션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261202",
-      "lastSeenAt": "20261202",
-      "days": 1,
-      "bestRank": 6,
-      "rank": 6,
-      "audienceDay": 5362,
-      "runtime": 175,
-      "directors": [
-        "드니 빌뇌브"
-      ],
-      "cast": [
-        "티모시 샬라메",
-        "젠데이아 콜먼",
-        "레베카 퍼거슨",
-        "조슈 브롤린",
-        "오스틴 버틀러",
-        "플로렌스 퓨"
-      ],
-      "producers": [],
-      "distributors": [
-        "워너브러더스 코리아(주)"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "showing": true,
-      "synopsis": "황제의 모략으로 멸문한 가문의 유일한 후계자 폴. 어머니 레이디 제시카와 간신히 목숨만 부지한 채 사막으로 도망친다. 그곳에서 만난 반란군들과 숨어 지내다 그들과 함께 황제의 모든 것을 파괴할 전투를 준비한다. 한편 반란군들의 기세가 높아질수록 불안해진 황제와 귀족 가문은 잔혹한 암살자 페이드 로타를 보내 반란군을 몰살하려 하는데…",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 693134,
-      "score": 8.1,
-      "scoreBy": "TMDB",
-      "voteCount": 9114,
-      "poster": "assets/posters/20269088.webp",
-      "posterCredit": "TMDB"
+      "showing": false
     },
     {
       "movieCd": "20268154",
@@ -444,8 +577,8 @@
       "lastSeenAt": "20261202",
       "days": 1,
       "bestRank": 7,
-      "rank": 7,
-      "audienceDay": 5188,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 109,
       "directors": [
         "사석춘"
@@ -465,12 +598,15 @@
       "rating": "12세이상관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20268154.webp",
+      "posterCredit": "TMDB",
       "synopsis": "모태솔로 웹툰 작가 '태풍'. 어느 날 집에 뚝 떨어진 나전농을 통해 200년 전 조선시대 궁녀 '소향'과 스마트폰으로 연결되는 기적같은 일이 벌어진다! 얼떨결에 후궁이 되고픈 소향의 연애코칭을 하게 된 그는 책으로 배운 연애 방법을 화면너머의 소향에게 알려주기 시작한다. 태풍의 서포트에 힘입어 소향은 조선의 냉철한 국왕 '이휘'에게 대담하게 다가가고 철벽같던 이휘는 예측불허한 소향의 매력에 점점 마음을 열기 시작한다. 하지만 그녀의 연애 코칭을 할수록, 태풍의 마음 속에는 묘한 감정이 싹트기 시작하는데...",
       "synopsisCredit": "TMDB",
       "tmdbId": 1802305,
-      "poster": "assets/posters/20268154.webp",
-      "posterCredit": "TMDB"
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": false
     },
     {
       "movieCd": "20268264",
@@ -656,99 +792,6 @@
       "score": 8.1,
       "scoreBy": "TMDB",
       "voteCount": 17040,
-      "showing": false
-    },
-    {
-      "movieCd": "20158492",
-      "title": "진격의 거인: 자유의 날개",
-      "titleEn": "Attack on Titan: The Wings of Freedom",
-      "titleOriginal": "進撃の巨人 後編～自由の翼～",
-      "openedAt": "2015-12-10",
-      "audienceAcc": 25162,
-      "genres": [
-        "애니메이션",
-        "판타지"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261125",
-      "lastSeenAt": "20261129",
-      "days": 5,
-      "bestRank": 7,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 120,
-      "directors": [
-        "아라키 테츠로"
-      ],
-      "cast": [
-        "카지 유키",
-        "이시카와 유이",
-        "이노우에 마리나",
-        "카미야 히로시",
-        "오노 다이스케",
-        "박로미"
-      ],
-      "producers": [],
-      "distributors": [
-        "씨제이 씨지브이(CJ CGV)(주)",
-        "(주)박수엔터테인먼트"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20158492.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "거인이 모든 것을 지배하는 세계, 사람들의 평온한 일상은 무너졌다. “한 마리도 남김없이 쓸어버리겠어.” 그 각오와는 정반대로 갑자기 거인으로 변해버린 주인공 엘런. 자신이 누구인지 갈등하던 와중에 엘런은 그 능력을 써서 인류를 구하게 된다. 어떤 이는 그를 ‘구세주’라 칭송하고, 어떤 이는 그를 ‘악마’라 두려워한다. 다음으로 그들 앞에 나타난 것은 다른 거인들과는 명백히 다르게 지성을 가진 여성형 거인. 그녀는 대체 무엇인가... 엘런에게 숨겨진 능력의 비밀은...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 330081,
-      "score": 8.2,
-      "scoreBy": "TMDB",
-      "voteCount": 398,
-      "showing": false
-    },
-    {
-      "movieCd": "20268441",
-      "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
-      "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
-      "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
-      "openedAt": "2026-12-03",
-      "audienceAcc": 3769,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261128",
-      "lastSeenAt": "20261128",
-      "days": 1,
-      "bestRank": 10,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 100,
-      "directors": [
-        "와타나베 마사키"
-      ],
-      "cast": [
-        "박영남",
-        "소연",
-        "김환진",
-        "여민정",
-        "김기흥"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)씨제이이엔엠"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20268441.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "전국 각지에서 기묘한 현상이 목격되며 세상이 떠들썩한 가운데, 방학을 맞은 짱구 가족은 아빠의 고향, 친할아버지 집으로 휴가를 떠난다. 그런데 시골집에서의 둘째 날 아침, 집안 곳곳에서 수상한 초대장이 발견된다. ‘여름방학 마을에서는 초코비 무한 리필, 수박 공짜’ 초코비 무한 리필에 대흥분한 짱구는 엄마, 아빠, 짱아, 흰둥이와 함께 깊은 산속의 여름방학 마을을 찾아간다. 하지만 이곳은 인간의 출입이 금지된 ‘요괴 나라’로 통하는 입구! 치안 유지대 가파라파에게 인간이라는 사실을 들킨 엄마 봉미선과 아빠 신영식은 엉덩이 구슬을 뺏겨 요괴가 되어버린다. 그리고 짱구와 짱아마저 요괴가 될 위기에 놓이는데! 요괴로 변해 인간의 기억을 서서히 잃어가는 엄마, 아빠! 짱구는 엄마, 아빠의 엉덩이 구슬을 되찾고 무사히 집으로 돌아갈 수 있을까?!",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1598766,
-      "score": 10,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
       "showing": false
     },
     {
@@ -2398,55 +2441,6 @@
       "synopsisCredit": "TMDB",
       "tmdbId": 1587473,
       "score": 7,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
-      "showing": false
-    },
-    {
-      "movieCd": "20224573",
-      "title": "부활남: 더 레드",
-      "titleEn": "REAWAKENED MAN",
-      "titleOriginal": "",
-      "openedAt": "2026-09-30",
-      "audienceAcc": 326734,
-      "genres": [
-        "액션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20260918",
-      "lastSeenAt": "20261018",
-      "days": 18,
-      "bestRank": 4,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 101,
-      "directors": [
-        "백"
-      ],
-      "cast": [
-        "구교환",
-        "신승호",
-        "강기영",
-        "김시아",
-        "김성령"
-      ],
-      "producers": [
-        "씨제이이엔엠스튜디오스(주)용필름지점",
-        "주식회사 슈퍼픽션",
-        "주식회사 와이랩"
-      ],
-      "distributors": [
-        "롯데컬처웍스(주)롯데엔터테인먼트"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20224573.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "근거 없는 자신감이 유일한 스펙인 취준생 ‘석환’이 죽은 뒤 72시간이면 부활하는 능력을 갖고 있다는 걸 알게 된 후 의문의 추격을 당하며 펼쳐지는 이야기",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 961214,
-      "score": 5,
       "scoreBy": "TMDB",
       "voteCount": 1,
       "showing": false
