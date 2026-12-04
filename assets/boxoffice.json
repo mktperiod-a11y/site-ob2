@@ -3,7 +3,7 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
   "updatedAt": "2026-12-04",
-  "latestDt": "20261203",
+  "latestDt": "20261204",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3186399,
+      "audienceAcc": 3190785,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261203",
-      "days": 68,
+      "lastSeenAt": "20261204",
+      "days": 69,
       "bestRank": 1,
-      "rank": 7,
-      "audienceDay": 3097,
+      "rank": 6,
+      "audienceDay": 4386,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -58,18 +58,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 926667,
+      "audienceAcc": 961580,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261203",
-      "days": 17,
+      "lastSeenAt": "20261204",
+      "days": 18,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 27192,
+      "audienceDay": 34913,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -103,22 +103,69 @@
       "showing": true
     },
     {
+      "movieCd": "20264957",
+      "title": "폴2: 데드포인트",
+      "titleEn": "Fall 2: Deadpoint",
+      "titleOriginal": "",
+      "openedAt": "2026-11-11",
+      "audienceAcc": 289880,
+      "genres": [
+        "스릴러",
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261111",
+      "lastSeenAt": "20261204",
+      "days": 23,
+      "bestRank": 1,
+      "rank": 10,
+      "audienceDay": 2264,
+      "runtime": 98,
+      "directors": [
+        "마이클 스피어리그",
+        "피터 스피어이그"
+      ],
+      "cast": [
+        "버지니아 가드너",
+        "그레이스 캐롤라인 커리",
+        "해리엇 슬레이터",
+        "아르세마 토마스",
+        "톰 브리트니"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)바이포엠스튜디오"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20264957.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "고도 제한 해제. 숨쉬기조차 힘든 해발 3,300m. 수십 년간 출입이 금지된 가장 위험한 산, '콴'. 한 번의 실수가 죽음으로 이어지는 곳. 이곳에선 비명마저 공중분해 된다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1101412,
+      "score": 7.3,
+      "scoreBy": "TMDB",
+      "voteCount": 766,
+      "showing": true
+    },
+    {
       "movieCd": "20268441",
       "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 30871,
+      "audienceAcc": 56417,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261203",
-      "days": 2,
+      "lastSeenAt": "20261204",
+      "days": 3,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 24017,
+      "audienceDay": 25546,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -153,17 +200,17 @@
       "titleEn": "Tristes Tropiques",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 171061,
+      "audienceAcc": 178173,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261203",
-      "days": 9,
+      "lastSeenAt": "20261204",
+      "days": 10,
       "bestRank": 2,
       "rank": 4,
-      "audienceDay": 6524,
+      "audienceDay": 7112,
       "runtime": 107,
       "directors": [
         "박훈정"
@@ -202,7 +249,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 168876,
+      "audienceAcc": 172852,
       "genres": [
         "액션",
         "스릴러",
@@ -210,11 +257,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261203",
-      "days": 16,
+      "lastSeenAt": "20261204",
+      "days": 17,
       "bestRank": 2,
-      "rank": 8,
-      "audienceDay": 2634,
+      "rank": 7,
+      "audienceDay": 3976,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -253,17 +300,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 199313,
+      "audienceAcc": 210155,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261203",
-      "days": 9,
+      "lastSeenAt": "20261204",
+      "days": 10,
       "bestRank": 2,
       "rank": 3,
-      "audienceDay": 9104,
+      "audienceDay": 10842,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -297,17 +344,17 @@
       "titleEn": "Until We Meet Again",
       "titleOriginal": "ほどなく、お別れです",
       "openedAt": "2026-12-02",
-      "audienceAcc": 10145,
+      "audienceAcc": 13335,
       "genres": [
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261203",
-      "days": 2,
+      "lastSeenAt": "20261204",
+      "days": 3,
       "bestRank": 4,
-      "rank": 6,
-      "audienceDay": 3472,
+      "rank": 8,
+      "audienceDay": 3190,
       "runtime": 124,
       "directors": [
         "미키 타카히로"
@@ -339,17 +386,17 @@
       "titleEn": "Dune: Part Two",
       "titleOriginal": "",
       "openedAt": "2026-12-02",
-      "audienceAcc": 10040,
+      "audienceAcc": 14588,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261203",
-      "days": 2,
+      "lastSeenAt": "20261204",
+      "days": 3,
       "bestRank": 5,
       "rank": 5,
-      "audienceDay": 4678,
+      "audienceDay": 4548,
       "runtime": 175,
       "directors": [
         "드니 빌뇌브"
@@ -380,6 +427,52 @@
       "showing": true
     },
     {
+      "movieCd": "20210087",
+      "title": "듄",
+      "titleEn": "DUNE",
+      "titleOriginal": "",
+      "openedAt": "2021-10-20",
+      "audienceAcc": 1705984,
+      "genres": [
+        "SF"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261111",
+      "lastSeenAt": "20261204",
+      "days": 9,
+      "bestRank": 6,
+      "rank": 9,
+      "audienceDay": 2279,
+      "runtime": 155,
+      "directors": [
+        "드니 빌뇌브"
+      ],
+      "cast": [
+        "티모시 샬라메",
+        "레베카 퍼거슨",
+        "오스카 아이삭",
+        "조슈 브롤린",
+        "제이슨 모모아",
+        "하비에르 바르뎀"
+      ],
+      "producers": [],
+      "distributors": [
+        "워너브러더스 코리아(주)"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20210087.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "10191년, 아트레이데스 가문의 후계자인 폴은 시간과 공간을 초월해 과거와 미래를 모두 볼 수 있고, 더 나은 미래를 만들 유일한 구원자인 예지된 자의 운명을 타고났다. 그리고 어떤 계시처럼 매일 꿈에서 아라키스의 행성에 있는 한 여인을 만난다. 귀족들이 지지하는 아트레이데스 가문에 대한 황제의 질투는 폴과 그 일족들을 죽음이 기다리는 아라키스로 이끄는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 438631,
+      "score": 7.8,
+      "scoreBy": "TMDB",
+      "voteCount": 15928,
+      "showing": true
+    },
+    {
       "movieCd": "20158492",
       "title": "진격의 거인: 자유의 날개",
       "titleEn": "Attack on Titan: The Wings of Freedom",
@@ -395,8 +488,8 @@
       "lastSeenAt": "20261203",
       "days": 6,
       "bestRank": 7,
-      "rank": 9,
-      "audienceDay": 2386,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 120,
       "directors": [
         "아라키 테츠로"
@@ -425,7 +518,7 @@
       "score": 8.2,
       "scoreBy": "TMDB",
       "voteCount": 398,
-      "showing": true
+      "showing": false
     },
     {
       "movieCd": "20267390",
@@ -442,8 +535,8 @@
       "lastSeenAt": "20261203",
       "days": 1,
       "bestRank": 10,
-      "rank": 10,
-      "audienceDay": 2212,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 72,
       "directors": [
         "조철영",
@@ -460,104 +553,14 @@
       "rating": "12세이상관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20267390.webp",
+      "posterCredit": "TMDB",
       "synopsis": "2024년 12월 밤 10시 28분 서울, 대통령이 계엄령을 선포한다. 정치적 위기를 돌파하기 위해 자행된 친위 쿠데타였다. 모든 정치활동과 집회를 금지하는 포고령이 발표되고, 국회 장악을 위해 계엄군이 국회로 향한다. 그사이 뉴스를 들은 시민들은 계엄군을 막기 위해 국회로 몰려들고, 국회의원들은 바리케이드가 쳐진 국회 정문을 뚫고 담을 넘는다.",
       "synopsisCredit": "TMDB",
       "tmdbId": 1600554,
-      "poster": "assets/posters/20267390.webp",
-      "posterCredit": "TMDB"
-    },
-    {
-      "movieCd": "20264957",
-      "title": "폴2: 데드포인트",
-      "titleEn": "Fall 2: Deadpoint",
-      "titleOriginal": "",
-      "openedAt": "2026-11-11",
-      "audienceAcc": 285462,
-      "genres": [
-        "스릴러",
-        "액션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261111",
-      "lastSeenAt": "20261202",
-      "days": 22,
-      "bestRank": 1,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 98,
-      "directors": [
-        "마이클 스피어리그",
-        "피터 스피어이그"
-      ],
-      "cast": [
-        "버지니아 가드너",
-        "그레이스 캐롤라인 커리",
-        "해리엇 슬레이터",
-        "아르세마 토마스",
-        "톰 브리트니"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)바이포엠스튜디오"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20264957.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "고도 제한 해제. 숨쉬기조차 힘든 해발 3,300m. 수십 년간 출입이 금지된 가장 위험한 산, '콴'. 한 번의 실수가 죽음으로 이어지는 곳. 이곳에선 비명마저 공중분해 된다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1101412,
-      "score": 7.3,
-      "scoreBy": "TMDB",
-      "voteCount": 766,
-      "showing": false
-    },
-    {
-      "movieCd": "20210087",
-      "title": "듄",
-      "titleEn": "DUNE",
-      "titleOriginal": "",
-      "openedAt": "2021-10-20",
-      "audienceAcc": 1701838,
-      "genres": [
-        "SF"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261111",
-      "lastSeenAt": "20261202",
-      "days": 8,
-      "bestRank": 6,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 155,
-      "directors": [
-        "드니 빌뇌브"
-      ],
-      "cast": [
-        "티모시 샬라메",
-        "레베카 퍼거슨",
-        "오스카 아이삭",
-        "조슈 브롤린",
-        "제이슨 모모아",
-        "하비에르 바르뎀"
-      ],
-      "producers": [],
-      "distributors": [
-        "워너브러더스 코리아(주)"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20210087.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "10191년, 아트레이데스 가문의 후계자인 폴은 시간과 공간을 초월해 과거와 미래를 모두 볼 수 있고, 더 나은 미래를 만들 유일한 구원자인 예지된 자의 운명을 타고났다. 그리고 어떤 계시처럼 매일 꿈에서 아라키스의 행성에 있는 한 여인을 만난다. 귀족들이 지지하는 아트레이데스 가문에 대한 황제의 질투는 폴과 그 일족들을 죽음이 기다리는 아라키스로 이끄는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 438631,
-      "score": 7.8,
-      "scoreBy": "TMDB",
-      "voteCount": 15928,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
       "showing": false
     },
     {
@@ -2401,48 +2404,6 @@
       "score": 7.4,
       "scoreBy": "TMDB",
       "voteCount": 109,
-      "showing": false
-    },
-    {
-      "movieCd": "20266610",
-      "title": "입에 대한 앙케트",
-      "titleEn": "The Mouths",
-      "titleOriginal": "",
-      "openedAt": "2026-10-07",
-      "audienceAcc": 78814,
-      "genres": [
-        "공포(호러)"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261007",
-      "lastSeenAt": "20261019",
-      "days": 12,
-      "bestRank": 5,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 88,
-      "directors": [
-        "시미즈 다카시"
-      ],
-      "cast": [
-        "츠나 케이토",
-        "요시카와 아이미"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)바이포엠스튜디오"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20266610.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "“그날 밤, 무슨 일이 있었는지 말씀드릴게요” 심령 명소로 유명한 묘지. 그곳에 저주받은 나무가 있다는 괴담에 이끌려 ‘쇼타’ 일행은 담력 시험에 나선다. 그리고 다음 날, 일행 중 한 명이 흔적도 없이 사라진다. 그날 이후, 남겨진 친구들의 주변에서 알 수 없는 일들이 하나둘씩 벌어지기 시작하는데… 사라진 한 명, 남겨진 5명의 증언. 증언이 쌓일수록 섬뜩한 진실이 드러난다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1587473,
-      "score": 7,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
       "showing": false
     }
   ]
