@@ -3,6 +3,185 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20264444",
+      "title": " 웨일폴: 고래에 먹힌 남자",
+      "titleEn": "Whalefall",
+      "titleOriginal": "",
+      "openedAt": "2026-10-14",
+      "audienceAcc": 64790,
+      "genres": [
+        "어드벤처",
+        "스릴러"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261014",
+      "lastSeenAt": "20261020",
+      "days": 7,
+      "bestRank": 5,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 105,
+      "directors": [
+        "브라이언 더필드"
+      ],
+      "cast": [
+        "오스틴 에이브람스",
+        "조슈 브롤린",
+        "엘리자베스 슈",
+        "존 오티즈",
+        "제인 레비",
+        "에밀리 러드"
+      ],
+      "producers": [],
+      "distributors": [
+        "월트디즈니컴퍼니코리아 유한책임회사"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20264444.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "사라진 아버지의 유해를 찾기 위해 바다로 뛰어든 다이버 ‘제이’. 하지만 심해에서 거센 물살에 휩쓸려 무게 60톤, 길이 24m에 다르는 거대한 향유고래에게 산 채로 먹히고 만다. 공기 탱크의 잔압계는 점점 빠르게 줄어들고, 빠져나갈 곳도, 멈출 수도 없는 살아있는 고래 뱃속에서 살아남기 위한 필사의 사투를 벌이는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1255833,
+      "score": 9.3,
+      "scoreBy": "TMDB",
+      "voteCount": 3,
+      "showing": false
+    },
+    {
+      "movieCd": "20264775",
+      "title": "디거",
+      "titleEn": "Digger",
+      "titleOriginal": "",
+      "openedAt": "2026-10-03",
+      "audienceAcc": 91779,
+      "genres": [
+        "코미디",
+        "드라마"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261003",
+      "lastSeenAt": "20261020",
+      "days": 13,
+      "bestRank": 6,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 128,
+      "directors": [
+        "알레한드로 곤잘레스 이냐리투"
+      ],
+      "cast": [
+        "톰 크루즈",
+        "산드라 휠러",
+        "존 굿맨",
+        "제시 플레먼스"
+      ],
+      "producers": [],
+      "distributors": [
+        "워너브러더스 코리아(주)"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20264775.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "\"끝까지 파거나, 죽거나! 전 세계를 뒤흔든 대재앙. ‘디거 록웰’의 삽 끝에서 시작된 이야기를 확인하라!\" 3대째 석유 재벌로 살아온 ‘디거 록웰’은 최소한의 손실, 최대한의 이익을 추구하며 돈이 되는 일이라면 무엇이든 마다하지 않는다. 그러던 어느 날, 그린란드의 빙하 시추 시설에서 작은 균열이 발견되지만 ‘디거’는 대수롭지 않은 문제라 여기고 넘긴다. 하지만 사소하게 여겼던 균열은 걷잡을 수 없이 커지며 전 세계를 날려버릴 거대한 재난으로 번져가고 결국 ‘디거’는 초유의 사태를 해결하기 위해 직접 나서는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1248832,
+      "score": 7.4,
+      "scoreBy": "TMDB",
+      "voteCount": 109,
+      "showing": false
+    },
+    {
+      "movieCd": "20263410",
+      "title": "스트리트 파이터",
+      "titleEn": "Street Fighter",
+      "titleOriginal": "",
+      "openedAt": "2026-10-14",
+      "audienceAcc": 38613,
+      "genres": [
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261014",
+      "lastSeenAt": "20261020",
+      "days": 6,
+      "bestRank": 5,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 119,
+      "directors": [
+        "키타오 사쿠라이"
+      ],
+      "cast": [
+        "앤드류 코지",
+        "노아 센티네오",
+        "칼리나 리앙",
+        "제이슨 모모아",
+        "데이비드 다스트말치안"
+      ],
+      "producers": [],
+      "distributors": [
+        "롯데컬처웍스(주)롯데엔터테인먼트"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20263410.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "1993년, 숙명의 라이벌 류와 켄은 미스터리한 여성 춘리의 제안으로 세계 최강의 파이터들이 모인 '월드 워리어 토너먼트'에 참여하게 된다. 라운드가 거듭될수록 두 사람은 목숨을 건 배틀 로얄 속에 숨겨진 거대한 음모의 실체를 마주하게 되는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1153576,
+      "score": 6,
+      "scoreBy": "TMDB",
+      "voteCount": 7,
+      "showing": false
+    },
+    {
+      "movieCd": "20266263",
+      "title": "전자오락수호대",
+      "titleEn": "Guardians of the Video Game",
+      "titleOriginal": "",
+      "openedAt": "2026-10-14",
+      "audienceAcc": 46881,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261014",
+      "lastSeenAt": "20261020",
+      "days": 7,
+      "bestRank": 4,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 110,
+      "directors": [
+        "엄영식"
+      ],
+      "cast": [],
+      "producers": [
+        "(주)로커스"
+      ],
+      "distributors": [
+        "(주)로커스",
+        "씨제이 씨지브이(CJ CGV)(주)"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20266263.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "플레이어가 게임을 즐길 수 있도록 무대 뒤에서 세팅하는 비밀 조직 ‘전자오락수호대’. 게임 속 모든 것을 만드는 그들의 최우선 수칙은 보안 유지다. “절대로 게임 플레이어에게 정체를 들키지 말 것!” 모바일 게임 부서의 최연소 팀장 승진을 앞둔 사내 최고 에이스 요원 ‘패치’. 하지만 의문의 음모에 휘말려 망해가는 고전 게임 부서 ‘용검 전설’로 좌천되고 만다. 설상가상 마을을 청소하던 패치의 실수로 게임의 핵심 아이템 ‘용검’이 버려지고 아무도 찾지 않던 ‘용검 전설’에 마침 새로운 플레이어 ‘용사’가 접속하는데…! 과연 ‘패치’는 게임의 강제 종료를 막고, ‘용사’를 무사히 엔딩까지 이끌 수 있을까? 극악의 난이도로 돌아온 전설적인 게임이 다시 시작된다!",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1688392,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": false
+    },
+    {
       "movieCd": "20266610",
       "title": "입에 대한 앙케트",
       "titleEn": "The Mouths",
@@ -41,8 +220,7 @@
       "tmdbId": 1587473,
       "score": 7,
       "scoreBy": "TMDB",
-      "voteCount": 1,
-      "showing": false
+      "voteCount": 1
     },
     {
       "movieCd": "20224573",
