@@ -3,6 +3,46 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20266423",
+      "title": "레위기",
+      "titleEn": "Leviticus",
+      "titleOriginal": "",
+      "openedAt": "2026-10-21",
+      "audienceAcc": 3487,
+      "genres": [
+        "공포(호러)",
+        "멜로/로맨스"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261021",
+      "lastSeenAt": "20261021",
+      "days": 1,
+      "bestRank": 9,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 88,
+      "directors": [
+        "애드리언 치아렐라"
+      ],
+      "cast": [],
+      "producers": [],
+      "distributors": [
+        "(주)레드아이스 엔터테인먼트"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20266423.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "두 십대 소년은 자신이 가장 욕망하는 사람의 모습으로 변하는 폭력적인 존재로부터 도망쳐야 한다. 그리고 그 존재는, 서로의 모습을 하고 있다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1564614,
+      "score": 6.8,
+      "scoreBy": "TMDB",
+      "voteCount": 608,
+      "showing": false
+    },
+    {
       "movieCd": "20264444",
       "title": " 웨일폴: 고래에 먹힌 남자",
       "titleEn": "Whalefall",
@@ -46,8 +86,7 @@
       "tmdbId": 1255833,
       "score": 9.3,
       "scoreBy": "TMDB",
-      "voteCount": 3,
-      "showing": false
+      "voteCount": 3
     },
     {
       "movieCd": "20264775",
@@ -91,8 +130,7 @@
       "tmdbId": 1248832,
       "score": 7.4,
       "scoreBy": "TMDB",
-      "voteCount": 109,
-      "showing": false
+      "voteCount": 109
     },
     {
       "movieCd": "20263410",
@@ -136,8 +174,7 @@
       "tmdbId": 1153576,
       "score": 6,
       "scoreBy": "TMDB",
-      "voteCount": 7,
-      "showing": false
+      "voteCount": 7
     },
     {
       "movieCd": "20266263",
@@ -178,8 +215,7 @@
       "tmdbId": 1688392,
       "score": null,
       "scoreBy": "",
-      "voteCount": null,
-      "showing": false
+      "voteCount": null
     },
     {
       "movieCd": "20266610",

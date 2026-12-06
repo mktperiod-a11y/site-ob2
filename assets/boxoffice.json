@@ -2,27 +2,72 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-05",
-  "latestDt": "20261205",
+  "updatedAt": "2026-12-06",
+  "latestDt": "20261206",
   "keepDays": 45,
   "movies": [
+    {
+      "movieCd": "20268441",
+      "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+      "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
+      "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
+      "openedAt": "2026-12-03",
+      "audienceAcc": 179940,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261128",
+      "lastSeenAt": "20261206",
+      "days": 5,
+      "bestRank": 1,
+      "rank": 1,
+      "audienceDay": 61124,
+      "runtime": 100,
+      "directors": [
+        "와타나베 마사키"
+      ],
+      "cast": [
+        "박영남",
+        "소연",
+        "김환진",
+        "여민정",
+        "김기흥"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)씨제이이엔엠"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20268441.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "전국 각지에서 기묘한 현상이 목격되며 세상이 떠들썩한 가운데, 방학을 맞은 짱구 가족은 아빠의 고향, 친할아버지 집으로 휴가를 떠난다. 그런데 시골집에서의 둘째 날 아침, 집안 곳곳에서 수상한 초대장이 발견된다. ‘여름방학 마을에서는 초코비 무한 리필, 수박 공짜’ 초코비 무한 리필에 대흥분한 짱구는 엄마, 아빠, 짱아, 흰둥이와 함께 깊은 산속의 여름방학 마을을 찾아간다. 하지만 이곳은 인간의 출입이 금지된 ‘요괴 나라’로 통하는 입구! 치안 유지대 가파라파에게 인간이라는 사실을 들킨 엄마 봉미선과 아빠 신영식은 엉덩이 구슬을 뺏겨 요괴가 되어버린다. 그리고 짱구와 짱아마저 요괴가 될 위기에 놓이는데! 요괴로 변해 인간의 기억을 서서히 잃어가는 엄마, 아빠! 짱구는 엄마, 아빠의 엉덩이 구슬을 되찾고 무사히 집으로 돌아갈 수 있을까?!",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1598766,
+      "score": 10,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
+      "showing": true
+    },
     {
       "movieCd": "20261807",
       "title": "극장판 치이카와: 인어 섬의 비밀",
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3208659,
+      "audienceAcc": 3227728,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261205",
-      "days": 70,
+      "lastSeenAt": "20261206",
+      "days": 71,
       "bestRank": 1,
       "rank": 4,
-      "audienceDay": 17874,
+      "audienceDay": 19069,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -58,18 +103,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1027252,
+      "audienceAcc": 1085556,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261205",
-      "days": 19,
+      "lastSeenAt": "20261206",
+      "days": 20,
       "bestRank": 1,
-      "rank": 1,
-      "audienceDay": 65670,
+      "rank": 2,
+      "audienceDay": 58300,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -103,67 +148,22 @@
       "showing": true
     },
     {
-      "movieCd": "20268441",
-      "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
-      "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
-      "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
-      "openedAt": "2026-12-03",
-      "audienceAcc": 118802,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261128",
-      "lastSeenAt": "20261205",
-      "days": 4,
-      "bestRank": 2,
-      "rank": 2,
-      "audienceDay": 62381,
-      "runtime": 100,
-      "directors": [
-        "와타나베 마사키"
-      ],
-      "cast": [
-        "박영남",
-        "소연",
-        "김환진",
-        "여민정",
-        "김기흥"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)씨제이이엔엠"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20268441.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "전국 각지에서 기묘한 현상이 목격되며 세상이 떠들썩한 가운데, 방학을 맞은 짱구 가족은 아빠의 고향, 친할아버지 집으로 휴가를 떠난다. 그런데 시골집에서의 둘째 날 아침, 집안 곳곳에서 수상한 초대장이 발견된다. ‘여름방학 마을에서는 초코비 무한 리필, 수박 공짜’ 초코비 무한 리필에 대흥분한 짱구는 엄마, 아빠, 짱아, 흰둥이와 함께 깊은 산속의 여름방학 마을을 찾아간다. 하지만 이곳은 인간의 출입이 금지된 ‘요괴 나라’로 통하는 입구! 치안 유지대 가파라파에게 인간이라는 사실을 들킨 엄마 봉미선과 아빠 신영식은 엉덩이 구슬을 뺏겨 요괴가 되어버린다. 그리고 짱구와 짱아마저 요괴가 될 위기에 놓이는데! 요괴로 변해 인간의 기억을 서서히 잃어가는 엄마, 아빠! 짱구는 엄마, 아빠의 엉덩이 구슬을 되찾고 무사히 집으로 돌아갈 수 있을까?!",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1598766,
-      "score": 10,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
-      "showing": true
-    },
-    {
       "movieCd": "20244970",
       "title": "슬픈 열대",
       "titleEn": "Tristes Tropiques",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 187074,
+      "audienceAcc": 195050,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261205",
-      "days": 11,
+      "lastSeenAt": "20261206",
+      "days": 12,
       "bestRank": 2,
       "rank": 6,
-      "audienceDay": 8896,
+      "audienceDay": 7972,
       "runtime": 107,
       "directors": [
         "박훈정"
@@ -202,17 +202,17 @@
       "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 112710,
+      "audienceAcc": 118924,
       "genres": [
         "공연"
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261205",
-      "days": 15,
+      "lastSeenAt": "20261206",
+      "days": 16,
       "bestRank": 2,
       "rank": 7,
-      "audienceDay": 7378,
+      "audienceDay": 6214,
       "runtime": 144,
       "directors": [
         "오윤동",
@@ -248,7 +248,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 179356,
+      "audienceAcc": 184627,
       "genres": [
         "액션",
         "스릴러",
@@ -256,11 +256,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261205",
-      "days": 18,
+      "lastSeenAt": "20261206",
+      "days": 19,
       "bestRank": 2,
-      "rank": 9,
-      "audienceDay": 6504,
+      "rank": 8,
+      "audienceDay": 5254,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -299,17 +299,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 241192,
+      "audienceAcc": 270530,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261205",
-      "days": 11,
+      "lastSeenAt": "20261206",
+      "days": 12,
       "bestRank": 2,
       "rank": 3,
-      "audienceDay": 30946,
+      "audienceDay": 29329,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -343,17 +343,17 @@
       "titleEn": "Dune: Part Two",
       "titleOriginal": "",
       "openedAt": "2026-12-02",
-      "audienceAcc": 21101,
+      "audienceAcc": 26171,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261205",
-      "days": 4,
+      "lastSeenAt": "20261206",
+      "days": 5,
       "bestRank": 5,
-      "rank": 8,
-      "audienceDay": 6513,
+      "rank": 9,
+      "audienceDay": 5070,
       "runtime": 175,
       "directors": [
         "드니 빌뇌브"
@@ -389,17 +389,17 @@
       "titleEn": "",
       "titleOriginal": "",
       "openedAt": "2026-12-05",
-      "audienceAcc": 17799,
+      "audienceAcc": 34529,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261205",
-      "lastSeenAt": "20261205",
-      "days": 1,
+      "lastSeenAt": "20261206",
+      "days": 2,
       "bestRank": 5,
       "rank": 5,
-      "audienceDay": 16958,
+      "audienceDay": 16730,
       "runtime": 50,
       "directors": [
         "변희선"
@@ -421,12 +421,15 @@
       "rating": "전체관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20267848.webp",
+      "posterCredit": "TMDB",
       "synopsis": "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”",
       "synopsisCredit": "TMDB",
       "tmdbId": 1791250,
-      "poster": "assets/posters/20267848.webp",
-      "posterCredit": "TMDB"
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": true
     },
     {
       "movieCd": "20267586",
@@ -434,18 +437,18 @@
       "titleEn": "Nuremburg",
       "titleOriginal": "",
       "openedAt": "2026-12-02",
-      "audienceAcc": 10766,
+      "audienceAcc": 14035,
       "genres": [
         "드라마",
         "스릴러"
       ],
       "type": "영화",
       "firstSeenAt": "20261205",
-      "lastSeenAt": "20261205",
-      "days": 1,
+      "lastSeenAt": "20261206",
+      "days": 2,
       "bestRank": 10,
       "rank": 10,
-      "audienceDay": 3771,
+      "audienceDay": 3269,
       "runtime": 148,
       "directors": [
         "제임스 밴더빌트"
@@ -461,15 +464,15 @@
       "rating": "15세이상관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20267586.webp",
+      "posterCredit": "TMDB",
       "synopsis": "제2차 세계대전 종전 직후인 1945년, 나치 전범들을 단죄하기 위한 사상 초유의 국제군사재판이 독일 뉘른베르크에서 개최된다. 재판에 앞서 미 육군 군의관이자 정신과의사인 더글러스 켈리 소령은 피고인들이 재판을 받을 정신적 능력이 있는지 평가하고, 그들이 저지른 악행의 근원을 파악하라는 임무를 부여받는다. 켈리 소령은 나치 서열 2위이자 히틀러의 후계자였던 헤르만 괴링과 마주하고, 일대일 면담을 거듭하며 치열한 심리전을 펼치게 된다. 괴링은 뛰어난 달변과 카리스마로 켈리를 심리적으로 흔들려 하고, 켈리는 괴물 같은 악인이 특별한 광신자가 아닌 지극히 평범한 인간 내면의 뒤틀린 욕망에서 비롯되었다는 서늘한 진실에 다가선다. 한편 미국 수석 검사 로버트 H. 잭슨은 인류 역사상 가장 중요한 법정 투쟁을 준비하는데… 정의와 악의 경계, 인간 본성의 심연을 마주한 두 남자의 팽팽한 지적 대결이 펼쳐진다.",
       "synopsisCredit": "TMDB",
       "tmdbId": 1214931,
       "score": 7.6,
       "scoreBy": "TMDB",
       "voteCount": 1598,
-      "poster": "assets/posters/20267586.webp",
-      "posterCredit": "TMDB"
+      "showing": true
     },
     {
       "movieCd": "20264957",
@@ -2273,46 +2276,6 @@
       "score": 6,
       "scoreBy": "TMDB",
       "voteCount": 1,
-      "showing": false
-    },
-    {
-      "movieCd": "20266423",
-      "title": "레위기",
-      "titleEn": "Leviticus",
-      "titleOriginal": "",
-      "openedAt": "2026-10-21",
-      "audienceAcc": 3487,
-      "genres": [
-        "공포(호러)",
-        "멜로/로맨스"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261021",
-      "lastSeenAt": "20261021",
-      "days": 1,
-      "bestRank": 9,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 88,
-      "directors": [
-        "애드리언 치아렐라"
-      ],
-      "cast": [],
-      "producers": [],
-      "distributors": [
-        "(주)레드아이스 엔터테인먼트"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20266423.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "두 십대 소년은 자신이 가장 욕망하는 사람의 모습으로 변하는 폭력적인 존재로부터 도망쳐야 한다. 그리고 그 존재는, 서로의 모습을 하고 있다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1564614,
-      "score": 6.8,
-      "scoreBy": "TMDB",
-      "voteCount": 608,
       "showing": false
     }
   ]
