@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-06",
-  "latestDt": "20261206",
+  "updatedAt": "2026-12-07",
+  "latestDt": "20261207",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 179940,
+      "audienceAcc": 193922,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261206",
-      "days": 5,
+      "lastSeenAt": "20261207",
+      "days": 6,
       "bestRank": 1,
-      "rank": 1,
-      "audienceDay": 61124,
+      "rank": 2,
+      "audienceDay": 13964,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3227728,
+      "audienceAcc": 3230658,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261206",
-      "days": 71,
+      "lastSeenAt": "20261207",
+      "days": 72,
       "bestRank": 1,
-      "rank": 4,
-      "audienceDay": 19069,
+      "rank": 6,
+      "audienceDay": 2929,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,18 +103,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1085556,
+      "audienceAcc": 1113117,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261206",
-      "days": 20,
+      "lastSeenAt": "20261207",
+      "days": 21,
       "bestRank": 1,
-      "rank": 2,
-      "audienceDay": 58300,
+      "rank": 1,
+      "audienceDay": 27578,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -148,22 +148,69 @@
       "showing": true
     },
     {
+      "movieCd": "20264957",
+      "title": "폴2: 데드포인트",
+      "titleEn": "Fall 2: Deadpoint",
+      "titleOriginal": "",
+      "openedAt": "2026-11-11",
+      "audienceAcc": 297385,
+      "genres": [
+        "스릴러",
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261111",
+      "lastSeenAt": "20261207",
+      "days": 24,
+      "bestRank": 1,
+      "rank": 7,
+      "audienceDay": 1804,
+      "runtime": 98,
+      "directors": [
+        "마이클 스피어리그",
+        "피터 스피어이그"
+      ],
+      "cast": [
+        "버지니아 가드너",
+        "그레이스 캐롤라인 커리",
+        "해리엇 슬레이터",
+        "아르세마 토마스",
+        "톰 브리트니"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)바이포엠스튜디오"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20264957.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "고도 제한 해제. 숨쉬기조차 힘든 해발 3,300m. 수십 년간 출입이 금지된 가장 위험한 산, '콴'. 한 번의 실수가 죽음으로 이어지는 곳. 이곳에선 비명마저 공중분해 된다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1101412,
+      "score": 7.3,
+      "scoreBy": "TMDB",
+      "voteCount": 766,
+      "showing": true
+    },
+    {
       "movieCd": "20244970",
       "title": "슬픈 열대",
       "titleEn": "Tristes Tropiques",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 195050,
+      "audienceAcc": 198659,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261206",
-      "days": 12,
+      "lastSeenAt": "20261207",
+      "days": 13,
       "bestRank": 2,
-      "rank": 6,
-      "audienceDay": 7972,
+      "rank": 4,
+      "audienceDay": 3608,
       "runtime": 107,
       "directors": [
         "박훈정"
@@ -197,58 +244,12 @@
       "showing": true
     },
     {
-      "movieCd": "20268264",
-      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
-      "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
-      "titleOriginal": "",
-      "openedAt": "2026-11-18",
-      "audienceAcc": 118924,
-      "genres": [
-        "공연"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261118",
-      "lastSeenAt": "20261206",
-      "days": 16,
-      "bestRank": 2,
-      "rank": 7,
-      "audienceDay": 6214,
-      "runtime": 144,
-      "directors": [
-        "오윤동",
-        "송두선"
-      ],
-      "cast": [
-        "임영웅"
-      ],
-      "producers": [
-        "씨제이포디플렉스 주식회사",
-        "스크린엑스 스튜디오"
-      ],
-      "distributors": [
-        "씨제이포디플렉스 주식회사",
-        "씨지브이 아이스콘"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "",
-      "posterCredit": "",
-      "synopsis": "",
-      "synopsisCredit": "",
-      "tmdbId": null,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
-      "showing": true
-    },
-    {
       "movieCd": "20267121",
       "title": "헝거게임 50번째 추첨의 날",
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 184627,
+      "audienceAcc": 187894,
       "genres": [
         "액션",
         "스릴러",
@@ -256,11 +257,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261206",
-      "days": 19,
+      "lastSeenAt": "20261207",
+      "days": 20,
       "bestRank": 2,
-      "rank": 8,
-      "audienceDay": 5254,
+      "rank": 5,
+      "audienceDay": 3270,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -299,17 +300,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 270530,
+      "audienceAcc": 275866,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261206",
-      "days": 12,
+      "lastSeenAt": "20261207",
+      "days": 13,
       "bestRank": 2,
       "rank": 3,
-      "audienceDay": 29329,
+      "audienceDay": 5309,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -338,22 +339,64 @@
       "showing": true
     },
     {
+      "movieCd": "20264836",
+      "title": "머지않아, 이별입니다",
+      "titleEn": "Until We Meet Again",
+      "titleOriginal": "ほどなく、お別れです",
+      "openedAt": "2026-12-02",
+      "audienceAcc": 21538,
+      "genres": [
+        "드라마"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261202",
+      "lastSeenAt": "20261207",
+      "days": 4,
+      "bestRank": 4,
+      "rank": 8,
+      "audienceDay": 1779,
+      "runtime": 124,
+      "directors": [
+        "미키 타카히로"
+      ],
+      "cast": [
+        "하마베 미나미",
+        "메구로 렌"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)넥스트엔터테인먼트월드(NEW)"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20264836.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "오늘도 불합격 통보를 받은 취준생 미소라는 조문을 간 장례식장에서 한 임산부와 눈이 마주친다. 영혼이 보이는 것을 감추고 살아온 미소라는 한눈에 그녀가 이 세상 사람이 아님을 눈치챘지만 두고 온 물건을 찾아 달라는 거절 할 수 없는 부탁을 받게 된다. 미소라는 식을 준비 중인 장례 플래너 레이지에게 차마 고인의 부탁이라는 것을 밝히지 못한 채 어렵게 말을 전한다. 그러나 미소라의 특별함을 단번에 알아본 레이지는 고인의 못다 한 이야기를 들어줄 유일한 적임자로 그녀를 스카우트한다. 영혼을 보는 신입 장례 플래너 미소라와 베테랑 선배 레이지는 떠나는 이들과 남겨진 사람들의 마음에 매듭을 지어주는 가장 특별하고 아름다운 이별을 준비하게 되는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1559123,
+      "score": 5.3,
+      "scoreBy": "TMDB",
+      "voteCount": 3,
+      "showing": true
+    },
+    {
       "movieCd": "20269088",
       "title": "듄: 파트 2 특별판",
       "titleEn": "Dune: Part Two",
       "titleOriginal": "",
       "openedAt": "2026-12-02",
-      "audienceAcc": 26171,
+      "audienceAcc": 27949,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261206",
-      "days": 5,
+      "lastSeenAt": "20261207",
+      "days": 6,
       "bestRank": 5,
       "rank": 9,
-      "audienceDay": 5070,
+      "audienceDay": 1778,
       "runtime": 175,
       "directors": [
         "드니 빌뇌브"
@@ -384,6 +427,95 @@
       "showing": true
     },
     {
+      "movieCd": "20267586",
+      "title": "뉘른베르크",
+      "titleEn": "Nuremburg",
+      "titleOriginal": "",
+      "openedAt": "2026-12-02",
+      "audienceAcc": 15592,
+      "genres": [
+        "드라마",
+        "스릴러"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261205",
+      "lastSeenAt": "20261207",
+      "days": 3,
+      "bestRank": 10,
+      "rank": 10,
+      "audienceDay": 1556,
+      "runtime": 148,
+      "directors": [
+        "제임스 밴더빌트"
+      ],
+      "cast": [
+        "라미 말렉",
+        "러셀 크로우"
+      ],
+      "producers": [],
+      "distributors": [
+        "스튜디오 초이스 주식회사"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20267586.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "제2차 세계대전 종전 직후인 1945년, 나치 전범들을 단죄하기 위한 사상 초유의 국제군사재판이 독일 뉘른베르크에서 개최된다. 재판에 앞서 미 육군 군의관이자 정신과의사인 더글러스 켈리 소령은 피고인들이 재판을 받을 정신적 능력이 있는지 평가하고, 그들이 저지른 악행의 근원을 파악하라는 임무를 부여받는다. 켈리 소령은 나치 서열 2위이자 히틀러의 후계자였던 헤르만 괴링과 마주하고, 일대일 면담을 거듭하며 치열한 심리전을 펼치게 된다. 괴링은 뛰어난 달변과 카리스마로 켈리를 심리적으로 흔들려 하고, 켈리는 괴물 같은 악인이 특별한 광신자가 아닌 지극히 평범한 인간 내면의 뒤틀린 욕망에서 비롯되었다는 서늘한 진실에 다가선다. 한편 미국 수석 검사 로버트 H. 잭슨은 인류 역사상 가장 중요한 법정 투쟁을 준비하는데… 정의와 악의 경계, 인간 본성의 심연을 마주한 두 남자의 팽팽한 지적 대결이 펼쳐진다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1214931,
+      "score": 7.6,
+      "scoreBy": "TMDB",
+      "voteCount": 1598,
+      "showing": true
+    },
+    {
+      "movieCd": "20268264",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
+      "titleOriginal": "",
+      "openedAt": "2026-11-18",
+      "audienceAcc": 118924,
+      "genres": [
+        "공연"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261118",
+      "lastSeenAt": "20261206",
+      "days": 16,
+      "bestRank": 2,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 144,
+      "directors": [
+        "오윤동",
+        "송두선"
+      ],
+      "cast": [
+        "임영웅"
+      ],
+      "producers": [
+        "씨제이포디플렉스 주식회사",
+        "스크린엑스 스튜디오"
+      ],
+      "distributors": [
+        "씨제이포디플렉스 주식회사",
+        "씨지브이 아이스콘"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "",
+      "posterCredit": "",
+      "synopsis": "",
+      "synopsisCredit": "",
+      "tmdbId": null,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": false
+    },
+    {
       "movieCd": "20267848",
       "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
       "titleEn": "",
@@ -398,8 +530,8 @@
       "lastSeenAt": "20261206",
       "days": 2,
       "bestRank": 5,
-      "rank": 5,
-      "audienceDay": 16730,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 50,
       "directors": [
         "변희선"
@@ -429,138 +561,6 @@
       "score": null,
       "scoreBy": "",
       "voteCount": null,
-      "showing": true
-    },
-    {
-      "movieCd": "20267586",
-      "title": "뉘른베르크",
-      "titleEn": "Nuremburg",
-      "titleOriginal": "",
-      "openedAt": "2026-12-02",
-      "audienceAcc": 14035,
-      "genres": [
-        "드라마",
-        "스릴러"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261205",
-      "lastSeenAt": "20261206",
-      "days": 2,
-      "bestRank": 10,
-      "rank": 10,
-      "audienceDay": 3269,
-      "runtime": 148,
-      "directors": [
-        "제임스 밴더빌트"
-      ],
-      "cast": [
-        "라미 말렉",
-        "러셀 크로우"
-      ],
-      "producers": [],
-      "distributors": [
-        "스튜디오 초이스 주식회사"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20267586.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "제2차 세계대전 종전 직후인 1945년, 나치 전범들을 단죄하기 위한 사상 초유의 국제군사재판이 독일 뉘른베르크에서 개최된다. 재판에 앞서 미 육군 군의관이자 정신과의사인 더글러스 켈리 소령은 피고인들이 재판을 받을 정신적 능력이 있는지 평가하고, 그들이 저지른 악행의 근원을 파악하라는 임무를 부여받는다. 켈리 소령은 나치 서열 2위이자 히틀러의 후계자였던 헤르만 괴링과 마주하고, 일대일 면담을 거듭하며 치열한 심리전을 펼치게 된다. 괴링은 뛰어난 달변과 카리스마로 켈리를 심리적으로 흔들려 하고, 켈리는 괴물 같은 악인이 특별한 광신자가 아닌 지극히 평범한 인간 내면의 뒤틀린 욕망에서 비롯되었다는 서늘한 진실에 다가선다. 한편 미국 수석 검사 로버트 H. 잭슨은 인류 역사상 가장 중요한 법정 투쟁을 준비하는데… 정의와 악의 경계, 인간 본성의 심연을 마주한 두 남자의 팽팽한 지적 대결이 펼쳐진다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1214931,
-      "score": 7.6,
-      "scoreBy": "TMDB",
-      "voteCount": 1598,
-      "showing": true
-    },
-    {
-      "movieCd": "20264957",
-      "title": "폴2: 데드포인트",
-      "titleEn": "Fall 2: Deadpoint",
-      "titleOriginal": "",
-      "openedAt": "2026-11-11",
-      "audienceAcc": 289880,
-      "genres": [
-        "스릴러",
-        "액션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261111",
-      "lastSeenAt": "20261204",
-      "days": 23,
-      "bestRank": 1,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 98,
-      "directors": [
-        "마이클 스피어리그",
-        "피터 스피어이그"
-      ],
-      "cast": [
-        "버지니아 가드너",
-        "그레이스 캐롤라인 커리",
-        "해리엇 슬레이터",
-        "아르세마 토마스",
-        "톰 브리트니"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)바이포엠스튜디오"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20264957.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "고도 제한 해제. 숨쉬기조차 힘든 해발 3,300m. 수십 년간 출입이 금지된 가장 위험한 산, '콴'. 한 번의 실수가 죽음으로 이어지는 곳. 이곳에선 비명마저 공중분해 된다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1101412,
-      "score": 7.3,
-      "scoreBy": "TMDB",
-      "voteCount": 766,
-      "showing": false
-    },
-    {
-      "movieCd": "20264836",
-      "title": "머지않아, 이별입니다",
-      "titleEn": "Until We Meet Again",
-      "titleOriginal": "ほどなく、お別れです",
-      "openedAt": "2026-12-02",
-      "audienceAcc": 13335,
-      "genres": [
-        "드라마"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261202",
-      "lastSeenAt": "20261204",
-      "days": 3,
-      "bestRank": 4,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 124,
-      "directors": [
-        "미키 타카히로"
-      ],
-      "cast": [
-        "하마베 미나미",
-        "메구로 렌"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)넥스트엔터테인먼트월드(NEW)"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20264836.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "오늘도 불합격 통보를 받은 취준생 미소라는 조문을 간 장례식장에서 한 임산부와 눈이 마주친다. 영혼이 보이는 것을 감추고 살아온 미소라는 한눈에 그녀가 이 세상 사람이 아님을 눈치챘지만 두고 온 물건을 찾아 달라는 거절 할 수 없는 부탁을 받게 된다. 미소라는 식을 준비 중인 장례 플래너 레이지에게 차마 고인의 부탁이라는 것을 밝히지 못한 채 어렵게 말을 전한다. 그러나 미소라의 특별함을 단번에 알아본 레이지는 고인의 못다 한 이야기를 들어줄 유일한 적임자로 그녀를 스카우트한다. 영혼을 보는 신입 장례 플래너 미소라와 베테랑 선배 레이지는 떠나는 이들과 남겨진 사람들의 마음에 매듭을 지어주는 가장 특별하고 아름다운 이별을 준비하게 되는데…",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1559123,
-      "score": 5.3,
-      "scoreBy": "TMDB",
-      "voteCount": 3,
       "showing": false
     },
     {
