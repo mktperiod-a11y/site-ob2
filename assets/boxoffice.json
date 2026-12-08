@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-07",
-  "latestDt": "20261207",
+  "updatedAt": "2026-12-08",
+  "latestDt": "20261208",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 193922,
+      "audienceAcc": 208455,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261207",
-      "days": 6,
+      "lastSeenAt": "20261208",
+      "days": 7,
       "bestRank": 1,
       "rank": 2,
-      "audienceDay": 13964,
+      "audienceDay": 14533,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3230658,
+      "audienceAcc": 3233659,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261207",
-      "days": 72,
+      "lastSeenAt": "20261208",
+      "days": 73,
       "bestRank": 1,
       "rank": 6,
-      "audienceDay": 2929,
+      "audienceDay": 3001,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,18 +103,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1113117,
+      "audienceAcc": 1138219,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261207",
-      "days": 21,
+      "lastSeenAt": "20261208",
+      "days": 22,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 27578,
+      "audienceDay": 25103,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -153,18 +153,18 @@
       "titleEn": "Fall 2: Deadpoint",
       "titleOriginal": "",
       "openedAt": "2026-11-11",
-      "audienceAcc": 297385,
+      "audienceAcc": 299341,
       "genres": [
         "스릴러",
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261111",
-      "lastSeenAt": "20261207",
-      "days": 24,
+      "lastSeenAt": "20261208",
+      "days": 25,
       "bestRank": 1,
-      "rank": 7,
-      "audienceDay": 1804,
+      "rank": 10,
+      "audienceDay": 1956,
       "runtime": 98,
       "directors": [
         "마이클 스피어리그",
@@ -200,17 +200,17 @@
       "titleEn": "Tristes Tropiques",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 198659,
+      "audienceAcc": 203978,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261207",
-      "days": 13,
+      "lastSeenAt": "20261208",
+      "days": 14,
       "bestRank": 2,
       "rank": 4,
-      "audienceDay": 3608,
+      "audienceDay": 5319,
       "runtime": 107,
       "directors": [
         "박훈정"
@@ -249,7 +249,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 187894,
+      "audienceAcc": 190943,
       "genres": [
         "액션",
         "스릴러",
@@ -257,11 +257,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261207",
-      "days": 20,
+      "lastSeenAt": "20261208",
+      "days": 21,
       "bestRank": 2,
       "rank": 5,
-      "audienceDay": 3270,
+      "audienceDay": 3049,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -300,17 +300,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 275866,
+      "audienceAcc": 283954,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261207",
-      "days": 13,
+      "lastSeenAt": "20261208",
+      "days": 14,
       "bestRank": 2,
       "rank": 3,
-      "audienceDay": 5309,
+      "audienceDay": 8088,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -344,17 +344,17 @@
       "titleEn": "Until We Meet Again",
       "titleOriginal": "ほどなく、お別れです",
       "openedAt": "2026-12-02",
-      "audienceAcc": 21538,
+      "audienceAcc": 23856,
       "genres": [
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261207",
-      "days": 4,
+      "lastSeenAt": "20261208",
+      "days": 5,
       "bestRank": 4,
       "rank": 8,
-      "audienceDay": 1779,
+      "audienceDay": 2318,
       "runtime": 124,
       "directors": [
         "미키 타카히로"
@@ -381,6 +381,100 @@
       "showing": true
     },
     {
+      "movieCd": "20267848",
+      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+      "titleEn": "",
+      "titleOriginal": "",
+      "openedAt": "2026-12-05",
+      "audienceAcc": 38536,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261205",
+      "lastSeenAt": "20261208",
+      "days": 3,
+      "bestRank": 5,
+      "rank": 7,
+      "audienceDay": 2454,
+      "runtime": 50,
+      "directors": [
+        "변희선"
+      ],
+      "cast": [
+        "강은애",
+        "정재헌",
+        "전태열",
+        "이장원",
+        "조경이",
+        "김은아"
+      ],
+      "producers": [
+        "더핑크퐁컴퍼니(주)"
+      ],
+      "distributors": [
+        "더핑크퐁컴퍼니(주)"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20267848.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1791250,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": true
+    },
+    {
+      "movieCd": "20210087",
+      "title": "듄",
+      "titleEn": "DUNE",
+      "titleOriginal": "",
+      "openedAt": "2021-10-20",
+      "audienceAcc": 1715933,
+      "genres": [
+        "SF"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261111",
+      "lastSeenAt": "20261208",
+      "days": 10,
+      "bestRank": 6,
+      "rank": 9,
+      "audienceDay": 1961,
+      "runtime": 155,
+      "directors": [
+        "드니 빌뇌브"
+      ],
+      "cast": [
+        "티모시 샬라메",
+        "레베카 퍼거슨",
+        "오스카 아이삭",
+        "조슈 브롤린",
+        "제이슨 모모아",
+        "하비에르 바르뎀"
+      ],
+      "producers": [],
+      "distributors": [
+        "워너브러더스 코리아(주)"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20210087.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "10191년, 아트레이데스 가문의 후계자인 폴은 시간과 공간을 초월해 과거와 미래를 모두 볼 수 있고, 더 나은 미래를 만들 유일한 구원자인 예지된 자의 운명을 타고났다. 그리고 어떤 계시처럼 매일 꿈에서 아라키스의 행성에 있는 한 여인을 만난다. 귀족들이 지지하는 아트레이데스 가문에 대한 황제의 질투는 폴과 그 일족들을 죽음이 기다리는 아라키스로 이끄는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 438631,
+      "score": 7.8,
+      "scoreBy": "TMDB",
+      "voteCount": 15928,
+      "showing": true
+    },
+    {
       "movieCd": "20269088",
       "title": "듄: 파트 2 특별판",
       "titleEn": "Dune: Part Two",
@@ -395,8 +489,8 @@
       "lastSeenAt": "20261207",
       "days": 6,
       "bestRank": 5,
-      "rank": 9,
-      "audienceDay": 1778,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 175,
       "directors": [
         "드니 빌뇌브"
@@ -424,7 +518,7 @@
       "score": 8.1,
       "scoreBy": "TMDB",
       "voteCount": 9114,
-      "showing": true
+      "showing": false
     },
     {
       "movieCd": "20267586",
@@ -442,8 +536,8 @@
       "lastSeenAt": "20261207",
       "days": 3,
       "bestRank": 10,
-      "rank": 10,
-      "audienceDay": 1556,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 148,
       "directors": [
         "제임스 밴더빌트"
@@ -467,7 +561,7 @@
       "score": 7.6,
       "scoreBy": "TMDB",
       "voteCount": 1598,
-      "showing": true
+      "showing": false
     },
     {
       "movieCd": "20268264",
@@ -513,100 +607,6 @@
       "score": null,
       "scoreBy": "",
       "voteCount": null,
-      "showing": false
-    },
-    {
-      "movieCd": "20267848",
-      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
-      "titleEn": "",
-      "titleOriginal": "",
-      "openedAt": "2026-12-05",
-      "audienceAcc": 34529,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261205",
-      "lastSeenAt": "20261206",
-      "days": 2,
-      "bestRank": 5,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 50,
-      "directors": [
-        "변희선"
-      ],
-      "cast": [
-        "강은애",
-        "정재헌",
-        "전태열",
-        "이장원",
-        "조경이",
-        "김은아"
-      ],
-      "producers": [
-        "더핑크퐁컴퍼니(주)"
-      ],
-      "distributors": [
-        "더핑크퐁컴퍼니(주)"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20267848.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1791250,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
-      "showing": false
-    },
-    {
-      "movieCd": "20210087",
-      "title": "듄",
-      "titleEn": "DUNE",
-      "titleOriginal": "",
-      "openedAt": "2021-10-20",
-      "audienceAcc": 1705984,
-      "genres": [
-        "SF"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261111",
-      "lastSeenAt": "20261204",
-      "days": 9,
-      "bestRank": 6,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 155,
-      "directors": [
-        "드니 빌뇌브"
-      ],
-      "cast": [
-        "티모시 샬라메",
-        "레베카 퍼거슨",
-        "오스카 아이삭",
-        "조슈 브롤린",
-        "제이슨 모모아",
-        "하비에르 바르뎀"
-      ],
-      "producers": [],
-      "distributors": [
-        "워너브러더스 코리아(주)"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20210087.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "10191년, 아트레이데스 가문의 후계자인 폴은 시간과 공간을 초월해 과거와 미래를 모두 볼 수 있고, 더 나은 미래를 만들 유일한 구원자인 예지된 자의 운명을 타고났다. 그리고 어떤 계시처럼 매일 꿈에서 아라키스의 행성에 있는 한 여인을 만난다. 귀족들이 지지하는 아트레이데스 가문에 대한 황제의 질투는 폴과 그 일족들을 죽음이 기다리는 아라키스로 이끄는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 438631,
-      "score": 7.8,
-      "scoreBy": "TMDB",
-      "voteCount": 15928,
       "showing": false
     },
     {
