@@ -3,6 +3,52 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20246036",
+      "title": "킬링타임",
+      "titleEn": "Killing Time",
+      "titleOriginal": "",
+      "openedAt": "2026-10-21",
+      "audienceAcc": 20426,
+      "genres": [
+        "공포(호러)",
+        "스릴러"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261021",
+      "lastSeenAt": "20261026",
+      "days": 5,
+      "bestRank": 7,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 83,
+      "directors": [
+        "장준엽"
+      ],
+      "cast": [
+        "류혜영",
+        "남윤수"
+      ],
+      "producers": [
+        "에스엘엘중앙(주)",
+        "(주)영화사 안다미로"
+      ],
+      "distributors": [
+        "주식회사 더타이틀"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20246036.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "인터넷 방송 중 발생한 사망 사고로 나락에 떨어진 몰카 크루 ‘킬링타임’. 방송을 그만두고 자숙하던 ‘킬링타임’의 스트리머 ‘연우’는 ‘주원’의 제안으로 새로운 콘텐츠 촬영을 위해 폐병원을 찾는다. 하지만 촬영이 시작되자 정체불명의 존재가 크루들을 위협하고 더는 물러설 곳이 없던 크루들은 이제 반대로 생존을 위해 달려야 한다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1376681,
+      "score": 6,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
+      "showing": false
+    },
+    {
       "movieCd": "20266423",
       "title": "레위기",
       "titleEn": "Leviticus",

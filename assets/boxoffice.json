@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-10",
-  "latestDt": "20261210",
+  "updatedAt": "2026-12-11",
+  "latestDt": "20261211",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 236773,
+      "audienceAcc": 253668,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261210",
-      "days": 9,
+      "lastSeenAt": "20261211",
+      "days": 10,
       "bestRank": 1,
       "rank": 2,
-      "audienceDay": 12648,
+      "audienceDay": 17180,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3245472,
+      "audienceAcc": 3250159,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261210",
-      "days": 75,
+      "lastSeenAt": "20261211",
+      "days": 76,
       "bestRank": 1,
-      "rank": 4,
-      "audienceDay": 8097,
+      "rank": 6,
+      "audienceDay": 4687,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,18 +103,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1196288,
+      "audienceAcc": 1225213,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261210",
-      "days": 24,
+      "lastSeenAt": "20261211",
+      "days": 25,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 28150,
+      "audienceDay": 28912,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -153,17 +153,17 @@
       "titleEn": "Tristes Tropiques",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 210884,
+      "audienceAcc": 214269,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261210",
-      "days": 16,
+      "lastSeenAt": "20261211",
+      "days": 17,
       "bestRank": 2,
       "rank": 7,
-      "audienceDay": 3632,
+      "audienceDay": 3382,
       "runtime": 107,
       "directors": [
         "박훈정"
@@ -202,7 +202,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 196371,
+      "audienceAcc": 199555,
       "genres": [
         "액션",
         "스릴러",
@@ -210,11 +210,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261210",
-      "days": 23,
+      "lastSeenAt": "20261211",
+      "days": 24,
       "bestRank": 2,
       "rank": 8,
-      "audienceDay": 3056,
+      "audienceDay": 3182,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -253,17 +253,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 300041,
+      "audienceAcc": 309967,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261210",
-      "days": 16,
+      "lastSeenAt": "20261211",
+      "days": 17,
       "bestRank": 2,
       "rank": 3,
-      "audienceDay": 9183,
+      "audienceDay": 9875,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -297,17 +297,17 @@
       "titleEn": "Even If This Love Disappears from the World Tonight",
       "titleOriginal": "今夜、世界からこの恋が消えても",
       "openedAt": "2022-11-30",
-      "audienceAcc": 1287955,
+      "audienceAcc": 1296888,
       "genres": [
         "멜로/로맨스"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261210",
-      "days": 2,
+      "lastSeenAt": "20261211",
+      "days": 3,
       "bestRank": 3,
-      "rank": 5,
-      "audienceDay": 6642,
+      "rank": 4,
+      "audienceDay": 8933,
       "runtime": 121,
       "directors": [
         "미키 타카히로"
@@ -342,17 +342,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 15501,
+      "audienceAcc": 22965,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261210",
-      "days": 2,
+      "lastSeenAt": "20261211",
+      "days": 3,
       "bestRank": 4,
-      "rank": 6,
-      "audienceDay": 5815,
+      "rank": 5,
+      "audienceDay": 7464,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -382,17 +382,17 @@
       "titleEn": "Dune: Part Two",
       "titleOriginal": "",
       "openedAt": "2026-12-02",
-      "audienceAcc": 34163,
+      "audienceAcc": 36379,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261210",
-      "days": 7,
+      "lastSeenAt": "20261211",
+      "days": 8,
       "bestRank": 5,
-      "rank": 9,
-      "audienceDay": 2624,
+      "rank": 10,
+      "audienceDay": 2216,
       "runtime": 175,
       "directors": [
         "드니 빌뇌브"
@@ -423,6 +423,54 @@
       "showing": true
     },
     {
+      "movieCd": "20267848",
+      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+      "titleEn": "",
+      "titleOriginal": "",
+      "openedAt": "2026-12-05",
+      "audienceAcc": 43821,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261205",
+      "lastSeenAt": "20261211",
+      "days": 4,
+      "bestRank": 5,
+      "rank": 9,
+      "audienceDay": 2339,
+      "runtime": 50,
+      "directors": [
+        "변희선"
+      ],
+      "cast": [
+        "강은애",
+        "정재헌",
+        "전태열",
+        "이장원",
+        "조경이",
+        "김은아"
+      ],
+      "producers": [
+        "더핑크퐁컴퍼니(주)"
+      ],
+      "distributors": [
+        "더핑크퐁컴퍼니(주)"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20267848.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1791250,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": true
+    },
+    {
       "movieCd": "20266189",
       "title": "여전히 찬란하게",
       "titleEn": "STILL SHINING",
@@ -437,8 +485,8 @@
       "lastSeenAt": "20261210",
       "days": 13,
       "bestRank": 6,
-      "rank": 10,
-      "audienceDay": 2387,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 117,
       "directors": [
         "송일곤"
@@ -468,7 +516,7 @@
       "score": 10,
       "scoreBy": "TMDB",
       "voteCount": 1,
-      "showing": true
+      "showing": false
     },
     {
       "movieCd": "20236295",
@@ -652,54 +700,6 @@
       "score": 5.3,
       "scoreBy": "TMDB",
       "voteCount": 3,
-      "showing": false
-    },
-    {
-      "movieCd": "20267848",
-      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
-      "titleEn": "",
-      "titleOriginal": "",
-      "openedAt": "2026-12-05",
-      "audienceAcc": 38536,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261205",
-      "lastSeenAt": "20261208",
-      "days": 3,
-      "bestRank": 5,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 50,
-      "directors": [
-        "변희선"
-      ],
-      "cast": [
-        "강은애",
-        "정재헌",
-        "전태열",
-        "이장원",
-        "조경이",
-        "김은아"
-      ],
-      "producers": [
-        "더핑크퐁컴퍼니(주)"
-      ],
-      "distributors": [
-        "더핑크퐁컴퍼니(주)"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20267848.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1791250,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
       "showing": false
     },
     {
@@ -2410,52 +2410,6 @@
       "score": 6.4,
       "scoreBy": "TMDB",
       "voteCount": 240,
-      "showing": false
-    },
-    {
-      "movieCd": "20246036",
-      "title": "킬링타임",
-      "titleEn": "Killing Time",
-      "titleOriginal": "",
-      "openedAt": "2026-10-21",
-      "audienceAcc": 20426,
-      "genres": [
-        "공포(호러)",
-        "스릴러"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261021",
-      "lastSeenAt": "20261026",
-      "days": 5,
-      "bestRank": 7,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 83,
-      "directors": [
-        "장준엽"
-      ],
-      "cast": [
-        "류혜영",
-        "남윤수"
-      ],
-      "producers": [
-        "에스엘엘중앙(주)",
-        "(주)영화사 안다미로"
-      ],
-      "distributors": [
-        "주식회사 더타이틀"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20246036.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "인터넷 방송 중 발생한 사망 사고로 나락에 떨어진 몰카 크루 ‘킬링타임’. 방송을 그만두고 자숙하던 ‘킬링타임’의 스트리머 ‘연우’는 ‘주원’의 제안으로 새로운 콘텐츠 촬영을 위해 폐병원을 찾는다. 하지만 촬영이 시작되자 정체불명의 존재가 크루들을 위협하고 더는 물러설 곳이 없던 크루들은 이제 반대로 생존을 위해 달려야 한다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1376681,
-      "score": 6,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
       "showing": false
     }
   ]
