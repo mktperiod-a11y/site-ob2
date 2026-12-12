@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-11",
-  "latestDt": "20261211",
+  "updatedAt": "2026-12-12",
+  "latestDt": "20261212",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 253668,
+      "audienceAcc": 301043,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261211",
-      "days": 10,
+      "lastSeenAt": "20261212",
+      "days": 11,
       "bestRank": 1,
-      "rank": 2,
-      "audienceDay": 17180,
+      "rank": 1,
+      "audienceDay": 47344,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3250159,
+      "audienceAcc": 3269579,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261211",
-      "days": 76,
+      "lastSeenAt": "20261212",
+      "days": 77,
       "bestRank": 1,
-      "rank": 6,
-      "audienceDay": 4687,
+      "rank": 3,
+      "audienceDay": 19420,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,18 +103,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1225213,
+      "audienceAcc": 1270554,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261211",
-      "days": 25,
+      "lastSeenAt": "20261212",
+      "days": 26,
       "bestRank": 1,
-      "rank": 1,
-      "audienceDay": 28912,
+      "rank": 2,
+      "audienceDay": 45336,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -148,52 +148,49 @@
       "showing": true
     },
     {
-      "movieCd": "20244970",
-      "title": "슬픈 열대",
-      "titleEn": "Tristes Tropiques",
+      "movieCd": "20268264",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
       "titleOriginal": "",
-      "openedAt": "2026-11-25",
-      "audienceAcc": 214269,
+      "openedAt": "2026-11-18",
+      "audienceAcc": 132017,
       "genres": [
-        "액션"
+        "공연"
       ],
       "type": "영화",
-      "firstSeenAt": "20261125",
-      "lastSeenAt": "20261211",
+      "firstSeenAt": "20261118",
+      "lastSeenAt": "20261212",
       "days": 17,
       "bestRank": 2,
-      "rank": 7,
-      "audienceDay": 3382,
-      "runtime": 107,
+      "rank": 8,
+      "audienceDay": 5380,
+      "runtime": 144,
       "directors": [
-        "박훈정"
+        "오윤동",
+        "송두선"
       ],
       "cast": [
-        "이신영",
-        "박유림",
-        "김명민",
-        "박해수",
-        "임백굉",
-        "진이문"
+        "임영웅"
       ],
       "producers": [
-        "(주)영화사 금월",
-        "(주)스튜디오앤뉴"
+        "씨제이포디플렉스 주식회사",
+        "스크린엑스 스튜디오"
       ],
       "distributors": [
-        "(주)마인드마크"
+        "씨제이포디플렉스 주식회사",
+        "씨지브이 아이스콘"
       ],
-      "rating": "청소년관람불가",
+      "rating": "전체관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "poster": "assets/posters/20244970.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "버려진 아이들을 킬러로 키워낸 조직 슬픈 열대의 절대자 사부가 살해당했다. 정글을 지배하던 공포의 대상이 사라지자, 형제처럼 자란 조직원들 사이에 균열과 의심이 걷잡을 수 없이 번져가고 그 틈을 타 오랜 동업자들마저 그의 빈자리를 차지하기 위해 움직이기 시작하는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1317410,
-      "score": 2,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
+      "poster": "",
+      "posterCredit": "",
+      "synopsis": "",
+      "synopsisCredit": "",
+      "tmdbId": null,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
       "showing": true
     },
     {
@@ -202,7 +199,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 199555,
+      "audienceAcc": 203307,
       "genres": [
         "액션",
         "스릴러",
@@ -210,11 +207,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261211",
-      "days": 24,
+      "lastSeenAt": "20261212",
+      "days": 25,
       "bestRank": 2,
-      "rank": 8,
-      "audienceDay": 3182,
+      "rank": 10,
+      "audienceDay": 3752,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -253,17 +250,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 309967,
+      "audienceAcc": 326248,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261211",
-      "days": 17,
+      "lastSeenAt": "20261212",
+      "days": 18,
       "bestRank": 2,
-      "rank": 3,
-      "audienceDay": 9875,
+      "rank": 4,
+      "audienceDay": 16105,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -297,17 +294,17 @@
       "titleEn": "Even If This Love Disappears from the World Tonight",
       "titleOriginal": "今夜、世界からこの恋が消えても",
       "openedAt": "2022-11-30",
-      "audienceAcc": 1296888,
+      "audienceAcc": 1310273,
       "genres": [
         "멜로/로맨스"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261211",
-      "days": 3,
+      "lastSeenAt": "20261212",
+      "days": 4,
       "bestRank": 3,
-      "rank": 4,
-      "audienceDay": 8933,
+      "rank": 6,
+      "audienceDay": 13385,
       "runtime": 121,
       "directors": [
         "미키 타카히로"
@@ -342,17 +339,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 22965,
+      "audienceAcc": 36670,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261211",
-      "days": 3,
+      "lastSeenAt": "20261212",
+      "days": 4,
       "bestRank": 4,
       "rank": 5,
-      "audienceDay": 7464,
+      "audienceDay": 13704,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -382,17 +379,17 @@
       "titleEn": "Dune: Part Two",
       "titleOriginal": "",
       "openedAt": "2026-12-02",
-      "audienceAcc": 36379,
+      "audienceAcc": 41062,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261211",
-      "days": 8,
+      "lastSeenAt": "20261212",
+      "days": 9,
       "bestRank": 5,
-      "rank": 10,
-      "audienceDay": 2216,
+      "rank": 9,
+      "audienceDay": 4683,
       "runtime": 175,
       "directors": [
         "드니 빌뇌브"
@@ -428,17 +425,17 @@
       "titleEn": "",
       "titleOriginal": "",
       "openedAt": "2026-12-05",
-      "audienceAcc": 43821,
+      "audienceAcc": 53562,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261205",
-      "lastSeenAt": "20261211",
-      "days": 4,
+      "lastSeenAt": "20261212",
+      "days": 5,
       "bestRank": 5,
-      "rank": 9,
-      "audienceDay": 2339,
+      "rank": 7,
+      "audienceDay": 9741,
       "runtime": 50,
       "directors": [
         "변희선"
@@ -469,6 +466,55 @@
       "scoreBy": "",
       "voteCount": null,
       "showing": true
+    },
+    {
+      "movieCd": "20244970",
+      "title": "슬픈 열대",
+      "titleEn": "Tristes Tropiques",
+      "titleOriginal": "",
+      "openedAt": "2026-11-25",
+      "audienceAcc": 214269,
+      "genres": [
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261125",
+      "lastSeenAt": "20261211",
+      "days": 17,
+      "bestRank": 2,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 107,
+      "directors": [
+        "박훈정"
+      ],
+      "cast": [
+        "이신영",
+        "박유림",
+        "김명민",
+        "박해수",
+        "임백굉",
+        "진이문"
+      ],
+      "producers": [
+        "(주)영화사 금월",
+        "(주)스튜디오앤뉴"
+      ],
+      "distributors": [
+        "(주)마인드마크"
+      ],
+      "rating": "청소년관람불가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20244970.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "버려진 아이들을 킬러로 키워낸 조직 슬픈 열대의 절대자 사부가 살해당했다. 정글을 지배하던 공포의 대상이 사라지자, 형제처럼 자란 조직원들 사이에 균열과 의심이 걷잡을 수 없이 번져가고 그 틈을 타 오랜 동업자들마저 그의 빈자리를 차지하기 위해 움직이기 시작하는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1317410,
+      "score": 2,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
+      "showing": false
     },
     {
       "movieCd": "20266189",
@@ -789,52 +835,6 @@
       "score": 7.6,
       "scoreBy": "TMDB",
       "voteCount": 1598,
-      "showing": false
-    },
-    {
-      "movieCd": "20268264",
-      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
-      "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
-      "titleOriginal": "",
-      "openedAt": "2026-11-18",
-      "audienceAcc": 118924,
-      "genres": [
-        "공연"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261118",
-      "lastSeenAt": "20261206",
-      "days": 16,
-      "bestRank": 2,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 144,
-      "directors": [
-        "오윤동",
-        "송두선"
-      ],
-      "cast": [
-        "임영웅"
-      ],
-      "producers": [
-        "씨제이포디플렉스 주식회사",
-        "스크린엑스 스튜디오"
-      ],
-      "distributors": [
-        "씨제이포디플렉스 주식회사",
-        "씨지브이 아이스콘"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "",
-      "posterCredit": "",
-      "synopsis": "",
-      "synopsisCredit": "",
-      "tmdbId": null,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
       "showing": false
     },
     {
@@ -1250,9 +1250,9 @@
       "synopsis": "치열한 경쟁률을 뚫고 최종면접에 오른 6명의 지원자. 한 달간 팀 토론을 준비하며 전원 합격을 꿈꾸던 이들에게 제한시간 2시간 동안 단 1명의 합격자를 직접 뽑으라는 과제가 주어진다. 관찰 카메라의 압박 속에 합격자를 가려내기 위한 토론과 투표를 이어가던 중 그들은 각자의 이름이 적힌 의문의 봉투를 발견한다. 봉투가 열릴 때마다 진실을 알 수 없는 비밀들이 공개되고, 공정한 경쟁을 약속했던 최종면접은 걷잡을 수 없는 폭로전으로 치닫는데...",
       "synopsisCredit": "TMDB",
       "tmdbId": 1545057,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
+      "score": 8,
+      "scoreBy": "TMDB",
+      "voteCount": 2,
       "showing": false
     },
     {
@@ -2314,102 +2314,6 @@
       "score": 8,
       "scoreBy": "TMDB",
       "voteCount": 1,
-      "showing": false
-    },
-    {
-      "movieCd": "20256308",
-      "title": "인턴",
-      "titleEn": "The Intern",
-      "titleOriginal": "",
-      "openedAt": "2026-09-16",
-      "audienceAcc": 908419,
-      "genres": [
-        "드라마"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20260904",
-      "lastSeenAt": "20261027",
-      "days": 34,
-      "bestRank": 1,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 132,
-      "directors": [
-        "김도영"
-      ],
-      "cast": [
-        "최민식",
-        "한소희",
-        "김준한",
-        "류혜영",
-        "김금순",
-        "박예니"
-      ],
-      "producers": [
-        "앤솔로지스튜디오(주)",
-        "워너브러더스 코리아(주)"
-      ],
-      "distributors": [
-        "워너브러더스 코리아(주)"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20256308.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "창업 3년 만에 100억대 매출을 달성하며 브랜드 WOO22를 패션 업계의 다크호스로 성장시킨 젊은 CEO 선우. 성공을 향해 쉼 없이 달려온 열정 과부하 상태의 그녀 앞에 막내로 입사한 실버 인턴 기호가 나타난다. 경력 37년 사회생활 만렙의 베테랑이지만, 낯선 디지털 업무 환경과 자유분방한 문화에 좀처럼 적응하지 못하던 기호. 그러나 특유의 성실함과 인간미 넘치는 소통이 선우의 마음을 움직이고 모든 점에서 전혀 다른 두 사람은 서로에게 없는 시선과 경험을 나누며 쉼 없이 달리던 일상에 뜻밖의 온기를 더하는데…",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 607833,
-      "score": 7,
-      "scoreBy": "TMDB",
-      "voteCount": 3,
-      "showing": false
-    },
-    {
-      "movieCd": "20264015",
-      "title": "베러티",
-      "titleEn": "Verity",
-      "titleOriginal": "",
-      "openedAt": "2026-10-22",
-      "audienceAcc": 29707,
-      "genres": [
-        "범죄",
-        "드라마",
-        "미스터리",
-        "멜로/로맨스",
-        "스릴러"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261022",
-      "lastSeenAt": "20261027",
-      "days": 6,
-      "bestRank": 5,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 116,
-      "directors": [
-        "마이클 쇼월터"
-      ],
-      "cast": [
-        "앤 해서웨이",
-        "다코타 존슨",
-        "조쉬 하트넷"
-      ],
-      "producers": [],
-      "distributors": [
-        "소니픽쳐스엔터테인먼트코리아주식회사극장배급지점"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20264015.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "어머니를 암으로 떠나보내고 생활고에 허덕이던 무명 소설가 로웬 애슐리에게 믿기 힘든 제안이 찾아온다. 베스트셀러 작가 베리티 크로포드의 남편 제레미가 사고로 집필을 이어갈 수 없게 된 아내를 대신해 인기 시리즈의 남은 세 권을 완성해 달라고 의뢰한 것. 자료를 정리하기 위해 크로포드 저택에 머물게 된 로웬은 침대에 누운 채 아무 반응도 없는 베리티의 서재에서 미완성 자전적 원고 하나를 발견한다. 그 안에는 한 여자의 소름 끼치는 고백과 입에 담기 어려운 비밀이 빼곡히 적혀 있다. 아무도 몰라야 할 글을 읽어버린 로웬은 점점 제레미에게 이끌리고, 저택 안에서 벌어지는 설명할 수 없는 일들과 함께 진실과 조작의 경계가 허물어지는 위험한 심리전에 갇혀가는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1283515,
-      "score": 6.4,
-      "scoreBy": "TMDB",
-      "voteCount": 240,
       "showing": false
     }
   ]
