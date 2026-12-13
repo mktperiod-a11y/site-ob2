@@ -46,8 +46,7 @@
       "tmdbId": 1283515,
       "score": 6.4,
       "scoreBy": "TMDB",
-      "voteCount": 240,
-      "showing": false
+      "voteCount": 240
     },
     {
       "movieCd": "20256308",
@@ -95,8 +94,7 @@
       "tmdbId": 607833,
       "score": 7,
       "scoreBy": "TMDB",
-      "voteCount": 3,
-      "showing": false
+      "voteCount": 3
     },
     {
       "movieCd": "20246036",

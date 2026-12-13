@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-12",
-  "latestDt": "20261212",
+  "updatedAt": "2026-12-13",
+  "latestDt": "20261213",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 301043,
+      "audienceAcc": 343367,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261212",
-      "days": 11,
+      "lastSeenAt": "20261213",
+      "days": 12,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 47344,
+      "audienceDay": 42305,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3269579,
+      "audienceAcc": 3289528,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261212",
-      "days": 77,
+      "lastSeenAt": "20261213",
+      "days": 78,
       "bestRank": 1,
       "rank": 3,
-      "audienceDay": 19420,
+      "audienceDay": 19949,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,18 +103,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1270554,
+      "audienceAcc": 1308061,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261212",
-      "days": 26,
+      "lastSeenAt": "20261213",
+      "days": 27,
       "bestRank": 1,
       "rank": 2,
-      "audienceDay": 45336,
+      "audienceDay": 37499,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -153,17 +153,17 @@
       "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 132017,
+      "audienceAcc": 136615,
       "genres": [
         "공연"
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261212",
-      "days": 17,
+      "lastSeenAt": "20261213",
+      "days": 18,
       "bestRank": 2,
       "rank": 8,
-      "audienceDay": 5380,
+      "audienceDay": 4598,
       "runtime": 144,
       "directors": [
         "오윤동",
@@ -199,7 +199,7 @@
       "titleEn": "The Hunger Games: Sunrise on the Reaping",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 203307,
+      "audienceAcc": 206429,
       "genres": [
         "액션",
         "스릴러",
@@ -207,11 +207,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261212",
-      "days": 25,
+      "lastSeenAt": "20261213",
+      "days": 26,
       "bestRank": 2,
       "rank": 10,
-      "audienceDay": 3752,
+      "audienceDay": 3117,
       "runtime": 158,
       "directors": [
         "프란시스 로렌스"
@@ -250,17 +250,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 326248,
+      "audienceAcc": 340831,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261212",
-      "days": 18,
+      "lastSeenAt": "20261213",
+      "days": 19,
       "bestRank": 2,
       "rank": 4,
-      "audienceDay": 16105,
+      "audienceDay": 14584,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -294,17 +294,17 @@
       "titleEn": "Even If This Love Disappears from the World Tonight",
       "titleOriginal": "今夜、世界からこの恋が消えても",
       "openedAt": "2022-11-30",
-      "audienceAcc": 1310273,
+      "audienceAcc": 1322990,
       "genres": [
         "멜로/로맨스"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261212",
-      "days": 4,
+      "lastSeenAt": "20261213",
+      "days": 5,
       "bestRank": 3,
-      "rank": 6,
-      "audienceDay": 13385,
+      "rank": 5,
+      "audienceDay": 12717,
       "runtime": 121,
       "directors": [
         "미키 타카히로"
@@ -339,17 +339,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 36670,
+      "audienceAcc": 49205,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261212",
-      "days": 4,
+      "lastSeenAt": "20261213",
+      "days": 5,
       "bestRank": 4,
-      "rank": 5,
-      "audienceDay": 13704,
+      "rank": 6,
+      "audienceDay": 12536,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -379,17 +379,17 @@
       "titleEn": "Dune: Part Two",
       "titleOriginal": "",
       "openedAt": "2026-12-02",
-      "audienceAcc": 41062,
+      "audienceAcc": 45357,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261202",
-      "lastSeenAt": "20261212",
-      "days": 9,
+      "lastSeenAt": "20261213",
+      "days": 10,
       "bestRank": 5,
       "rank": 9,
-      "audienceDay": 4683,
+      "audienceDay": 4295,
       "runtime": 175,
       "directors": [
         "드니 빌뇌브"
@@ -425,17 +425,17 @@
       "titleEn": "",
       "titleOriginal": "",
       "openedAt": "2026-12-05",
-      "audienceAcc": 53562,
+      "audienceAcc": 63422,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261205",
-      "lastSeenAt": "20261212",
-      "days": 5,
+      "lastSeenAt": "20261213",
+      "days": 6,
       "bestRank": 5,
       "rank": 7,
-      "audienceDay": 9741,
+      "audienceDay": 9860,
       "runtime": 50,
       "directors": [
         "변희선"
