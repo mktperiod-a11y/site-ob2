@@ -3,6 +3,48 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20266764",
+      "title": "그대, 별처럼",
+      "titleEn": "You, Like a Star",
+      "titleOriginal": "汝、星のごとく",
+      "openedAt": "2026-10-28",
+      "audienceAcc": 13719,
+      "genres": [
+        "멜로/로맨스"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261028",
+      "lastSeenAt": "20261030",
+      "days": 2,
+      "bestRank": 9,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 134,
+      "directors": [
+        "후지이 미치히토"
+      ],
+      "cast": [
+        "요코하마 류세이",
+        "히로세 스즈"
+      ],
+      "producers": [],
+      "distributors": [
+        "롯데컬처웍스(주)롯데시네마"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20266764.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "아름다운 바다와 하늘이 펼쳐진 세토 내해의 어느 섬. 섬으로 전학 온 카이와, 이 섬에서 자란 아키미. 두 사람은 모두 축복받지 못한 가정환경 속에서 마음의 응어리를 안고 살아왔고, 서로에게 유일한 버팀목이 되어 사랑에 빠진다. 꿈을 이루기 위해 도쿄로 향하는 카이와, 가족을 위해 섬에 남아 일하는 아키미. 그런 두 사람에게 무정하게도 수많은 ‘갈림길’이 들이닥친다. “나는 사랑하는 사람을 위해 내 인생을 망치고 싶어.” 15년에 걸친 길고 긴 사랑의 끝에, 두 사람이 내린 선택은 무엇일까.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1590933,
+      "score": 8,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
+      "showing": false
+    },
+    {
       "movieCd": "20264015",
       "title": "베러티",
       "titleEn": "Verity",
