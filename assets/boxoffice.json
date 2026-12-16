@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-15",
-  "latestDt": "20261215",
+  "updatedAt": "2026-12-16",
+  "latestDt": "20261216",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 365329,
+      "audienceAcc": 369544,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261215",
-      "days": 14,
+      "lastSeenAt": "20261216",
+      "days": 15,
       "bestRank": 1,
-      "rank": 2,
-      "audienceDay": 11186,
+      "rank": 4,
+      "audienceDay": 4178,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3299073,
+      "audienceAcc": 3300000,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261215",
-      "days": 80,
+      "lastSeenAt": "20261216",
+      "days": 81,
       "bestRank": 1,
-      "rank": 6,
-      "audienceDay": 4085,
+      "rank": 8,
+      "audienceDay": 916,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -98,23 +98,72 @@
       "showing": true
     },
     {
+      "movieCd": "20250808",
+      "title": "어벤져스: 둠스데이",
+      "titleEn": "Avengers: Doomsday",
+      "titleOriginal": "",
+      "openedAt": "2026-12-16",
+      "audienceAcc": 677361,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "SF"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261216",
+      "lastSeenAt": "20261216",
+      "days": 1,
+      "bestRank": 1,
+      "rank": 1,
+      "audienceDay": 676479,
+      "runtime": 149,
+      "directors": [
+        "안소니 루소",
+        "조 루소"
+      ],
+      "cast": [
+        "로버트 다우니 주니어",
+        "크리스 에반스",
+        "크리스 헴스워스",
+        "페드로 파스칼",
+        "톰 히들스턴",
+        "바네사 커비"
+      ],
+      "producers": [],
+      "distributors": [
+        "월트디즈니컴퍼니코리아 유한책임회사"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "showing": true,
+      "synopsis": "천재 과학자 빅터에서 세상을 위협하는 절대적 존재로 거듭난 닥터 둠. 신의 경지에 오른 그의 등장과 함께 둠의 시대가 열리고 전 세계는 사상 초유의 위기에 직면한다. 닥터 둠에 맞서기 위해 서로 다른 세계의 히어로들이 새로운 어벤져스로 다시 뭉치고 마침내 모두의 운명을 건 피할 수 없는 전쟁의 서막이 오르는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1003596,
+      "score": 6.9,
+      "scoreBy": "TMDB",
+      "voteCount": 104,
+      "poster": "assets/posters/20250808.webp",
+      "posterCredit": "TMDB"
+    },
+    {
       "movieCd": "20247221",
       "title": "폭설",
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1351473,
+      "audienceAcc": 1356317,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261215",
-      "days": 29,
+      "lastSeenAt": "20261216",
+      "days": 30,
       "bestRank": 1,
-      "rank": 1,
-      "audienceDay": 24452,
+      "rank": 3,
+      "audienceDay": 4806,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -148,22 +197,68 @@
       "showing": true
     },
     {
+      "movieCd": "20262701",
+      "title": "듄: 파트 3",
+      "titleEn": "Dune: Part Three",
+      "titleOriginal": "",
+      "openedAt": "2026-12-16",
+      "audienceAcc": 108372,
+      "genres": [
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261216",
+      "lastSeenAt": "20261216",
+      "days": 1,
+      "bestRank": 2,
+      "rank": 2,
+      "audienceDay": 105230,
+      "runtime": 150,
+      "directors": [
+        "드니 빌뇌브"
+      ],
+      "cast": [
+        "티모시 샬라메",
+        "젠데이아 콜먼",
+        "제이슨 모모아",
+        "플로렌스 퓨",
+        "레베카 퍼거슨",
+        "이삭 드 번콜"
+      ],
+      "producers": [],
+      "distributors": [
+        "워너브러더스 코리아(주)"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "showing": true,
+      "synopsis": "절대 권력을 상속받은 폴이 피할 수 없는 운명을 선택하며 마주하게 되는 거대한 전쟁과 갈등을 그린 액션 블록버스터",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1170608,
+      "score": 6.8,
+      "scoreBy": "TMDB",
+      "voteCount": 117,
+      "poster": "assets/posters/20262701.webp",
+      "posterCredit": "TMDB"
+    },
+    {
       "movieCd": "20268264",
       "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 139909,
+      "audienceAcc": 140681,
       "genres": [
         "공연"
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261215",
-      "days": 19,
+      "lastSeenAt": "20261216",
+      "days": 20,
       "bestRank": 2,
-      "rank": 10,
-      "audienceDay": 2083,
+      "rank": 9,
+      "audienceDay": 772,
       "runtime": 144,
       "directors": [
         "오윤동",
@@ -194,73 +289,22 @@
       "showing": true
     },
     {
-      "movieCd": "20267121",
-      "title": "헝거게임 50번째 추첨의 날",
-      "titleEn": "The Hunger Games: Sunrise on the Reaping",
-      "titleOriginal": "",
-      "openedAt": "2026-11-18",
-      "audienceAcc": 210563,
-      "genres": [
-        "액션",
-        "스릴러",
-        "어드벤처"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261118",
-      "lastSeenAt": "20261215",
-      "days": 28,
-      "bestRank": 2,
-      "rank": 9,
-      "audienceDay": 2101,
-      "runtime": 158,
-      "directors": [
-        "프란시스 로렌스"
-      ],
-      "cast": [
-        "조셉 자다",
-        "맥케나 그레이스",
-        "엘 패닝",
-        "랄프 파인즈",
-        "제시 플레먼스",
-        "글렌 클로즈"
-      ],
-      "producers": [
-        "(주)누리픽쳐스"
-      ],
-      "distributors": [
-        "(주)누리픽쳐스",
-        "메가박스중앙(주)"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20267121.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "캐피톨을 비웃어 ‘역대 최하점’을 받은 흙수저 소년 헤이미치. 모두가 소년이 가장 먼저 죽을 것이라며 돈을 걸 때, 1점짜리 천재의 머릿속엔 이미 데스게임의 룰을 부술 완벽한 설계가 끝나 있었다. 생존율 0%, 맹독의 숲에 던져진 48명의 희생양, 오직 완력만 믿고 돌진하는 엘리트들 사이에서 헤이미치의 진짜 사냥감은 다른 참가자가 아닌 ‘시스템’ 그 자체다. 무기는 필요 없다. 오직 지능으로 판을 지배하는 1점짜리 천재의 뇌지컬 생존기가 폭발한다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1300968,
-      "score": 8.1,
-      "scoreBy": "TMDB",
-      "voteCount": 20,
-      "showing": true
-    },
-    {
       "movieCd": "20264608",
       "title": "헥스: 마녀왕국",
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 351558,
+      "audienceAcc": 355128,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261215",
-      "days": 21,
+      "lastSeenAt": "20261216",
+      "days": 22,
       "bestRank": 2,
       "rank": 5,
-      "audienceDay": 6330,
+      "audienceDay": 3569,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -294,17 +338,17 @@
       "titleEn": "Even If This Love Disappears from the World Tonight",
       "titleOriginal": "今夜、世界からこの恋が消えても",
       "openedAt": "2022-11-30",
-      "audienceAcc": 1335257,
+      "audienceAcc": 1335957,
       "genres": [
         "멜로/로맨스"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261215",
-      "days": 7,
+      "lastSeenAt": "20261216",
+      "days": 8,
       "bestRank": 3,
-      "rank": 3,
-      "audienceDay": 6750,
+      "rank": 10,
+      "audienceDay": 665,
       "runtime": 121,
       "directors": [
         "미키 타카히로"
@@ -339,17 +383,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 61668,
+      "audienceAcc": 63123,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261215",
-      "days": 7,
+      "lastSeenAt": "20261216",
+      "days": 8,
       "bestRank": 3,
-      "rank": 4,
-      "audienceDay": 6677,
+      "rank": 6,
+      "audienceDay": 1445,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -374,68 +418,22 @@
       "showing": true
     },
     {
-      "movieCd": "20269088",
-      "title": "듄: 파트 2 특별판",
-      "titleEn": "Dune: Part Two",
-      "titleOriginal": "",
-      "openedAt": "2026-12-02",
-      "audienceAcc": 49854,
-      "genres": [
-        "액션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261202",
-      "lastSeenAt": "20261215",
-      "days": 12,
-      "bestRank": 5,
-      "rank": 7,
-      "audienceDay": 2765,
-      "runtime": 175,
-      "directors": [
-        "드니 빌뇌브"
-      ],
-      "cast": [
-        "티모시 샬라메",
-        "젠데이아 콜먼",
-        "레베카 퍼거슨",
-        "조슈 브롤린",
-        "오스틴 버틀러",
-        "플로렌스 퓨"
-      ],
-      "producers": [],
-      "distributors": [
-        "워너브러더스 코리아(주)"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20269088.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "황제의 모략으로 멸문한 가문의 유일한 후계자 폴. 어머니 레이디 제시카와 간신히 목숨만 부지한 채 사막으로 도망친다. 그곳에서 만난 반란군들과 숨어 지내다 그들과 함께 황제의 모든 것을 파괴할 전투를 준비한다. 한편 반란군들의 기세가 높아질수록 불안해진 황제와 귀족 가문은 잔혹한 암살자 페이드 로타를 보내 반란군을 몰살하려 하는데…",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 693134,
-      "score": 8.1,
-      "scoreBy": "TMDB",
-      "voteCount": 9114,
-      "showing": true
-    },
-    {
       "movieCd": "20267848",
       "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
       "titleEn": "",
       "titleOriginal": "",
       "openedAt": "2026-12-05",
-      "audienceAcc": 66909,
+      "audienceAcc": 68189,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261205",
-      "lastSeenAt": "20261215",
-      "days": 7,
+      "lastSeenAt": "20261216",
+      "days": 8,
       "bestRank": 5,
-      "rank": 8,
-      "audienceDay": 2568,
+      "rank": 7,
+      "audienceDay": 1280,
       "runtime": 50,
       "directors": [
         "변희선"
@@ -466,6 +464,103 @@
       "scoreBy": "",
       "voteCount": null,
       "showing": true
+    },
+    {
+      "movieCd": "20267121",
+      "title": "헝거게임 50번째 추첨의 날",
+      "titleEn": "The Hunger Games: Sunrise on the Reaping",
+      "titleOriginal": "",
+      "openedAt": "2026-11-18",
+      "audienceAcc": 210563,
+      "genres": [
+        "액션",
+        "스릴러",
+        "어드벤처"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261118",
+      "lastSeenAt": "20261215",
+      "days": 28,
+      "bestRank": 2,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 158,
+      "directors": [
+        "프란시스 로렌스"
+      ],
+      "cast": [
+        "조셉 자다",
+        "맥케나 그레이스",
+        "엘 패닝",
+        "랄프 파인즈",
+        "제시 플레먼스",
+        "글렌 클로즈"
+      ],
+      "producers": [
+        "(주)누리픽쳐스"
+      ],
+      "distributors": [
+        "(주)누리픽쳐스",
+        "메가박스중앙(주)"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20267121.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "캐피톨을 비웃어 ‘역대 최하점’을 받은 흙수저 소년 헤이미치. 모두가 소년이 가장 먼저 죽을 것이라며 돈을 걸 때, 1점짜리 천재의 머릿속엔 이미 데스게임의 룰을 부술 완벽한 설계가 끝나 있었다. 생존율 0%, 맹독의 숲에 던져진 48명의 희생양, 오직 완력만 믿고 돌진하는 엘리트들 사이에서 헤이미치의 진짜 사냥감은 다른 참가자가 아닌 ‘시스템’ 그 자체다. 무기는 필요 없다. 오직 지능으로 판을 지배하는 1점짜리 천재의 뇌지컬 생존기가 폭발한다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1300968,
+      "score": 8.1,
+      "scoreBy": "TMDB",
+      "voteCount": 20,
+      "showing": false
+    },
+    {
+      "movieCd": "20269088",
+      "title": "듄: 파트 2 특별판",
+      "titleEn": "Dune: Part Two",
+      "titleOriginal": "",
+      "openedAt": "2026-12-02",
+      "audienceAcc": 49854,
+      "genres": [
+        "액션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261202",
+      "lastSeenAt": "20261215",
+      "days": 12,
+      "bestRank": 5,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 175,
+      "directors": [
+        "드니 빌뇌브"
+      ],
+      "cast": [
+        "티모시 샬라메",
+        "젠데이아 콜먼",
+        "레베카 퍼거슨",
+        "조슈 브롤린",
+        "오스틴 버틀러",
+        "플로렌스 퓨"
+      ],
+      "producers": [],
+      "distributors": [
+        "워너브러더스 코리아(주)"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20269088.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "황제의 모략으로 멸문한 가문의 유일한 후계자 폴. 어머니 레이디 제시카와 간신히 목숨만 부지한 채 사막으로 도망친다. 그곳에서 만난 반란군들과 숨어 지내다 그들과 함께 황제의 모든 것을 파괴할 전투를 준비한다. 한편 반란군들의 기세가 높아질수록 불안해진 황제와 귀족 가문은 잔혹한 암살자 페이드 로타를 보내 반란군을 몰살하려 하는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 693134,
+      "score": 8.1,
+      "scoreBy": "TMDB",
+      "voteCount": 9114,
+      "showing": false
     },
     {
       "movieCd": "20244970",
@@ -2228,50 +2323,6 @@
       "score": 8.3,
       "scoreBy": "TMDB",
       "voteCount": 8,
-      "showing": false
-    },
-    {
-      "movieCd": "20265062",
-      "title": "룩백",
-      "titleEn": "Look Back",
-      "titleOriginal": "",
-      "openedAt": "2026-10-08",
-      "audienceAcc": 145976,
-      "genres": [
-        "드라마"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261008",
-      "lastSeenAt": "20261031",
-      "days": 20,
-      "bestRank": 4,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 100,
-      "directors": [
-        "고레에다 히로카즈"
-      ],
-      "cast": [
-        "데구치 나츠키",
-        "마키타 아쥬",
-        "나나세 후리",
-        "오카다 로카"
-      ],
-      "producers": [],
-      "distributors": [
-        "메가박스중앙(주)"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20265062.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "학교 신문에서 네컷 만화를 그리는 자신만만한 소녀 ‘후지노’와 그를 동경하지만 세상 밖이 두려워 방 안에 틀어박힌 외톨이 ‘쿄모토’. “너는 왜 만화를 그리는 거야?” 만화가 세상의 전부였던 그 시절, 두 소녀의 사계절이 눈부신 색깔로 채워지기 시작한다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1591675,
-      "score": 8,
-      "scoreBy": "TMDB",
-      "voteCount": 14,
       "showing": false
     }
   ]

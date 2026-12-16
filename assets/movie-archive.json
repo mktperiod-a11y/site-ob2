@@ -3,6 +3,50 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20265062",
+      "title": "룩백",
+      "titleEn": "Look Back",
+      "titleOriginal": "",
+      "openedAt": "2026-10-08",
+      "audienceAcc": 145976,
+      "genres": [
+        "드라마"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261008",
+      "lastSeenAt": "20261031",
+      "days": 20,
+      "bestRank": 4,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 100,
+      "directors": [
+        "고레에다 히로카즈"
+      ],
+      "cast": [
+        "데구치 나츠키",
+        "마키타 아쥬",
+        "나나세 후리",
+        "오카다 로카"
+      ],
+      "producers": [],
+      "distributors": [
+        "메가박스중앙(주)"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20265062.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "학교 신문에서 네컷 만화를 그리는 자신만만한 소녀 ‘후지노’와 그를 동경하지만 세상 밖이 두려워 방 안에 틀어박힌 외톨이 ‘쿄모토’. “너는 왜 만화를 그리는 거야?” 만화가 세상의 전부였던 그 시절, 두 소녀의 사계절이 눈부신 색깔로 채워지기 시작한다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1591675,
+      "score": 8,
+      "scoreBy": "TMDB",
+      "voteCount": 14,
+      "showing": false
+    },
+    {
       "movieCd": "20266764",
       "title": "그대, 별처럼",
       "titleEn": "You, Like a Star",
@@ -41,8 +85,7 @@
       "tmdbId": 1590933,
       "score": 8,
       "scoreBy": "TMDB",
-      "voteCount": 1,
-      "showing": false
+      "voteCount": 1
     },
     {
       "movieCd": "20264015",
