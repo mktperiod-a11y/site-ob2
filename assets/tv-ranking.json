@@ -309,7 +309,7 @@
       "originalTitle": "닥터X: 하얀 마피아의 시대",
       "type": "드라마",
       "rank": 8,
-      "popularity": 20.0294,
+      "popularity": 20.3585,
       "genres": [
         9648,
         18,
@@ -605,8 +605,8 @@
       "overview": "한 장의 앨범 속 'Her'를 찾아 나선 취향 Zero 재벌 보스 권도혁과 그의 완벽한 인생에 유일한 변수로 등장한 인디밴드 보컬 이은채가 펼치는 로맨스",
       "firstAirDate": "2026-11-11",
       "lastAirDate": "2026-12-16",
-      "status": "Returning Series",
-      "inProduction": true,
+      "status": "Ended",
+      "inProduction": false,
       "nextAirDate": "2026-12-17",
       "runtime": 57,
       "episodes": 12,
@@ -909,7 +909,7 @@
       "originalTitle": "스마일 클리닉",
       "type": "드라마",
       "rank": 23,
-      "popularity": 4.3233,
+      "popularity": 4.7364,
       "genres": [
         18,
         35
@@ -954,9 +954,9 @@
       ],
       "overview": "무명 개그맨 3인방과 삶이 무너진 한 여자가 만나, 다시 일어나 꿈을 찾아가는 내용을 담은 휴먼 코미디가 짙은 청춘 성장 드라마",
       "firstAirDate": "2026-11-11",
-      "lastAirDate": "2026-12-10",
-      "status": "Returning Series",
-      "inProduction": true,
+      "lastAirDate": "2026-12-16",
+      "status": "Ended",
+      "inProduction": false,
       "nextAirDate": "2026-12-17",
       "runtime": null,
       "episodes": 12,
@@ -1107,7 +1107,7 @@
       "originalTitle": "세컨드 플레이트",
       "type": "드라마",
       "rank": 28,
-      "popularity": 0.8374,
+      "popularity": 0.8581,
       "genres": [
         18
       ],
@@ -1151,12 +1151,12 @@
       ],
       "overview": "대한민국 최고의 연예인들이 곳곳에 있는 미션을 해결하고, 끊임없는 질주와 긴박감 넘치는 대결을 통해 대한민국 랜드마크들의 숨겨진 뒷모습을 전격 공개하는 프로그램",
       "firstAirDate": "2010-07-11",
-      "lastAirDate": "2026-12-06",
+      "lastAirDate": "2026-12-13",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "2026-12-20",
       "runtime": 85,
-      "episodes": 834,
+      "episodes": 835,
       "score": 8.1,
       "scoreBy": "TMDB",
       "networks": [
@@ -1434,7 +1434,7 @@
       "originalTitle": "놀면 뭐하니?",
       "type": "예능",
       "rank": 8,
-      "popularity": 119.4144,
+      "popularity": 132.0242,
       "genres": [
         10764,
         35
@@ -1749,7 +1749,7 @@
       "originalTitle": "나는 SOLO",
       "type": "예능",
       "rank": 16,
-      "popularity": 29.9113,
+      "popularity": 33.5152,
       "genres": [
         10764
       ],
@@ -1899,7 +1899,7 @@
       "originalTitle": "살롱드립",
       "type": "예능",
       "rank": 20,
-      "popularity": 26.7617,
+      "popularity": 29.2768,
       "genres": [
         10764,
         10767
@@ -2026,7 +2026,7 @@
       "lastAirDate": "2026-12-09",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-23",
+      "nextAirDate": "",
       "runtime": null,
       "episodes": 67,
       "score": 8.7,
@@ -2067,7 +2067,7 @@
       "lastAirDate": "2026-10-22",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "",
+      "nextAirDate": "2026-12-17",
       "runtime": 45,
       "episodes": 188,
       "score": 7.3,
@@ -2558,13 +2558,13 @@
       "originalTitle": "연애남매",
       "type": "예능",
       "rank": 37,
-      "popularity": 9.2359,
+      "popularity": 9.1954,
       "genres": [
         10764
       ],
       "overview": "남매들이 모여 서로의 연인을 찾아가는 가족 참견 연애 리얼리티 프로그램",
       "firstAirDate": "2024-03-01",
-      "lastAirDate": "2026-12-04",
+      "lastAirDate": "2026-12-11",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "2026-12-18",
@@ -2599,7 +2599,7 @@
       "originalTitle": "비서진",
       "type": "예능",
       "rank": 38,
-      "popularity": 8.0051,
+      "popularity": 8.6392,
       "genres": [
         10764,
         35,
@@ -2722,7 +2722,7 @@
       "originalTitle": "내 새끼의 연애",
       "type": "예능",
       "rank": 41,
-      "popularity": 4.8936,
+      "popularity": 7.0735,
       "genres": [
         10764
       ],
@@ -2767,7 +2767,7 @@
       ],
       "overview": "나가고 싶다, 미친듯이! 겁은 많지만 누구보다 탈출에 진심인 6인의 탈출러들, 이번엔 괴담이다! 익스트림 탈출 어드벤처",
       "firstAirDate": "2026-12-02",
-      "lastAirDate": "2026-12-09",
+      "lastAirDate": "2026-12-16",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "2026-12-23",
@@ -3170,7 +3170,7 @@
       "originalTitle": "그냥사람친구",
       "type": "예능",
       "rank": 53,
-      "popularity": 4.013,
+      "popularity": 3.8237,
       "genres": [
         10764
       ],
