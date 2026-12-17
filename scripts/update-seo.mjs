@@ -259,7 +259,7 @@ const rankCards = homeOrder
       `<article class="rank-card"><div class="rank"><span class="home-rank-number">${i + 1}</span>` +
       `<span class="home-rank-move is-same">–</span></div><div class="brand">${logo}</div>` +
       `<div class="rank-info"><b>${esc(p.name)}</b><span>${esc(p.description)}</span></div>` +
-      `<a class="go" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">공식 홈페이지</a></article>`
+      `<a class="go" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" data-ga-event="go_service" data-ga-service="${esc(p.id)}" data-ga-placement="home_ranking">공식 홈페이지</a></article>`
     );
   })
   .join("");

@@ -1,13 +1,8 @@
 <!doctype html>
 <html lang="ko" data-seed-color-mode="light-only">
   <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TM88VR3Z"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag("js", new Date());
-    </script>
     <meta charset="utf-8" />
+    <script src="assets/analytics.js?v=20261217-1" data-ga-id="GTM-TM88VR3Z" data-ga-host="ottbora.co.kr" defer></script>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>작품 줄거리·정보 | 콘텐츠ZONE - 오티티보라</title>
     <meta
@@ -486,7 +481,7 @@
           chains
             .map(
               (c) =>
-                `<a class="cinema-tile" href="${c.href}" target="_blank" rel="noopener noreferrer"` +
+                `<a class="cinema-tile" href="${c.href}" target="_blank" rel="noopener noreferrer" data-ga-event="go_cinema" data-ga-cinema="${c.id}"` +
                 (c.color ? ` style="--brand:${c.color}"` : "") +
                 ` aria-label="${c.name} 예매, 새 창에서 열기">` +
                 (c.logo
@@ -776,7 +771,7 @@
           (featured ? " promo--featured" : "");
         if (ad.color) host.style.setProperty("--brand", ad.color);
         host.innerHTML =
-          `<a class="promo-link" href="${ad.url}" target="_blank" rel="sponsored noopener noreferrer" aria-label="${ad.name} 제휴 링크, 새 창에서 열기">` +
+          `<a class="promo-link" href="${ad.url}" target="_blank" rel="sponsored noopener noreferrer" data-ga-event="go_service" data-ga-service="${ad.id}" data-ga-placement="detail_banner" aria-label="${ad.name} 제휴 링크, 새 창에서 열기">` +
           `<span class="promo-logo"><img src="${ad.logo}" alt="${ad.name}" /></span>` +
           `<span class="promo-body"><strong class="promo-title">` +
           (ad.titleMobile
