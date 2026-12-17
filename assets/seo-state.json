@@ -1,22 +1,22 @@
 {
   "": {
-    "hash": "a8b82760fabebc08",
-    "modified": "2026-11-11"
+    "hash": "75303b079a0a9493",
+    "modified": "2026-12-17"
   },
   "webhard.html": {
-    "hash": "a625266bd7f9721c",
-    "modified": "2026-10-23"
+    "hash": "27d5163a34849dea",
+    "modified": "2026-12-17"
   },
   "content.html": {
-    "hash": "ab2890c02f04873f",
+    "hash": "cd69e199b2189380",
     "modified": "2026-12-17"
   },
   "criteria.html": {
-    "hash": "ea5d1e7c660593a9",
-    "modified": "2026-10-02"
+    "hash": "f799a5bc757bfbd2",
+    "modified": "2026-12-17"
   },
   "content-detail.html": {
-    "hash": "a9a1bcdc8178ce07",
-    "modified": "2026-10-23"
+    "hash": "546a55919e439aa8",
+    "modified": "2026-12-17"
   }
 }
