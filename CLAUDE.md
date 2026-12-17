@@ -11,7 +11,7 @@
 
 ## 측정(GA)
 
-- `assets/analytics.js`는 무비시소(site-ms1)의 `public/analytics.js`와 같은 규칙이다. 운영 주소(`data-ga-host`)에서만 Google 태그(`data-ga-id`)를 불러오고, `data-ga-event` 요소의 클릭·제출을 이벤트로 보낸다. 매개변수는 `data-ga-매개-변수` 속성(하이픈→밑줄).
+- `assets/analytics.js`는 무비시소(site-ms1)의 `public/analytics.js`와 같은 규칙이다. 운영 주소(`data-ga-host`)에서만 GA4(`data-ga-id`, 측정 ID G-E8JD0NBLGK)를 불러오고, `data-ga-event` 요소의 클릭·제출을 이벤트로 보낸다. 매개변수는 `data-ga-매개-변수` 속성(하이픈→밑줄).
 - 이벤트 이름·매개변수는 무비시소와 맞춘다. 개인정보는 어떤 속성에도 넣지 않는다.
 
 | 이벤트 | 매개변수 | 발생 위치 |
