@@ -1,10 +1,10 @@
 /*
  * 측정 공용 스크립트. 무비시소(site-ms1)의 public/analytics.js 와 같은 규칙이다.
  *
- *   <script src="assets/analytics.js" data-ga-id="GTM-XXXXXXX" data-ga-host="example.com" defer></script>
+ *   <script src="assets/analytics.js" data-ga-id="G-XXXXXXX" data-ga-host="example.com" defer></script>
  *
  * 하는 일
- *  1. 운영 주소(data-ga-host)에서만 Google 태그(gtm.js)를 불러온다. 로컬·미리보기 주소에서는 아무것도 보내지 않는다.
+ *  1. 운영 주소(data-ga-host)에서만 GA4(gtag.js)를 불러온다. 로컬·미리보기 주소에서는 아무것도 보내지 않는다.
  *  2. page_view 는 Google 태그가 화면을 열 때 한 번 보낸다. 콘텐츠ZONE이 ?tab=, ?page= 를
  *     history.replaceState 로 바꾸는 것은 새 화면으로 세지 않는다.
  *     → GA 관리 화면의 "브라우저 기록 이벤트 기반 페이지 변경"은 꺼 둔다(두 번 세지 않게).
@@ -27,10 +27,15 @@
     window.dataLayer.push(arguments);
   };
   window.gtag("js", new Date());
+  // GA4 측정 ID(G-)는 gtag.js 로 바로 보내고, GTM 컨테이너(GTM-)는 gtm.js 를 쓴다.
+  var ga4 = /^G-/.test(id);
+  if (ga4) window.gtag("config", id);
 
   var tag = document.createElement("script");
   tag.async = true;
-  tag.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(id);
+  tag.src = ga4
+    ? "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id)
+    : "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(id);
   document.head.appendChild(tag);
 
   // 매개변수 값은 100자까지만 받는다.
