@@ -2,7 +2,7 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "latestDt": "20261216",
   "keepDays": 45,
   "movies": [
@@ -12,7 +12,7 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 369544,
+      "audienceAcc": 369546,
       "genres": [
         "애니메이션"
       ],
@@ -22,7 +22,7 @@
       "days": 15,
       "bestRank": 1,
       "rank": 4,
-      "audienceDay": 4178,
+      "audienceDay": 4180,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,7 +57,7 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3300000,
+      "audienceAcc": 3300004,
       "genres": [
         "애니메이션"
       ],
@@ -67,7 +67,7 @@
       "days": 81,
       "bestRank": 1,
       "rank": 8,
-      "audienceDay": 916,
+      "audienceDay": 920,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,7 +103,7 @@
       "titleEn": "Avengers: Doomsday",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 677361,
+      "audienceAcc": 677404,
       "genres": [
         "액션",
         "어드벤처",
@@ -115,7 +115,7 @@
       "days": 1,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 676479,
+      "audienceDay": 676522,
       "runtime": 149,
       "directors": [
         "안소니 루소",
@@ -136,15 +136,15 @@
       "rating": "12세이상관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20250808.webp",
+      "posterCredit": "TMDB",
       "synopsis": "천재 과학자 빅터에서 세상을 위협하는 절대적 존재로 거듭난 닥터 둠. 신의 경지에 오른 그의 등장과 함께 둠의 시대가 열리고 전 세계는 사상 초유의 위기에 직면한다. 닥터 둠에 맞서기 위해 서로 다른 세계의 히어로들이 새로운 어벤져스로 다시 뭉치고 마침내 모두의 운명을 건 피할 수 없는 전쟁의 서막이 오르는데…",
       "synopsisCredit": "TMDB",
       "tmdbId": 1003596,
       "score": 6.9,
       "scoreBy": "TMDB",
       "voteCount": 104,
-      "poster": "assets/posters/20250808.webp",
-      "posterCredit": "TMDB"
+      "showing": true
     },
     {
       "movieCd": "20247221",
@@ -152,7 +152,7 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1356317,
+      "audienceAcc": 1356325,
       "genres": [
         "미스터리",
         "드라마"
@@ -163,7 +163,7 @@
       "days": 30,
       "bestRank": 1,
       "rank": 3,
-      "audienceDay": 4806,
+      "audienceDay": 4813,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -202,7 +202,7 @@
       "titleEn": "Dune: Part Three",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 108372,
+      "audienceAcc": 108390,
       "genres": [
         "액션"
       ],
@@ -212,7 +212,7 @@
       "days": 1,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 105230,
+      "audienceDay": 105248,
       "runtime": 150,
       "directors": [
         "드니 빌뇌브"
@@ -232,15 +232,15 @@
       "rating": "12세이상관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20262701.webp",
+      "posterCredit": "TMDB",
       "synopsis": "절대 권력을 상속받은 폴이 피할 수 없는 운명을 선택하며 마주하게 되는 거대한 전쟁과 갈등을 그린 액션 블록버스터",
       "synopsisCredit": "TMDB",
       "tmdbId": 1170608,
       "score": 6.8,
       "scoreBy": "TMDB",
       "voteCount": 117,
-      "poster": "assets/posters/20262701.webp",
-      "posterCredit": "TMDB"
+      "showing": true
     },
     {
       "movieCd": "20268264",
@@ -294,7 +294,7 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 355128,
+      "audienceAcc": 355125,
       "genres": [
         "애니메이션"
       ],
