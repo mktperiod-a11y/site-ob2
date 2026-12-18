@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-17",
-  "latestDt": "20261217",
+  "updatedAt": "2026-12-18",
+  "latestDt": "20261218",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 373945,
+      "audienceAcc": 379894,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261217",
-      "days": 16,
+      "lastSeenAt": "20261218",
+      "days": 17,
       "bestRank": 1,
       "rank": 3,
-      "audienceDay": 4399,
+      "audienceDay": 5940,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -52,58 +52,12 @@
       "showing": true
     },
     {
-      "movieCd": "20261807",
-      "title": "극장판 치이카와: 인어 섬의 비밀",
-      "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
-      "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
-      "openedAt": "2026-09-30",
-      "audienceAcc": 3300715,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20260919",
-      "lastSeenAt": "20261217",
-      "days": 82,
-      "bestRank": 1,
-      "rank": 10,
-      "audienceDay": 711,
-      "runtime": 98,
-      "directors": [
-        "오이카와 케이"
-      ],
-      "cast": [
-        "아오키 하루카",
-        "타나카 마코토",
-        "오자와 아리",
-        "이주은",
-        "손정민",
-        "권다예"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)씨제이이엔엠"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20261807.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "어느 날, 광장에서 쉬고 있던 치이카와와 가르마 앞에 얼굴에 전단지를 붙인 토끼가 나타난다. 그곳엔 “특별한 섬으로의 초대”라는 글귀가 적혀 있는데... “섬에서 간단한 토벌만 해도 보수 100배!” “한정 섬라멘과 한정 디저트까지, 달콤한 것도 매콤한 것도 사실상 무료.” 솔깃한 문구에 이끌린 치이카와와 친구들은 섬에서 열리는 행사에 참가하기로 한다. 초대장의 내용이 어딘가 수상하다고 느끼는 해달과, 부푼 마음으로 배에 오르는 치이카와와 친구들. 모두가 기대를 안은 채 특별한 섬에 도착하는데! 과연 그 섬에는 어떤 비밀이 숨겨져 있을까...?!",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1586876,
-      "score": 7.3,
-      "scoreBy": "TMDB",
-      "voteCount": 8,
-      "showing": true
-    },
-    {
       "movieCd": "20250808",
       "title": "어벤져스: 둠스데이",
       "titleEn": "Avengers: Doomsday",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 1052730,
+      "audienceAcc": 1476516,
       "genres": [
         "액션",
         "어드벤처",
@@ -111,11 +65,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261217",
-      "days": 2,
+      "lastSeenAt": "20261218",
+      "days": 3,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 375336,
+      "audienceDay": 423618,
       "runtime": 149,
       "directors": [
         "안소니 루소",
@@ -152,18 +106,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1360659,
+      "audienceAcc": 1365782,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261217",
-      "days": 31,
+      "lastSeenAt": "20261218",
+      "days": 32,
       "bestRank": 1,
       "rank": 4,
-      "audienceDay": 4334,
+      "audienceDay": 5121,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -202,17 +156,17 @@
       "titleEn": "Dune: Part Three",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 181888,
+      "audienceAcc": 271646,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261217",
-      "days": 2,
+      "lastSeenAt": "20261218",
+      "days": 3,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 73499,
+      "audienceDay": 89721,
       "runtime": 150,
       "directors": [
         "드니 빌뇌브"
@@ -243,68 +197,22 @@
       "showing": true
     },
     {
-      "movieCd": "20268264",
-      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
-      "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
-      "titleOriginal": "",
-      "openedAt": "2026-11-18",
-      "audienceAcc": 141446,
-      "genres": [
-        "공연"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261118",
-      "lastSeenAt": "20261217",
-      "days": 21,
-      "bestRank": 2,
-      "rank": 9,
-      "audienceDay": 765,
-      "runtime": 144,
-      "directors": [
-        "오윤동",
-        "송두선"
-      ],
-      "cast": [
-        "임영웅"
-      ],
-      "producers": [
-        "씨제이포디플렉스 주식회사",
-        "스크린엑스 스튜디오"
-      ],
-      "distributors": [
-        "씨제이포디플렉스 주식회사",
-        "씨지브이 아이스콘"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "",
-      "posterCredit": "",
-      "synopsis": "",
-      "synopsisCredit": "",
-      "tmdbId": null,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
-      "showing": true
-    },
-    {
       "movieCd": "20264608",
       "title": "헥스: 마녀왕국",
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 358809,
+      "audienceAcc": 362478,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261217",
-      "days": 23,
+      "lastSeenAt": "20261218",
+      "days": 24,
       "bestRank": 2,
       "rank": 5,
-      "audienceDay": 3684,
+      "audienceDay": 3672,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -338,17 +246,17 @@
       "titleEn": "Even If This Love Disappears from the World Tonight",
       "titleOriginal": "今夜、世界からこの恋が消えても",
       "openedAt": "2022-11-30",
-      "audienceAcc": 1337393,
+      "audienceAcc": 1338425,
       "genres": [
         "멜로/로맨스"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261217",
-      "days": 9,
+      "lastSeenAt": "20261218",
+      "days": 10,
       "bestRank": 3,
-      "rank": 7,
-      "audienceDay": 1436,
+      "rank": 9,
+      "audienceDay": 1027,
       "runtime": 121,
       "directors": [
         "미키 타카히로"
@@ -383,17 +291,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 64842,
+      "audienceAcc": 66984,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261217",
-      "days": 9,
+      "lastSeenAt": "20261218",
+      "days": 10,
       "bestRank": 3,
       "rank": 6,
-      "audienceDay": 1719,
+      "audienceDay": 2139,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -423,17 +331,17 @@
       "titleEn": "",
       "titleOriginal": "",
       "openedAt": "2026-12-05",
-      "audienceAcc": 69092,
+      "audienceAcc": 70624,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261205",
-      "lastSeenAt": "20261217",
-      "days": 9,
+      "lastSeenAt": "20261218",
+      "days": 10,
       "bestRank": 5,
-      "rank": 8,
-      "audienceDay": 903,
+      "rank": 7,
+      "audienceDay": 1532,
       "runtime": 50,
       "directors": [
         "변희선"
@@ -464,6 +372,178 @@
       "scoreBy": "",
       "voteCount": null,
       "showing": true
+    },
+    {
+      "movieCd": "20268569",
+      "title": "미션산타",
+      "titleEn": "Mission Santa: Yoyo To The Resuce",
+      "titleOriginal": "",
+      "openedAt": "2026-12-09",
+      "audienceAcc": 10441,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261218",
+      "lastSeenAt": "20261218",
+      "days": 1,
+      "bestRank": 8,
+      "rank": 8,
+      "audienceDay": 1228,
+      "runtime": 70,
+      "directors": [
+        "리카르드 쿠소"
+      ],
+      "cast": [],
+      "producers": [],
+      "distributors": [
+        "와이드 릴리즈(주)"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "showing": true,
+      "synopsis": "산타 할아버지의 훌륭한 조수가 되고 싶었던 꼬마 선물 요정 ‘요요’! 그러나 이제, ‘산타 작업장’을 운영하는 것이 요정이 아닌 로봇들이라는 사실에 실망하고 만다. 실망도 잠시, 최선을 다해 크리스마스를 준비하던 그 순간 비상 알람과 함께 모든 시스템이 정지하고 마는데! 당장 산타를 이곳에 데려오지 않으면 모든 선물을 엉망으로 만들겠다는 악당 해커 ‘스크루지’의 경고! 꼬마 요정 ‘요요’는 아기 루돌프 ‘비스킷’과 함께 사라진 산타 할아버지를 찾아 떠나게 되는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1455686,
+      "score": 6.8,
+      "scoreBy": "TMDB",
+      "voteCount": 6,
+      "poster": "assets/posters/20268569.webp",
+      "posterCredit": "TMDB"
+    },
+    {
+      "movieCd": "20244181",
+      "title": "대통령 김대중",
+      "titleEn": "President Kim Dae Jung",
+      "titleOriginal": "",
+      "openedAt": "2026-01-06",
+      "audienceAcc": 945,
+      "genres": [
+        "다큐멘터리"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261218",
+      "lastSeenAt": "20261218",
+      "days": 1,
+      "bestRank": 10,
+      "rank": 10,
+      "audienceDay": 945,
+      "runtime": 95,
+      "directors": [
+        "정성훈"
+      ],
+      "cast": [
+        "김대중"
+      ],
+      "producers": [
+        "(주)명필름",
+        "(주)시네마6411"
+      ],
+      "distributors": [
+        "재단법인 명필름문화재단"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "showing": true,
+      "synopsis": "1997년 12월 18일, 세 차례의 대선 도전에서 고배를 마신 김대중은 네 번째 도전 끝에 제15대 대통령으로 당선된다. 이회창 후보와의 득표 차이는 390,557표. 대한민국 정치사에 첫 평화적 여야 정권교체를 기록한 이 선거는 국가의 새로운 방향을 결정하는 치열한 승부였다. 그러나 선거가 치러지던 시기, 대한민국은 이미 국제통화기금(IMF)에 구제금융을 신청한 외환위기의 충격에 직면해 있었다. 대통령 당선인은 취임 전부터 경제위기 대응이라는 과제를 안았고, 취임 후에는 국민적 단합을 이끌어내는 한편 구조개혁과 외교를 병행하며 위기를 돌파해야 했다. 반대 여론과 국제적 이해관계 속에서 일본 대중문화 개방을 추진하고, 치열한 외교전 끝에 2000년 남북정상회담을 성사시키기까지. 대선 후보에서 국가 최고 책임자로 역할이 바뀐 김대중의 선택과 판단을 따라가며, 대통령이라는 자리와 국민의 선택이 갖는 의미를 되묻는다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1340388,
+      "poster": "assets/posters/20244181.webp",
+      "posterCredit": "TMDB"
+    },
+    {
+      "movieCd": "20261807",
+      "title": "극장판 치이카와: 인어 섬의 비밀",
+      "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
+      "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
+      "openedAt": "2026-09-30",
+      "audienceAcc": 3300715,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20260919",
+      "lastSeenAt": "20261217",
+      "days": 82,
+      "bestRank": 1,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 98,
+      "directors": [
+        "오이카와 케이"
+      ],
+      "cast": [
+        "아오키 하루카",
+        "타나카 마코토",
+        "오자와 아리",
+        "이주은",
+        "손정민",
+        "권다예"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)씨제이이엔엠"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20261807.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "어느 날, 광장에서 쉬고 있던 치이카와와 가르마 앞에 얼굴에 전단지를 붙인 토끼가 나타난다. 그곳엔 “특별한 섬으로의 초대”라는 글귀가 적혀 있는데... “섬에서 간단한 토벌만 해도 보수 100배!” “한정 섬라멘과 한정 디저트까지, 달콤한 것도 매콤한 것도 사실상 무료.” 솔깃한 문구에 이끌린 치이카와와 친구들은 섬에서 열리는 행사에 참가하기로 한다. 초대장의 내용이 어딘가 수상하다고 느끼는 해달과, 부푼 마음으로 배에 오르는 치이카와와 친구들. 모두가 기대를 안은 채 특별한 섬에 도착하는데! 과연 그 섬에는 어떤 비밀이 숨겨져 있을까...?!",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1586876,
+      "score": 7.3,
+      "scoreBy": "TMDB",
+      "voteCount": 8,
+      "showing": false
+    },
+    {
+      "movieCd": "20268264",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
+      "titleOriginal": "",
+      "openedAt": "2026-11-18",
+      "audienceAcc": 141446,
+      "genres": [
+        "공연"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261118",
+      "lastSeenAt": "20261217",
+      "days": 21,
+      "bestRank": 2,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 144,
+      "directors": [
+        "오윤동",
+        "송두선"
+      ],
+      "cast": [
+        "임영웅"
+      ],
+      "producers": [
+        "씨제이포디플렉스 주식회사",
+        "스크린엑스 스튜디오"
+      ],
+      "distributors": [
+        "씨제이포디플렉스 주식회사",
+        "씨지브이 아이스콘"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "",
+      "posterCredit": "",
+      "synopsis": "",
+      "synopsisCredit": "",
+      "tmdbId": null,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": false
     },
     {
       "movieCd": "20267121",
