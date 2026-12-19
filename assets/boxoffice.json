@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-18",
-  "latestDt": "20261218",
+  "updatedAt": "2026-12-19",
+  "latestDt": "20261219",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 379894,
+      "audienceAcc": 397719,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261218",
-      "days": 17,
+      "lastSeenAt": "20261219",
+      "days": 18,
       "bestRank": 1,
       "rank": 3,
-      "audienceDay": 5940,
+      "audienceDay": 17794,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -52,12 +52,58 @@
       "showing": true
     },
     {
+      "movieCd": "20261807",
+      "title": "극장판 치이카와: 인어 섬의 비밀",
+      "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
+      "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
+      "openedAt": "2026-09-30",
+      "audienceAcc": 3305906,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20260919",
+      "lastSeenAt": "20261219",
+      "days": 83,
+      "bestRank": 1,
+      "rank": 6,
+      "audienceDay": 4425,
+      "runtime": 98,
+      "directors": [
+        "오이카와 케이"
+      ],
+      "cast": [
+        "아오키 하루카",
+        "타나카 마코토",
+        "오자와 아리",
+        "이주은",
+        "손정민",
+        "권다예"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)씨제이이엔엠"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20261807.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "어느 날, 광장에서 쉬고 있던 치이카와와 가르마 앞에 얼굴에 전단지를 붙인 토끼가 나타난다. 그곳엔 “특별한 섬으로의 초대”라는 글귀가 적혀 있는데... “섬에서 간단한 토벌만 해도 보수 100배!” “한정 섬라멘과 한정 디저트까지, 달콤한 것도 매콤한 것도 사실상 무료.” 솔깃한 문구에 이끌린 치이카와와 친구들은 섬에서 열리는 행사에 참가하기로 한다. 초대장의 내용이 어딘가 수상하다고 느끼는 해달과, 부푼 마음으로 배에 오르는 치이카와와 친구들. 모두가 기대를 안은 채 특별한 섬에 도착하는데! 과연 그 섬에는 어떤 비밀이 숨겨져 있을까...?!",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1586876,
+      "score": 7.3,
+      "scoreBy": "TMDB",
+      "voteCount": 8,
+      "showing": true
+    },
+    {
       "movieCd": "20250808",
       "title": "어벤져스: 둠스데이",
       "titleEn": "Avengers: Doomsday",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 1476516,
+      "audienceAcc": 2196702,
       "genres": [
         "액션",
         "어드벤처",
@@ -65,11 +111,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261218",
-      "days": 3,
+      "lastSeenAt": "20261219",
+      "days": 4,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 423618,
+      "audienceDay": 720034,
       "runtime": 149,
       "directors": [
         "안소니 루소",
@@ -106,18 +152,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1365782,
+      "audienceAcc": 1370686,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261218",
-      "days": 32,
+      "lastSeenAt": "20261219",
+      "days": 33,
       "bestRank": 1,
       "rank": 4,
-      "audienceDay": 5121,
+      "audienceDay": 4903,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -156,17 +202,17 @@
       "titleEn": "Dune: Part Three",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 271646,
+      "audienceAcc": 416964,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261218",
-      "days": 3,
+      "lastSeenAt": "20261219",
+      "days": 4,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 89721,
+      "audienceDay": 145293,
       "runtime": 150,
       "directors": [
         "드니 빌뇌브"
@@ -197,22 +243,68 @@
       "showing": true
     },
     {
+      "movieCd": "20268264",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
+      "titleOriginal": "",
+      "openedAt": "2026-11-18",
+      "audienceAcc": 145536,
+      "genres": [
+        "공연"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261118",
+      "lastSeenAt": "20261219",
+      "days": 22,
+      "bestRank": 2,
+      "rank": 8,
+      "audienceDay": 3281,
+      "runtime": 144,
+      "directors": [
+        "오윤동",
+        "송두선"
+      ],
+      "cast": [
+        "임영웅"
+      ],
+      "producers": [
+        "씨제이포디플렉스 주식회사",
+        "스크린엑스 스튜디오"
+      ],
+      "distributors": [
+        "씨제이포디플렉스 주식회사",
+        "씨지브이 아이스콘"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "",
+      "posterCredit": "",
+      "synopsis": "",
+      "synopsisCredit": "",
+      "tmdbId": null,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": true
+    },
+    {
       "movieCd": "20264608",
       "title": "헥스: 마녀왕국",
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 362478,
+      "audienceAcc": 366565,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261218",
-      "days": 24,
+      "lastSeenAt": "20261219",
+      "days": 25,
       "bestRank": 2,
-      "rank": 5,
-      "audienceDay": 3672,
+      "rank": 7,
+      "audienceDay": 4087,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -246,17 +338,17 @@
       "titleEn": "Even If This Love Disappears from the World Tonight",
       "titleOriginal": "今夜、世界からこの恋が消えても",
       "openedAt": "2022-11-30",
-      "audienceAcc": 1338425,
+      "audienceAcc": 1339638,
       "genres": [
         "멜로/로맨스"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261218",
-      "days": 10,
+      "lastSeenAt": "20261219",
+      "days": 11,
       "bestRank": 3,
-      "rank": 9,
-      "audienceDay": 1027,
+      "rank": 10,
+      "audienceDay": 1213,
       "runtime": 121,
       "directors": [
         "미키 타카히로"
@@ -291,17 +383,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 66984,
+      "audienceAcc": 69685,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261218",
-      "days": 10,
+      "lastSeenAt": "20261219",
+      "days": 11,
       "bestRank": 3,
-      "rank": 6,
-      "audienceDay": 2139,
+      "rank": 9,
+      "audienceDay": 2698,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -331,17 +423,17 @@
       "titleEn": "",
       "titleOriginal": "",
       "openedAt": "2026-12-05",
-      "audienceAcc": 70624,
+      "audienceAcc": 75489,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261205",
-      "lastSeenAt": "20261218",
-      "days": 10,
+      "lastSeenAt": "20261219",
+      "days": 11,
       "bestRank": 5,
-      "rank": 7,
-      "audienceDay": 1532,
+      "rank": 5,
+      "audienceDay": 4865,
       "runtime": 50,
       "directors": [
         "변희선"
@@ -388,8 +480,8 @@
       "lastSeenAt": "20261218",
       "days": 1,
       "bestRank": 8,
-      "rank": 8,
-      "audienceDay": 1228,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 70,
       "directors": [
         "리카르드 쿠소"
@@ -402,15 +494,15 @@
       "rating": "전체관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20268569.webp",
+      "posterCredit": "TMDB",
       "synopsis": "산타 할아버지의 훌륭한 조수가 되고 싶었던 꼬마 선물 요정 ‘요요’! 그러나 이제, ‘산타 작업장’을 운영하는 것이 요정이 아닌 로봇들이라는 사실에 실망하고 만다. 실망도 잠시, 최선을 다해 크리스마스를 준비하던 그 순간 비상 알람과 함께 모든 시스템이 정지하고 마는데! 당장 산타를 이곳에 데려오지 않으면 모든 선물을 엉망으로 만들겠다는 악당 해커 ‘스크루지’의 경고! 꼬마 요정 ‘요요’는 아기 루돌프 ‘비스킷’과 함께 사라진 산타 할아버지를 찾아 떠나게 되는데…",
       "synopsisCredit": "TMDB",
       "tmdbId": 1455686,
       "score": 6.8,
       "scoreBy": "TMDB",
       "voteCount": 6,
-      "poster": "assets/posters/20268569.webp",
-      "posterCredit": "TMDB"
+      "showing": false
     },
     {
       "movieCd": "20244181",
@@ -427,8 +519,8 @@
       "lastSeenAt": "20261218",
       "days": 1,
       "bestRank": 10,
-      "rank": 10,
-      "audienceDay": 945,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 95,
       "directors": [
         "정성훈"
@@ -446,100 +538,11 @@
       "rating": "12세이상관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20244181.webp",
+      "posterCredit": "TMDB",
       "synopsis": "1997년 12월 18일, 세 차례의 대선 도전에서 고배를 마신 김대중은 네 번째 도전 끝에 제15대 대통령으로 당선된다. 이회창 후보와의 득표 차이는 390,557표. 대한민국 정치사에 첫 평화적 여야 정권교체를 기록한 이 선거는 국가의 새로운 방향을 결정하는 치열한 승부였다. 그러나 선거가 치러지던 시기, 대한민국은 이미 국제통화기금(IMF)에 구제금융을 신청한 외환위기의 충격에 직면해 있었다. 대통령 당선인은 취임 전부터 경제위기 대응이라는 과제를 안았고, 취임 후에는 국민적 단합을 이끌어내는 한편 구조개혁과 외교를 병행하며 위기를 돌파해야 했다. 반대 여론과 국제적 이해관계 속에서 일본 대중문화 개방을 추진하고, 치열한 외교전 끝에 2000년 남북정상회담을 성사시키기까지. 대선 후보에서 국가 최고 책임자로 역할이 바뀐 김대중의 선택과 판단을 따라가며, 대통령이라는 자리와 국민의 선택이 갖는 의미를 되묻는다.",
       "synopsisCredit": "TMDB",
       "tmdbId": 1340388,
-      "poster": "assets/posters/20244181.webp",
-      "posterCredit": "TMDB"
-    },
-    {
-      "movieCd": "20261807",
-      "title": "극장판 치이카와: 인어 섬의 비밀",
-      "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
-      "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
-      "openedAt": "2026-09-30",
-      "audienceAcc": 3300715,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20260919",
-      "lastSeenAt": "20261217",
-      "days": 82,
-      "bestRank": 1,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 98,
-      "directors": [
-        "오이카와 케이"
-      ],
-      "cast": [
-        "아오키 하루카",
-        "타나카 마코토",
-        "오자와 아리",
-        "이주은",
-        "손정민",
-        "권다예"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)씨제이이엔엠"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20261807.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "어느 날, 광장에서 쉬고 있던 치이카와와 가르마 앞에 얼굴에 전단지를 붙인 토끼가 나타난다. 그곳엔 “특별한 섬으로의 초대”라는 글귀가 적혀 있는데... “섬에서 간단한 토벌만 해도 보수 100배!” “한정 섬라멘과 한정 디저트까지, 달콤한 것도 매콤한 것도 사실상 무료.” 솔깃한 문구에 이끌린 치이카와와 친구들은 섬에서 열리는 행사에 참가하기로 한다. 초대장의 내용이 어딘가 수상하다고 느끼는 해달과, 부푼 마음으로 배에 오르는 치이카와와 친구들. 모두가 기대를 안은 채 특별한 섬에 도착하는데! 과연 그 섬에는 어떤 비밀이 숨겨져 있을까...?!",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1586876,
-      "score": 7.3,
-      "scoreBy": "TMDB",
-      "voteCount": 8,
-      "showing": false
-    },
-    {
-      "movieCd": "20268264",
-      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
-      "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
-      "titleOriginal": "",
-      "openedAt": "2026-11-18",
-      "audienceAcc": 141446,
-      "genres": [
-        "공연"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261118",
-      "lastSeenAt": "20261217",
-      "days": 21,
-      "bestRank": 2,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 144,
-      "directors": [
-        "오윤동",
-        "송두선"
-      ],
-      "cast": [
-        "임영웅"
-      ],
-      "producers": [
-        "씨제이포디플렉스 주식회사",
-        "스크린엑스 스튜디오"
-      ],
-      "distributors": [
-        "씨제이포디플렉스 주식회사",
-        "씨지브이 아이스콘"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "",
-      "posterCredit": "",
-      "synopsis": "",
-      "synopsisCredit": "",
-      "tmdbId": null,
       "score": null,
       "scoreBy": "",
       "voteCount": null,
@@ -2266,143 +2269,6 @@
       "score": null,
       "scoreBy": "",
       "voteCount": null,
-      "showing": false
-    },
-    {
-      "movieCd": "20250654",
-      "title": "오디세이",
-      "titleEn": "The Odyssey",
-      "titleOriginal": "",
-      "openedAt": "2026-08-05",
-      "audienceAcc": 12339006,
-      "genres": [
-        "액션",
-        "드라마",
-        "어드벤처"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20260824",
-      "lastSeenAt": "20261103",
-      "days": 69,
-      "bestRank": 1,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 172,
-      "directors": [
-        "크리스토퍼 놀란"
-      ],
-      "cast": [
-        "맷 데이먼",
-        "톰 홀랜드",
-        "앤 해서웨이",
-        "로버트 패틴슨",
-        "젠데이아 콜먼",
-        "샤를리즈 테론"
-      ],
-      "producers": [],
-      "distributors": [
-        "유니버설픽쳐스인터내셔널 코리아(유)"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20250654.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "10년간 이어진 트로이 전쟁을 승리로 이끈 영웅 '오디세우스'는 왕의 부재를 틈타 침탈과 권력 다툼이 벌어진 왕국에서 그를 기다리고 있는 아내 '페넬로페'와 아들 '텔레마코스'에게 돌아가기 위한 여정에 나선다. 그러나 신들의 분노를 산 그의 귀환 앞에는 거대한 폭풍과 괴물들, 그리고 거스를 수 없는 운명의 시련이 기다리고 있는데…",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1368337,
-      "score": 8,
-      "scoreBy": "TMDB",
-      "voteCount": 3939,
-      "showing": false
-    },
-    {
-      "movieCd": "20250053",
-      "title": "실낙원",
-      "titleEn": "PARADISE LOST",
-      "titleOriginal": "",
-      "openedAt": "2026-10-21",
-      "audienceAcc": 154872,
-      "genres": [
-        "스릴러",
-        "드라마"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261021",
-      "lastSeenAt": "20261103",
-      "days": 14,
-      "bestRank": 2,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 100,
-      "directors": [
-        "연상호"
-      ],
-      "cast": [
-        "김현주",
-        "배현성"
-      ],
-      "producers": [
-        "주식회사 와우포인트"
-      ],
-      "distributors": [
-        "(주)씨제이이엔엠"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20250053.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "9년 전 캠핑스쿨 버스 실종 사건으로 아들을 잃은 류소영은 '낙원의 아이들'이라는 AI 프로그램을 통해 어린 시절의 아들과 만나며 하루하루를 버텨낸다. 그러던 어느 날 죽은 줄로만 알았던 아들 류선우가 9년 만에 집으로 돌아온다. 기적 같은 생존 소식에 세상은 들썩이지만 흉터로 가득한 몸과 서늘한 눈빛, 무엇보다 자신이 기억하는 순수했던 아들의 흔적을 어디에서도 찾을 수 없는 낯선 모습에 소영은 불안감을 느낀다. 소영과 선우, 그리고 AI로 생성된 어린 시절의 선우까지 기묘하고 불편한 동거가 시작되고 소영은 점점 드러나는 아들의 실체에 충격을 받는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1584855,
-      "score": 8,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
-      "showing": false
-    },
-    {
-      "movieCd": "20267571",
-      "title": "클레이페이스",
-      "titleEn": "Clayface",
-      "titleOriginal": "",
-      "openedAt": "2026-10-21",
-      "audienceAcc": 120336,
-      "genres": [
-        "공포(호러)",
-        "스릴러"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261019",
-      "lastSeenAt": "20261103",
-      "days": 15,
-      "bestRank": 3,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 108,
-      "directors": [
-        "제임스 왓킨스"
-      ],
-      "cast": [
-        "톰 리스 해리스",
-        "나오미 애키",
-        "다비드 덴칙"
-      ],
-      "producers": [],
-      "distributors": [
-        "워너브러더스 코리아(주)"
-      ],
-      "rating": "청소년관람불가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20267571.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "할리우드의 주연 배우로 유명 영화제 수상을 눈 앞에 두며 꿈을 이루기 직전인 ‘맷 헤이건’. 그러나 한 순간의 실수로 범죄 조직의 타겟이 되어 얼굴이 처참하게 훼손되며 그의 빛나던 인생은 하루 아침에 비극으로 뒤바뀐다. 커리어도, 사람들도 모두 잃은 ‘맷’은 과학자 ‘닥터 케이틀린’의 미완성 최첨단 나노 기술에 마지막 희망을 걸고 기적적으로 예전의 얼굴을 되찾는 데 성공하지만 기쁨도 잠시 그의 몸에는 인간의 형체마저 무너뜨리는 끔찍한 변화가 시작된다. 또한 자신을 공격한 범죄 조직에 연루된 자들의 정체를 알게 되자 걷잡을 수 없는 분노에 사로잡힌 ‘맷’은 자신의 모든 것을 빼앗아간 이들을 향한 처절한 복수에 나서는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1400940,
-      "score": 8.3,
-      "scoreBy": "TMDB",
-      "voteCount": 8,
       "showing": false
     }
   ]

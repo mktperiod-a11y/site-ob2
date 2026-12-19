@@ -3,6 +3,143 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20250053",
+      "title": "실낙원",
+      "titleEn": "PARADISE LOST",
+      "titleOriginal": "",
+      "openedAt": "2026-10-21",
+      "audienceAcc": 154872,
+      "genres": [
+        "스릴러",
+        "드라마"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261021",
+      "lastSeenAt": "20261103",
+      "days": 14,
+      "bestRank": 2,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 100,
+      "directors": [
+        "연상호"
+      ],
+      "cast": [
+        "김현주",
+        "배현성"
+      ],
+      "producers": [
+        "주식회사 와우포인트"
+      ],
+      "distributors": [
+        "(주)씨제이이엔엠"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20250053.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "9년 전 캠핑스쿨 버스 실종 사건으로 아들을 잃은 류소영은 '낙원의 아이들'이라는 AI 프로그램을 통해 어린 시절의 아들과 만나며 하루하루를 버텨낸다. 그러던 어느 날 죽은 줄로만 알았던 아들 류선우가 9년 만에 집으로 돌아온다. 기적 같은 생존 소식에 세상은 들썩이지만 흉터로 가득한 몸과 서늘한 눈빛, 무엇보다 자신이 기억하는 순수했던 아들의 흔적을 어디에서도 찾을 수 없는 낯선 모습에 소영은 불안감을 느낀다. 소영과 선우, 그리고 AI로 생성된 어린 시절의 선우까지 기묘하고 불편한 동거가 시작되고 소영은 점점 드러나는 아들의 실체에 충격을 받는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1584855,
+      "score": 8,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
+      "showing": false
+    },
+    {
+      "movieCd": "20250654",
+      "title": "오디세이",
+      "titleEn": "The Odyssey",
+      "titleOriginal": "",
+      "openedAt": "2026-08-05",
+      "audienceAcc": 12339006,
+      "genres": [
+        "액션",
+        "드라마",
+        "어드벤처"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20260824",
+      "lastSeenAt": "20261103",
+      "days": 69,
+      "bestRank": 1,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 172,
+      "directors": [
+        "크리스토퍼 놀란"
+      ],
+      "cast": [
+        "맷 데이먼",
+        "톰 홀랜드",
+        "앤 해서웨이",
+        "로버트 패틴슨",
+        "젠데이아 콜먼",
+        "샤를리즈 테론"
+      ],
+      "producers": [],
+      "distributors": [
+        "유니버설픽쳐스인터내셔널 코리아(유)"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20250654.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "10년간 이어진 트로이 전쟁을 승리로 이끈 영웅 '오디세우스'는 왕의 부재를 틈타 침탈과 권력 다툼이 벌어진 왕국에서 그를 기다리고 있는 아내 '페넬로페'와 아들 '텔레마코스'에게 돌아가기 위한 여정에 나선다. 그러나 신들의 분노를 산 그의 귀환 앞에는 거대한 폭풍과 괴물들, 그리고 거스를 수 없는 운명의 시련이 기다리고 있는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1368337,
+      "score": 8,
+      "scoreBy": "TMDB",
+      "voteCount": 3939,
+      "showing": false
+    },
+    {
+      "movieCd": "20267571",
+      "title": "클레이페이스",
+      "titleEn": "Clayface",
+      "titleOriginal": "",
+      "openedAt": "2026-10-21",
+      "audienceAcc": 120336,
+      "genres": [
+        "공포(호러)",
+        "스릴러"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261019",
+      "lastSeenAt": "20261103",
+      "days": 15,
+      "bestRank": 3,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 108,
+      "directors": [
+        "제임스 왓킨스"
+      ],
+      "cast": [
+        "톰 리스 해리스",
+        "나오미 애키",
+        "다비드 덴칙"
+      ],
+      "producers": [],
+      "distributors": [
+        "워너브러더스 코리아(주)"
+      ],
+      "rating": "청소년관람불가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20267571.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "할리우드의 주연 배우로 유명 영화제 수상을 눈 앞에 두며 꿈을 이루기 직전인 ‘맷 헤이건’. 그러나 한 순간의 실수로 범죄 조직의 타겟이 되어 얼굴이 처참하게 훼손되며 그의 빛나던 인생은 하루 아침에 비극으로 뒤바뀐다. 커리어도, 사람들도 모두 잃은 ‘맷’은 과학자 ‘닥터 케이틀린’의 미완성 최첨단 나노 기술에 마지막 희망을 걸고 기적적으로 예전의 얼굴을 되찾는 데 성공하지만 기쁨도 잠시 그의 몸에는 인간의 형체마저 무너뜨리는 끔찍한 변화가 시작된다. 또한 자신을 공격한 범죄 조직에 연루된 자들의 정체를 알게 되자 걷잡을 수 없는 분노에 사로잡힌 ‘맷’은 자신의 모든 것을 빼앗아간 이들을 향한 처절한 복수에 나서는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1400940,
+      "score": 8.3,
+      "scoreBy": "TMDB",
+      "voteCount": 8,
+      "showing": false
+    },
+    {
       "movieCd": "20265062",
       "title": "룩백",
       "titleEn": "Look Back",
