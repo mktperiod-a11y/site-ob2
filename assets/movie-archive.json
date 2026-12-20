@@ -44,8 +44,7 @@
       "tmdbId": 1584855,
       "score": 8,
       "scoreBy": "TMDB",
-      "voteCount": 1,
-      "showing": false
+      "voteCount": 1
     },
     {
       "movieCd": "20250654",
@@ -92,8 +91,7 @@
       "tmdbId": 1368337,
       "score": 8,
       "scoreBy": "TMDB",
-      "voteCount": 3939,
-      "showing": false
+      "voteCount": 3939
     },
     {
       "movieCd": "20267571",
@@ -136,8 +134,7 @@
       "tmdbId": 1400940,
       "score": 8.3,
       "scoreBy": "TMDB",
-      "voteCount": 8,
-      "showing": false
+      "voteCount": 8
     },
     {
       "movieCd": "20265062",
