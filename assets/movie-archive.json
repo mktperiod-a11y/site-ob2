@@ -3,6 +3,55 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20243927",
+      "title": "낮과 밤은 서로에게",
+      "titleEn": "The Table : Day and Night",
+      "titleOriginal": "",
+      "openedAt": "2026-11-04",
+      "audienceAcc": 6494,
+      "genres": [
+        "멜로/로맨스"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261104",
+      "lastSeenAt": "20261105",
+      "days": 2,
+      "bestRank": 7,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 79,
+      "directors": [
+        "김종관"
+      ],
+      "cast": [
+        "김민하",
+        "주종혁",
+        "한선화",
+        "장률",
+        "심은경",
+        "이희준"
+      ],
+      "producers": [
+        "(주)비리프",
+        "주식회사 앨리웨이픽처스"
+      ],
+      "distributors": [
+        "주식회사 케이무비엔터테인먼트"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20243927.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "같은 꿈을 꾼 두 사람, 유진과 현오. 엉뚱한 재회 속에서 영민에게 세상의 비밀을 이야기해 주는 상미. 첫 만남에 불신과 호기심의 경계를 오가는 소설가 혜진과 영화감독 동남. 이별 앞에 선 오랜 연인, 나경과 종수의 서툰 진심. 여름부터 가을까지, 하나의 계절이 흐르는 동안 낮과 밤에 머물다 간 서로 다른 사랑의 순간들을 만나다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1337732,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": false
+    },
+    {
       "movieCd": "20250053",
       "title": "실낙원",
       "titleEn": "PARADISE LOST",

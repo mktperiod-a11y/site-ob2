@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-20",
-  "latestDt": "20261220",
+  "updatedAt": "2026-12-21",
+  "latestDt": "20261221",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 416325,
+      "audienceAcc": 421191,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261220",
-      "days": 19,
+      "lastSeenAt": "20261221",
+      "days": 20,
       "bestRank": 1,
       "rank": 3,
-      "audienceDay": 18588,
+      "audienceDay": 4857,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3311835,
+      "audienceAcc": 3313314,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261220",
-      "days": 84,
+      "lastSeenAt": "20261221",
+      "days": 85,
       "bestRank": 1,
-      "rank": 4,
-      "audienceDay": 5929,
+      "rank": 9,
+      "audienceDay": 1479,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,7 +103,7 @@
       "titleEn": "Avengers: Doomsday",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 2777943,
+      "audienceAcc": 2963037,
       "genres": [
         "액션",
         "어드벤처",
@@ -111,11 +111,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261220",
-      "days": 5,
+      "lastSeenAt": "20261221",
+      "days": 6,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 580905,
+      "audienceDay": 184954,
       "runtime": 149,
       "directors": [
         "안소니 루소",
@@ -152,18 +152,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1375330,
+      "audienceAcc": 1378641,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261220",
-      "days": 34,
+      "lastSeenAt": "20261221",
+      "days": 35,
       "bestRank": 1,
-      "rank": 6,
-      "audienceDay": 4640,
+      "rank": 4,
+      "audienceDay": 3305,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -202,17 +202,17 @@
       "titleEn": "Dune: Part Three",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 547791,
+      "audienceAcc": 601233,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261220",
-      "days": 5,
+      "lastSeenAt": "20261221",
+      "days": 6,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 130823,
+      "audienceDay": 53457,
       "runtime": 150,
       "directors": [
         "드니 빌뇌브"
@@ -248,17 +248,17 @@
       "titleEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 147970,
+      "audienceAcc": 149510,
       "genres": [
         "공연"
       ],
       "type": "영화",
       "firstSeenAt": "20261118",
-      "lastSeenAt": "20261220",
-      "days": 23,
+      "lastSeenAt": "20261221",
+      "days": 24,
       "bestRank": 2,
-      "rank": 9,
-      "audienceDay": 2434,
+      "rank": 8,
+      "audienceDay": 1540,
       "runtime": 144,
       "directors": [
         "오윤동",
@@ -294,17 +294,17 @@
       "titleEn": "HEXED",
       "titleOriginal": "",
       "openedAt": "2026-11-25",
-      "audienceAcc": 369449,
+      "audienceAcc": 372020,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261125",
-      "lastSeenAt": "20261220",
-      "days": 26,
+      "lastSeenAt": "20261221",
+      "days": 27,
       "bestRank": 2,
-      "rank": 8,
-      "audienceDay": 2884,
+      "rank": 5,
+      "audienceDay": 2568,
       "runtime": 109,
       "directors": [
         "폰 비라선손",
@@ -333,67 +333,22 @@
       "showing": true
     },
     {
-      "movieCd": "20228313",
-      "title": "오늘 밤, 세계에서 이 사랑이 사라진다 해도",
-      "titleEn": "Even If This Love Disappears from the World Tonight",
-      "titleOriginal": "今夜、世界からこの恋が消えても",
-      "openedAt": "2022-11-30",
-      "audienceAcc": 1341136,
-      "genres": [
-        "멜로/로맨스"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261209",
-      "lastSeenAt": "20261220",
-      "days": 12,
-      "bestRank": 3,
-      "rank": 10,
-      "audienceDay": 1498,
-      "runtime": 121,
-      "directors": [
-        "미키 타카히로"
-      ],
-      "cast": [
-        "미치에다 슌스케",
-        "후쿠모토 리코",
-        "후루카와 코토네",
-        "마츠모토 호노카"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)바이포엠스튜디오",
-        "홀리가든"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20228313.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "자고 일어나면 전날의 기억을 잃는 ‘선행성 기억상실증’에 걸린 소녀 ‘마오리’  “내일의 마오리도 내가 즐겁게 해줄 거야”  누구에게도 기억되지 않는 무색무취의 평범한 소년 ‘토루’  매일 밤 사랑이 사라지는 세계.  그럼에도 불구하고,  다음 날 서로를 향한 애틋한 고백을 반복하는  두 소년, 소녀의 가장 슬픈 청춘담",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 977871,
-      "score": 7.5,
-      "scoreBy": "TMDB",
-      "voteCount": 57,
-      "showing": true
-    },
-    {
       "movieCd": "20268451",
       "title": "유 캔 씨 에브리씽",
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 73040,
+      "audienceAcc": 75502,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261220",
-      "days": 12,
+      "lastSeenAt": "20261221",
+      "days": 13,
       "bestRank": 3,
-      "rank": 7,
-      "audienceDay": 3356,
+      "rank": 6,
+      "audienceDay": 2462,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -423,17 +378,17 @@
       "titleEn": "",
       "titleOriginal": "",
       "openedAt": "2026-12-05",
-      "audienceAcc": 80302,
+      "audienceAcc": 81689,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261205",
-      "lastSeenAt": "20261220",
-      "days": 12,
+      "lastSeenAt": "20261221",
+      "days": 13,
       "bestRank": 5,
-      "rank": 5,
-      "audienceDay": 4813,
+      "rank": 10,
+      "audienceDay": 1387,
       "runtime": 50,
       "directors": [
         "변희선"
@@ -464,6 +419,98 @@
       "scoreBy": "",
       "voteCount": null,
       "showing": true
+    },
+    {
+      "movieCd": "20267725",
+      "title": "신병 더 무비: 군병원에 귀신이 산다",
+      "titleEn": "New Recruit: Haunted Military Hospital",
+      "titleOriginal": "",
+      "openedAt": "2026-12-30",
+      "audienceAcc": 1812,
+      "genres": [
+        "공포(호러)",
+        "코미디"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261221",
+      "lastSeenAt": "20261221",
+      "days": 1,
+      "bestRank": 7,
+      "rank": 7,
+      "audienceDay": 1812,
+      "runtime": 96,
+      "directors": [
+        "민진기"
+      ],
+      "cast": [
+        "김민호",
+        "류경수",
+        "유정연",
+        "남태우",
+        "김요한",
+        "이정현"
+      ],
+      "producers": [
+        "주식회사 스토리아일랜드",
+        "주식회사 케이티스튜디오지니"
+      ],
+      "distributors": [
+        "주식회사 케이티스튜디오지니"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "showing": true,
+      "synopsis": "예상치 못한 사고로 달콤한 휴식을 꿈꾸며 군병원에 입원한 신병즈. 하지만 그들을 기다린 건 천국이 아닌, 또 다른 지옥이었다. 밤마다 벌어지는 기괴한 사건들과 정체를 알 수 없는 의문의 환자까지 설명할 수 없는 사건들에 휘말린 신병즈는 군병원이 숨기고 있던 비밀을 마주하게 되는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1691865,
+      "poster": "assets/posters/20267725.webp",
+      "posterCredit": "TMDB"
+    },
+    {
+      "movieCd": "20228313",
+      "title": "오늘 밤, 세계에서 이 사랑이 사라진다 해도",
+      "titleEn": "Even If This Love Disappears from the World Tonight",
+      "titleOriginal": "今夜、世界からこの恋が消えても",
+      "openedAt": "2022-11-30",
+      "audienceAcc": 1341136,
+      "genres": [
+        "멜로/로맨스"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261209",
+      "lastSeenAt": "20261220",
+      "days": 12,
+      "bestRank": 3,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 121,
+      "directors": [
+        "미키 타카히로"
+      ],
+      "cast": [
+        "미치에다 슌스케",
+        "후쿠모토 리코",
+        "후루카와 코토네",
+        "마츠모토 호노카"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)바이포엠스튜디오",
+        "홀리가든"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20228313.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "자고 일어나면 전날의 기억을 잃는 ‘선행성 기억상실증’에 걸린 소녀 ‘마오리’  “내일의 마오리도 내가 즐겁게 해줄 거야”  누구에게도 기억되지 않는 무색무취의 평범한 소년 ‘토루’  매일 밤 사랑이 사라지는 세계.  그럼에도 불구하고,  다음 날 서로를 향한 애틋한 고백을 반복하는  두 소년, 소녀의 가장 슬픈 청춘담",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 977871,
+      "score": 7.5,
+      "scoreBy": "TMDB",
+      "voteCount": 57,
+      "showing": false
     },
     {
       "movieCd": "20268569",
@@ -2217,55 +2264,6 @@
       "synopsis": "포천 '욕쟁이 할머니'로 불리며 평생 따뜻한 밥상을 내어주었던 나의 어머니. 어머니가 떠난 뒤, 막내아들 홍승표 화백은 식당과 그림 속에 남겨진 어머니를 다시 마주한다. 사라진 것이 아니라, 기억 속에 살아 있는 사람. 그리움을 따라 써 내려간 가장 애틋한 기록.",
       "synopsisCredit": "TMDB",
       "tmdbId": 1567517,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
-      "showing": false
-    },
-    {
-      "movieCd": "20243927",
-      "title": "낮과 밤은 서로에게",
-      "titleEn": "The Table : Day and Night",
-      "titleOriginal": "",
-      "openedAt": "2026-11-04",
-      "audienceAcc": 6494,
-      "genres": [
-        "멜로/로맨스"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261104",
-      "lastSeenAt": "20261105",
-      "days": 2,
-      "bestRank": 7,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 79,
-      "directors": [
-        "김종관"
-      ],
-      "cast": [
-        "김민하",
-        "주종혁",
-        "한선화",
-        "장률",
-        "심은경",
-        "이희준"
-      ],
-      "producers": [
-        "(주)비리프",
-        "주식회사 앨리웨이픽처스"
-      ],
-      "distributors": [
-        "주식회사 케이무비엔터테인먼트"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20243927.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "같은 꿈을 꾼 두 사람, 유진과 현오. 엉뚱한 재회 속에서 영민에게 세상의 비밀을 이야기해 주는 상미. 첫 만남에 불신과 호기심의 경계를 오가는 소설가 혜진과 영화감독 동남. 이별 앞에 선 오랜 연인, 나경과 종수의 서툰 진심. 여름부터 가을까지, 하나의 계절이 흐르는 동안 낮과 밤에 머물다 간 서로 다른 사랑의 순간들을 만나다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1337732,
       "score": null,
       "scoreBy": "",
       "voteCount": null,
