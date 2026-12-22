@@ -3,6 +3,48 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20261695",
+      "title": "욕쟁이 할머니",
+      "titleEn": "The Foul-Mouthed Granny",
+      "titleOriginal": "",
+      "openedAt": "2026-11-04",
+      "audienceAcc": 6408,
+      "genres": [
+        "다큐멘터리",
+        "가족"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261102",
+      "lastSeenAt": "20261106",
+      "days": 2,
+      "bestRank": 10,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 72,
+      "directors": [
+        "홍승표"
+      ],
+      "cast": [],
+      "producers": [
+        "(주)모산픽쳐스"
+      ],
+      "distributors": [
+        "유한회사 스튜디오 획"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20261695.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "포천 '욕쟁이 할머니'로 불리며 평생 따뜻한 밥상을 내어주었던 나의 어머니. 어머니가 떠난 뒤, 막내아들 홍승표 화백은 식당과 그림 속에 남겨진 어머니를 다시 마주한다. 사라진 것이 아니라, 기억 속에 살아 있는 사람. 그리움을 따라 써 내려간 가장 애틋한 기록.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1567517,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": false
+    },
+    {
       "movieCd": "20243927",
       "title": "낮과 밤은 서로에게",
       "titleEn": "The Table : Day and Night",
@@ -48,8 +90,7 @@
       "tmdbId": 1337732,
       "score": null,
       "scoreBy": "",
-      "voteCount": null,
-      "showing": false
+      "voteCount": null
     },
     {
       "movieCd": "20250053",
