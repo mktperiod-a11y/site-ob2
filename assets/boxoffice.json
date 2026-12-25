@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-24",
-  "latestDt": "20261224",
+  "updatedAt": "2026-12-25",
+  "latestDt": "20261225",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 444794,
+      "audienceAcc": 498726,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261224",
-      "days": 23,
+      "lastSeenAt": "20261225",
+      "days": 24,
       "bestRank": 1,
       "rank": 3,
-      "audienceDay": 11083,
+      "audienceDay": 53929,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3318589,
+      "audienceAcc": 3338403,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261224",
-      "days": 87,
+      "lastSeenAt": "20261225",
+      "days": 88,
       "bestRank": 1,
-      "rank": 10,
-      "audienceDay": 2175,
+      "rank": 5,
+      "audienceDay": 19814,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,7 +103,7 @@
       "titleEn": "Avengers: Doomsday",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 3506701,
+      "audienceAcc": 4027326,
       "genres": [
         "액션",
         "어드벤처",
@@ -111,11 +111,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261224",
-      "days": 9,
+      "lastSeenAt": "20261225",
+      "days": 10,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 239356,
+      "audienceDay": 520610,
       "runtime": 149,
       "directors": [
         "안소니 루소",
@@ -152,18 +152,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1391377,
+      "audienceAcc": 1397929,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261224",
-      "days": 38,
+      "lastSeenAt": "20261225",
+      "days": 39,
       "bestRank": 1,
-      "rank": 6,
-      "audienceDay": 4108,
+      "rank": 9,
+      "audienceDay": 6491,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -202,17 +202,17 @@
       "titleEn": "Dune: Part Three",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 787513,
+      "audienceAcc": 947571,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261224",
-      "days": 9,
+      "lastSeenAt": "20261225",
+      "days": 10,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 82464,
+      "audienceDay": 160048,
       "runtime": 150,
       "directors": [
         "드니 빌뇌브"
@@ -243,106 +243,22 @@
       "showing": true
     },
     {
-      "movieCd": "20264608",
-      "title": "헥스: 마녀왕국",
-      "titleEn": "HEXED",
-      "titleOriginal": "",
-      "openedAt": "2026-11-25",
-      "audienceAcc": 382349,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261125",
-      "lastSeenAt": "20261224",
-      "days": 30,
-      "bestRank": 2,
-      "rank": 9,
-      "audienceDay": 3008,
-      "runtime": 109,
-      "directors": [
-        "폰 비라선손",
-        "제이슨 핸드",
-        "조시 트리니다드"
-      ],
-      "cast": [
-        "헤일리 스테인펠드",
-        "라시다 존스"
-      ],
-      "producers": [],
-      "distributors": [
-        "월트디즈니컴퍼니코리아 유한책임회사"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20264608.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "엄마에게도, 학교에서도 남들과 조금 다른 특별한(?) 아이로 불리는 소녀 ‘빌리’는 어느 날, 우연히 마법 제어 팔찌가 풀리면서 자신도 몰랐던 마법의 힘을 깨우게 되고 지금껏 본 적 없는 마녀들의 세계 ‘헥스’로 향하게 된다. 무엇이든 할 수 있고, 될 수 있는 세계 ‘헥스’에 빠져든 ‘빌리’. 하지만 자신의 정체를 둘러싼 예언과 엄마의 비밀을 알게 되고, 막강한 마법을 지닌 세력까지 ‘빌리’ 모녀를 위협하기 시작하는데… 과연 ‘빌리’는 자신에게 주어진 특별한 운명을 받아들이고 위기에 빠진 ‘헥스’와 엄마를 구할 수 있을까!",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1538497,
-      "score": 6.3,
-      "scoreBy": "TMDB",
-      "voteCount": 12,
-      "showing": true
-    },
-    {
-      "movieCd": "20268451",
-      "title": "유 캔 씨 에브리씽",
-      "titleEn": "You Can See Everything",
-      "titleOriginal": "",
-      "openedAt": "2026-12-09",
-      "audienceAcc": 84001,
-      "genres": [
-        "다큐멘터리"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261209",
-      "lastSeenAt": "20261224",
-      "days": 16,
-      "bestRank": 3,
-      "rank": 7,
-      "audienceDay": 3482,
-      "runtime": 174,
-      "directors": [
-        "네이선 필더",
-        "랜스 오펜하임"
-      ],
-      "cast": [],
-      "producers": [],
-      "distributors": [
-        "소니픽쳐스엔터테인먼트코리아주식회사극장배급지점"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20268451.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "실리콘밸리의 혁신적인 기업가에서 전 세계를 속인 희대의 사기꾼으로 전락한 엘리자베스 홈즈가 교도소 입소를 34일 앞두고 다큐멘터리 제작진을 집으로 초대하면서 시작된 3년간의 기록을 담은 다큐멘터리",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1765072,
-      "score": 8.3,
-      "scoreBy": "TMDB",
-      "voteCount": 462,
-      "showing": true
-    },
-    {
       "movieCd": "20264944",
       "title": "앵그리버드 3: 버드 아일랜드를 지켜라!",
       "titleEn": "The Angry Birds Movie 3",
       "titleOriginal": "",
       "openedAt": "2026-12-24",
-      "audienceAcc": 10368,
+      "audienceAcc": 47648,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261224",
-      "lastSeenAt": "20261224",
-      "days": 1,
+      "lastSeenAt": "20261225",
+      "days": 2,
       "bestRank": 4,
       "rank": 4,
-      "audienceDay": 10094,
+      "audienceDay": 37277,
       "runtime": 97,
       "directors": [
         "존 라이스"
@@ -362,15 +278,15 @@
       "rating": "전체관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20264944.webp",
+      "posterCredit": "TMDB",
       "synopsis": "눈코 뜰 ‘새’ 없는 역대급 미션! 버드 아일랜드를 지키기 위한 기상천외한 모험이 시작된다! 앵그리 히어로에서 삼남매의 아빠가 된 ‘레드’. 과학자 아내 ‘실버’가 꿈에 그리던 직장에 취직하자, ‘레드’는 난이도 최상급 육아 미션에 뛰어든다. 육아 퇴근?! 히어로 출근! 앵그리 패밀리, ‘새’상 구하기에 총출동! 하루도 조용할 ‘새’ 없던 어느 날, 정체불명의 지진이 버드 아일랜드를 뒤흔든다. 섬 전체가 무너질 수도 있다는 사실에 다시 히어로 본업으로 돌아온 ‘레드’. 이번엔 ‘실버’와 좌충우돌 삼남매까지, 온 가족이 함께 출동한다. 세상을 구하기 위한 초대형 미션에 뛰어든 앵그리 패밀리는 과연 버드 아일랜드를 무사히 지킬 수 있을까?",
       "synopsisCredit": "TMDB",
       "tmdbId": 1300926,
       "score": 6.4,
       "scoreBy": "TMDB",
       "voteCount": 5,
-      "poster": "assets/posters/20264944.webp",
-      "posterCredit": "TMDB"
+      "showing": true
     },
     {
       "movieCd": "20030404",
@@ -378,7 +294,7 @@
       "titleEn": "Love Actually",
       "titleOriginal": "Love Actually",
       "openedAt": "2003-12-05",
-      "audienceAcc": 337397,
+      "audienceAcc": 348891,
       "genres": [
         "멜로/로맨스",
         "드라마",
@@ -386,11 +302,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261223",
-      "lastSeenAt": "20261224",
-      "days": 2,
+      "lastSeenAt": "20261225",
+      "days": 3,
       "bestRank": 5,
-      "rank": 5,
-      "audienceDay": 5385,
+      "rank": 6,
+      "audienceDay": 11496,
       "runtime": 130,
       "directors": [
         "리차드 커티스"
@@ -423,22 +339,70 @@
       "showing": true
     },
     {
+      "movieCd": "20267848",
+      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+      "titleEn": "",
+      "titleOriginal": "",
+      "openedAt": "2026-12-05",
+      "audienceAcc": 93900,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261205",
+      "lastSeenAt": "20261225",
+      "days": 16,
+      "bestRank": 5,
+      "rank": 8,
+      "audienceDay": 6735,
+      "runtime": 50,
+      "directors": [
+        "변희선"
+      ],
+      "cast": [
+        "강은애",
+        "정재헌",
+        "전태열",
+        "이장원",
+        "조경이",
+        "김은아"
+      ],
+      "producers": [
+        "더핑크퐁컴퍼니(주)"
+      ],
+      "distributors": [
+        "더핑크퐁컴퍼니(주)"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20267848.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1791250,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": true
+    },
+    {
       "movieCd": "20240822",
       "title": "실연당한 사람들을 위한 일곱 시 조찬모임",
       "titleEn": "Seven O′Clock Breakfast Club for the Brokenhearted",
       "titleOriginal": "",
       "openedAt": "2026-12-30",
-      "audienceAcc": 4581,
+      "audienceAcc": 11859,
       "genres": [
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261222",
-      "lastSeenAt": "20261224",
-      "days": 2,
-      "bestRank": 8,
-      "rank": 8,
-      "audienceDay": 3372,
+      "lastSeenAt": "20261225",
+      "days": 3,
+      "bestRank": 7,
+      "rank": 7,
+      "audienceDay": 7278,
       "runtime": 106,
       "directors": [
         "임선애"
@@ -472,51 +436,128 @@
       "showing": true
     },
     {
-      "movieCd": "20267848",
-      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
-      "titleEn": "",
+      "movieCd": "20268205",
+      "title": "뽀로로 극장판 하늘도시 대모험",
+      "titleEn": "Pororo Movie: Sky City Adventure",
       "titleOriginal": "",
-      "openedAt": "2026-12-05",
-      "audienceAcc": 85125,
+      "openedAt": "2027-01-01",
+      "audienceAcc": 8165,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
-      "firstSeenAt": "20261205",
-      "lastSeenAt": "20261223",
-      "days": 15,
-      "bestRank": 5,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 50,
+      "firstSeenAt": "20261225",
+      "lastSeenAt": "20261225",
+      "days": 1,
+      "bestRank": 10,
+      "rank": 10,
+      "audienceDay": 4617,
+      "runtime": 78,
       "directors": [
-        "변희선"
+        "윤제완"
       ],
       "cast": [
-        "강은애",
-        "정재헌",
-        "전태열",
-        "이장원",
-        "조경이",
-        "김은아"
+        "이선",
+        "김현지"
       ],
       "producers": [
-        "더핑크퐁컴퍼니(주)"
+        "(주)오콘"
       ],
       "distributors": [
-        "더핑크퐁컴퍼니(주)"
+        "(주)넥스트엔터테인먼트월드(NEW)"
       ],
       "rating": "전체관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "poster": "assets/posters/20267848.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”",
+      "showing": true,
+      "synopsis": "슈퍼스타 콘서트를 마치고 우주선을 타고 집으로 돌아가던 뽀로로와 친구들은 우연한 사고로 AI 하늘도시 엘리시온에 불시착하고 만다! 엘리시온의 시장 칼디아는 에디의 발명품을 눈여겨보고 도시를 더 완벽하게 지킬 새로운 장치를 만들어 달라고 부탁한다. 에디의 발명이 완성을 앞둔 그때, 수수께끼의 천재 발명가 폭시가 나타나 하늘도시를 위협하기 시작한다. 게다가 알 수 없는 힘에 마음을 빼앗긴 친구들은 급기야 뽀로로를 기억하지 못하는데… 과연 뽀로로와 친구들은 소중한 마음을 되찾고 위기에 처한 하늘도시를 구할 수 있을까?",
       "synopsisCredit": "TMDB",
-      "tmdbId": 1791250,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
+      "tmdbId": 1803870,
+      "poster": "assets/posters/20268205.webp",
+      "posterCredit": "TMDB"
+    },
+    {
+      "movieCd": "20264608",
+      "title": "헥스: 마녀왕국",
+      "titleEn": "HEXED",
+      "titleOriginal": "",
+      "openedAt": "2026-11-25",
+      "audienceAcc": 382349,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261125",
+      "lastSeenAt": "20261224",
+      "days": 30,
+      "bestRank": 2,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 109,
+      "directors": [
+        "폰 비라선손",
+        "제이슨 핸드",
+        "조시 트리니다드"
+      ],
+      "cast": [
+        "헤일리 스테인펠드",
+        "라시다 존스"
+      ],
+      "producers": [],
+      "distributors": [
+        "월트디즈니컴퍼니코리아 유한책임회사"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20264608.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "엄마에게도, 학교에서도 남들과 조금 다른 특별한(?) 아이로 불리는 소녀 ‘빌리’는 어느 날, 우연히 마법 제어 팔찌가 풀리면서 자신도 몰랐던 마법의 힘을 깨우게 되고 지금껏 본 적 없는 마녀들의 세계 ‘헥스’로 향하게 된다. 무엇이든 할 수 있고, 될 수 있는 세계 ‘헥스’에 빠져든 ‘빌리’. 하지만 자신의 정체를 둘러싼 예언과 엄마의 비밀을 알게 되고, 막강한 마법을 지닌 세력까지 ‘빌리’ 모녀를 위협하기 시작하는데… 과연 ‘빌리’는 자신에게 주어진 특별한 운명을 받아들이고 위기에 빠진 ‘헥스’와 엄마를 구할 수 있을까!",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1538497,
+      "score": 6.3,
+      "scoreBy": "TMDB",
+      "voteCount": 12,
+      "showing": false
+    },
+    {
+      "movieCd": "20268451",
+      "title": "유 캔 씨 에브리씽",
+      "titleEn": "You Can See Everything",
+      "titleOriginal": "",
+      "openedAt": "2026-12-09",
+      "audienceAcc": 84001,
+      "genres": [
+        "다큐멘터리"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261209",
+      "lastSeenAt": "20261224",
+      "days": 16,
+      "bestRank": 3,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 174,
+      "directors": [
+        "네이선 필더",
+        "랜스 오펜하임"
+      ],
+      "cast": [],
+      "producers": [],
+      "distributors": [
+        "소니픽쳐스엔터테인먼트코리아주식회사극장배급지점"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20268451.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "실리콘밸리의 혁신적인 기업가에서 전 세계를 속인 희대의 사기꾼으로 전락한 엘리자베스 홈즈가 교도소 입소를 34일 앞두고 다큐멘터리 제작진을 집으로 초대하면서 시작된 3년간의 기록을 담은 다큐멘터리",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1765072,
+      "score": 8.3,
+      "scoreBy": "TMDB",
+      "voteCount": 462,
       "showing": false
     },
     {
@@ -2292,98 +2333,6 @@
       "score": 7,
       "scoreBy": "TMDB",
       "voteCount": 1,
-      "showing": false
-    },
-    {
-      "movieCd": "20256161",
-      "title": "타짜: 벨제붑의 노래",
-      "titleEn": "TAZZA: The Song of Beelzebub",
-      "titleOriginal": "",
-      "openedAt": "2026-09-23",
-      "audienceAcc": 2073293,
-      "genres": [
-        "범죄",
-        "드라마"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20260914",
-      "lastSeenAt": "20261109",
-      "days": 49,
-      "bestRank": 1,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 129,
-      "directors": [
-        "최국희"
-      ],
-      "cast": [
-        "변요한",
-        "노재원",
-        "미요시 아야카",
-        "김민호",
-        "임세미",
-        "스테파니 리"
-      ],
-      "producers": [
-        "(주)싸이더스"
-      ],
-      "distributors": [
-        "(주)씨제이이엔엠"
-      ],
-      "rating": "청소년관람불가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20256161.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "타고난 끗발로 사람의 마음을 사로잡는 장태영과 천부적인 머리와 노력으로 스스로를 증명하는 박태영. 학창 시절부터 절친한 친구인 두 사람은 온라인 카지노 사업에 뛰어들며 승승장구하고, 사업의 성공이 커질수록 럭키한 장태만 주목받자, 박태의 질투는 조용히 자라난다. 성공의 꼭대기에서 질투는 배신으로 변한다. 장태영은 베트남 출장 중 박태영의 예상치 못한 배신으로 나락에 떨어지고, 기적적으로 살아남아 전설의 타짜 곽동욱에게 포커를 사사 받는다. 한편, 야쿠자 조직이 배후에 있는 가네코는 한국의 온라인 카지노 사업에 관심을 갖고 일본과 베트남의 거물들이 참여한 거액의 글로벌 도박판을 셋팅 한다. 벼랑 끝 도박판, 같은 이름, 다른 운명의 친구 장태영과 박태영은 마침내 그 곳에서 마주하는데…",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1394740,
-      "score": 4,
-      "scoreBy": "TMDB",
-      "voteCount": 1,
-      "showing": false
-    },
-    {
-      "movieCd": "20192401",
-      "title": "포드 V 페라리",
-      "titleEn": "FORD v FERRARI",
-      "titleOriginal": "",
-      "openedAt": "2019-12-04",
-      "audienceAcc": 1377306,
-      "genres": [
-        "액션",
-        "드라마"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261109",
-      "lastSeenAt": "20261109",
-      "days": 1,
-      "bestRank": 10,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 152,
-      "directors": [
-        "제임스 맨골드"
-      ],
-      "cast": [
-        "맷 데이먼",
-        "크리스찬 베일"
-      ],
-      "producers": [],
-      "distributors": [
-        "월트디즈니컴퍼니코리아 유한책임회사"
-      ],
-      "rating": "12세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20192401.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "1960년대, 매출 감소에 빠진 포드는 판매 활로를 찾기 위해 페라리와의 인수 합병을 추진한다. 막대한 자금력에도 불구, 계약에 실패하고 엔초 페라리로부터 모욕까지 당한 헨리 포드 2세는 르망 24시간 레이스에서 페라리를 박살 낼 차를 만들 것을 지시한다. 지옥의 레이스로 불리는 르망 24시간 레이스. 출전 경험조차 없는 포드는 대회 6연패를 차지한 페라리에 대항하기 위해 르망 우승자 출신 자동차 디자이너 캐롤 셸비를 고용하고, 그는 누구와도 타협하지 않지만 열정과 실력만큼은 최고인 레이서 켄 마일스를 자신의 파트너로 영입하는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 359724,
-      "score": 8,
-      "scoreBy": "TMDB",
-      "voteCount": 9474,
       "showing": false
     }
   ]
