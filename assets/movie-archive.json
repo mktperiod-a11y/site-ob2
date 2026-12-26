@@ -3,6 +3,102 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20231795",
+      "title": "수능, 출제의 비밀",
+      "titleEn": "Ugly Duckling Ms. Maeng",
+      "titleOriginal": "",
+      "openedAt": "2026-10-28",
+      "audienceAcc": 105430,
+      "genres": [
+        "코미디"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261019",
+      "lastSeenAt": "20261110",
+      "days": 13,
+      "bestRank": 3,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 99,
+      "directors": [
+        "이용재"
+      ],
+      "cast": [
+        "이선빈",
+        "유재명",
+        "김영민",
+        "전석호",
+        "김경민",
+        "이진희"
+      ],
+      "producers": [
+        "(주)조이래빗"
+      ],
+      "distributors": [
+        "(주)바이포엠스튜디오",
+        "(주)바른손이앤에이"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20231795.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "수능 D-DAY, 정답은 이미 정해져 있다? 그 정답을 만드는 사람들이 지금 이 방에 모였습니다. 대한민국 최고의 수능 출제 전문가 전원. 외부 차단 40일, 중도 이탈 불가. 오탈자도 시비도 없는 전국의 모든 지원자들에게 ‘공정한’ 문제 출제. 적중률 100%, 본인들이 직접 출제하니까. 40일간의 미션, “문제없는 문제”를 만들어라!",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1083624,
+      "score": 7,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
+      "showing": false
+    },
+    {
+      "movieCd": "20255033",
+      "title": "암살자(들)",
+      "titleEn": "The Assassin(s)",
+      "titleOriginal": "",
+      "openedAt": "2026-09-23",
+      "audienceAcc": 3479992,
+      "genres": [
+        "범죄",
+        "드라마"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20260917",
+      "lastSeenAt": "20261110",
+      "days": 51,
+      "bestRank": 1,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 130,
+      "directors": [
+        "허진호"
+      ],
+      "cast": [
+        "유해진",
+        "박해일",
+        "이민호",
+        "소타 신고"
+      ],
+      "producers": [
+        "(주)하이브미디어코프"
+      ],
+      "distributors": [
+        "(주)하이브미디어코프"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20255033.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "1974년 8월 15일, 제29회 광복절 경축식. 전 국민이 지켜보는 생중계 현장에서 영부인이 저격당하는 초유의 사태가 발생한다. 순식간에 아수라장이 된 식장에서 용의자가 체포되고, 사건은 국가적 비극으로 기록되며 서둘러 종결된다. 하지만, 현장 경호를 담당했던 형사 철구, 사건의 이면을 응시하던 신문사 사회부 부장 재환, 그날의 혼란을 직접 목격한 신입 기자 영일은 발표된 수사 결과와 실제 정황 사이, 지워지지 않는 의문을 품기 시작하는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1418428,
+      "score": 10,
+      "scoreBy": "TMDB",
+      "voteCount": 1,
+      "showing": false
+    },
+    {
       "movieCd": "20256161",
       "title": "타짜: 벨제붑의 노래",
       "titleEn": "TAZZA: The Song of Beelzebub",
@@ -48,8 +144,7 @@
       "tmdbId": 1394740,
       "score": 4,
       "scoreBy": "TMDB",
-      "voteCount": 1,
-      "showing": false
+      "voteCount": 1
     },
     {
       "movieCd": "20192401",
@@ -91,8 +186,7 @@
       "tmdbId": 359724,
       "score": 8,
       "scoreBy": "TMDB",
-      "voteCount": 9474,
-      "showing": false
+      "voteCount": 9474
     },
     {
       "movieCd": "20256757",
