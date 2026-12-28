@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-27",
-  "latestDt": "20261227",
+  "updatedAt": "2026-12-28",
+  "latestDt": "20261228",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 549794,
+      "audienceAcc": 557238,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261227",
-      "days": 26,
+      "lastSeenAt": "20261228",
+      "days": 27,
       "bestRank": 1,
       "rank": 3,
-      "audienceDay": 23718,
+      "audienceDay": 7432,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3361065,
+      "audienceAcc": 3363852,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261227",
-      "days": 90,
+      "lastSeenAt": "20261228",
+      "days": 91,
       "bestRank": 1,
-      "rank": 5,
-      "audienceDay": 10810,
+      "rank": 7,
+      "audienceDay": 2785,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,7 +103,7 @@
       "titleEn": "Avengers: Doomsday",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 4587767,
+      "audienceAcc": 4677801,
       "genres": [
         "액션",
         "어드벤처",
@@ -111,11 +111,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261227",
-      "days": 12,
+      "lastSeenAt": "20261228",
+      "days": 13,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 226765,
+      "audienceDay": 90034,
       "runtime": 149,
       "directors": [
         "안소니 루소",
@@ -152,18 +152,18 @@
       "titleEn": "White Blast",
       "titleOriginal": "",
       "openedAt": "2026-11-18",
-      "audienceAcc": 1405071,
+      "audienceAcc": 1407931,
       "genres": [
         "미스터리",
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261112",
-      "lastSeenAt": "20261227",
-      "days": 41,
+      "lastSeenAt": "20261228",
+      "days": 42,
       "bestRank": 1,
-      "rank": 7,
-      "audienceDay": 3391,
+      "rank": 6,
+      "audienceDay": 2860,
       "runtime": 88,
       "directors": [
         "박선우",
@@ -202,17 +202,17 @@
       "titleEn": "Dune: Part Three",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 1177408,
+      "audienceAcc": 1225063,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261227",
-      "days": 12,
+      "lastSeenAt": "20261228",
+      "days": 13,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 98834,
+      "audienceDay": 47638,
       "runtime": 150,
       "directors": [
         "드니 빌뇌브"
@@ -248,17 +248,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 97129,
+      "audienceAcc": 100343,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261227",
-      "days": 18,
+      "lastSeenAt": "20261228",
+      "days": 19,
       "bestRank": 3,
-      "rank": 6,
-      "audienceDay": 4028,
+      "rank": 5,
+      "audienceDay": 3216,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -288,17 +288,17 @@
       "titleEn": "The Angry Birds Movie 3",
       "titleOriginal": "",
       "openedAt": "2026-12-24",
-      "audienceAcc": 81576,
+      "audienceAcc": 86476,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261224",
-      "lastSeenAt": "20261227",
-      "days": 4,
+      "lastSeenAt": "20261228",
+      "days": 5,
       "bestRank": 4,
       "rank": 4,
-      "audienceDay": 15760,
+      "audienceDay": 4894,
       "runtime": 97,
       "directors": [
         "존 라이스"
@@ -334,7 +334,7 @@
       "titleEn": "Love Actually",
       "titleOriginal": "Love Actually",
       "openedAt": "2003-12-05",
-      "audienceAcc": 356161,
+      "audienceAcc": 358174,
       "genres": [
         "멜로/로맨스",
         "드라마",
@@ -342,11 +342,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261223",
-      "lastSeenAt": "20261227",
-      "days": 5,
+      "lastSeenAt": "20261228",
+      "days": 6,
       "bestRank": 5,
       "rank": 9,
-      "audienceDay": 3060,
+      "audienceDay": 2013,
       "runtime": 130,
       "directors": [
         "리차드 커티스"
@@ -379,6 +379,101 @@
       "showing": true
     },
     {
+      "movieCd": "20240822",
+      "title": "실연당한 사람들을 위한 일곱 시 조찬모임",
+      "titleEn": "Seven O′Clock Breakfast Club for the Brokenhearted",
+      "titleOriginal": "",
+      "openedAt": "2026-12-30",
+      "audienceAcc": 14321,
+      "genres": [
+        "드라마"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261222",
+      "lastSeenAt": "20261228",
+      "days": 4,
+      "bestRank": 7,
+      "rank": 8,
+      "audienceDay": 2462,
+      "runtime": 106,
+      "directors": [
+        "임선애"
+      ],
+      "cast": [
+        "배수지",
+        "이진욱",
+        "유지태",
+        "금새록",
+        "백승우"
+      ],
+      "producers": [
+        "주식회사 위드에이스튜디오",
+        "(주)컴투스엔",
+        "(주)매니지먼트 숲"
+      ],
+      "distributors": [
+        "(주)바이포엠스튜디오"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20240822.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "레스토랑에 모인 사람들이 실연의 기념품을 서로 교환하며 각자의 사연을 털어놓고, 소통하고, 상처를 치유하면서 새로운 관계들을 만들어 나가는 과정을 그린다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1294380,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": true
+    },
+    {
+      "movieCd": "20215830",
+      "title": "정가네",
+      "titleEn": "Cattle Run",
+      "titleOriginal": "",
+      "openedAt": "2027-01-13",
+      "audienceAcc": 1478,
+      "genres": [
+        "드라마"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261228",
+      "lastSeenAt": "20261228",
+      "days": 1,
+      "bestRank": 10,
+      "rank": 10,
+      "audienceDay": 1478,
+      "runtime": 110,
+      "directors": [
+        "김지현"
+      ],
+      "cast": [
+        "류승룡",
+        "박해준",
+        "옹성우",
+        "이상희",
+        "정석용",
+        "성병숙"
+      ],
+      "producers": [
+        "(주)용필름",
+        "(주)스튜디오눈길"
+      ],
+      "distributors": [
+        "롯데컬처웍스(주)롯데엔터테인먼트"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "showing": true,
+      "synopsis": "30년간 말 한마디 섞지 않은 호적만 형제인 동생 한정 무뚝뚝한 형 만수와 형 한정 까칠한 동생 병수. 형을 평생 라이벌로 여기던 동생 병수가 6년 연속 으뜸소 대회의 우승을 차지해 온 형을 제치고 처음으로 우승을 거머쥔 그날 밤, 갑작스럽게 이상 증세를 보이는 소가 발견되며 횡산군은 순식간에 혼란에 빠진다. 온 마을이 충격에 휩싸인 순간 만수의 목장에서 송아지 장수가 태어나고, 차마 장수의 존재를 밝힐 수 없었던 만수는 장수를 지키기 위해 얼떨결에 병수와 함께하게 되는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 750334,
+      "poster": "assets/posters/20215830.webp",
+      "posterCredit": "TMDB"
+    },
+    {
       "movieCd": "20267848",
       "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
       "titleEn": "",
@@ -393,8 +488,8 @@
       "lastSeenAt": "20261227",
       "days": 18,
       "bestRank": 5,
-      "rank": 10,
-      "audienceDay": 2349,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 50,
       "directors": [
         "변희선"
@@ -424,7 +519,7 @@
       "score": null,
       "scoreBy": "",
       "voteCount": null,
-      "showing": true
+      "showing": false
     },
     {
       "movieCd": "20268205",
@@ -441,8 +536,8 @@
       "lastSeenAt": "20261227",
       "days": 3,
       "bestRank": 8,
-      "rank": 8,
-      "audienceDay": 3254,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 78,
       "directors": [
         "윤제완"
@@ -465,55 +560,6 @@
       "synopsis": "슈퍼스타 콘서트를 마치고 우주선을 타고 집으로 돌아가던 뽀로로와 친구들은 우연한 사고로 AI 하늘도시 엘리시온에 불시착하고 만다! 엘리시온의 시장 칼디아는 에디의 발명품을 눈여겨보고 도시를 더 완벽하게 지킬 새로운 장치를 만들어 달라고 부탁한다. 에디의 발명이 완성을 앞둔 그때, 수수께끼의 천재 발명가 폭시가 나타나 하늘도시를 위협하기 시작한다. 게다가 알 수 없는 힘에 마음을 빼앗긴 친구들은 급기야 뽀로로를 기억하지 못하는데… 과연 뽀로로와 친구들은 소중한 마음을 되찾고 위기에 처한 하늘도시를 구할 수 있을까?",
       "synopsisCredit": "TMDB",
       "tmdbId": 1803870,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
-      "showing": true
-    },
-    {
-      "movieCd": "20240822",
-      "title": "실연당한 사람들을 위한 일곱 시 조찬모임",
-      "titleEn": "Seven O′Clock Breakfast Club for the Brokenhearted",
-      "titleOriginal": "",
-      "openedAt": "2026-12-30",
-      "audienceAcc": 11859,
-      "genres": [
-        "드라마"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261222",
-      "lastSeenAt": "20261225",
-      "days": 3,
-      "bestRank": 7,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 106,
-      "directors": [
-        "임선애"
-      ],
-      "cast": [
-        "배수지",
-        "이진욱",
-        "유지태",
-        "금새록",
-        "백승우"
-      ],
-      "producers": [
-        "주식회사 위드에이스튜디오",
-        "(주)컴투스엔",
-        "(주)매니지먼트 숲"
-      ],
-      "distributors": [
-        "(주)바이포엠스튜디오"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20240822.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "레스토랑에 모인 사람들이 실연의 기념품을 서로 교환하며 각자의 사연을 털어놓고, 소통하고, 상처를 치유하면서 새로운 관계들을 만들어 나가는 과정을 그린다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1294380,
       "score": null,
       "scoreBy": "",
       "voteCount": null,

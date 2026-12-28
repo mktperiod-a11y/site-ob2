@@ -4,7 +4,7 @@
   "sourceUrl": "https://anilist.co/",
   "rankedBy": "목록에 넣은 사람 수 순",
   "season": "1999 fall",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "koreanTitles": "수동 보정 · TMDB · 자동 번역",
   "works": [
     {
@@ -127,29 +127,6 @@
       "malUrl": "https://myanimelist.net/anime/52480"
     },
     {
-      "malId": 63098,
-      "title": "PSYREN -사이렌-",
-      "titleKo": "PSYREN -사이렌-",
-      "titleOriginal": "PSYREN",
-      "synopsis": "“도와줘.”\n\n그 말만 남기고 아마미야 사쿠라코는 자취를 감췄다.\n\n요시나 아케하는 그녀를 찾기 위해 연쇄 ‘카미카쿠시’ 실종사건과 관련된 도시괴담 ‘비밀결사 사이렌’에 접속한다. 그리고, 아게하의 목숨을 건 게임이 시작된다!",
-      "synopsisBy": "TMDB",
-      "synopsisLang": "ko",
-      "genres": [
-        "액션",
-        "어드벤처",
-        "SF"
-      ],
-      "episodes": 10,
-      "score": 6.9,
-      "members": 28193,
-      "studio": "Satelight",
-      "season": "2026 fall",
-      "poster": "assets/posters/anime-63098.webp",
-      "posterCredit": "AniList",
-      "scoreBy": "AniList",
-      "malUrl": "https://myanimelist.net/anime/63098"
-    },
-    {
       "malId": 63045,
       "title": "데블스 크레스트",
       "titleKo": "데블스 크레스트",
@@ -242,6 +219,31 @@
       "malUrl": "https://myanimelist.net/anime/50250"
     },
     {
+      "malId": 65323,
+      "title": "스피릿 서클",
+      "titleKo": "스피릿 서클",
+      "titleOriginal": "Spirit Circle",
+      "synopsis": "영혼이 보이는 중학생 오케야 후타는 수수께끼의 전학생 이시가미 코코를 만나며 운명이 뒤바뀐다. 그에게 들이닥친 것은 자신의 영혼이 저지른 대죄와 두 사람을 얽어맨 전생의 인연. 윤회를 끊겠다며 목숨을 노리는 코코와 왜 싸워야 하는지 알기 위해, 후타는 고대부터 미래까지 시공간을 넘어 과거생을 되짚는 처절한 여정에 오른다. 모든 진실 끝에 기다리는 것은 파멸일까, 구원일까?",
+      "synopsisBy": "TMDB",
+      "synopsisLang": "ko",
+      "genres": [
+        "액션",
+        "코미디",
+        "로맨스",
+        "SF",
+        "초자연"
+      ],
+      "episodes": 18,
+      "score": 7.3,
+      "members": 10746,
+      "studio": "EOTA",
+      "season": "2027 winter",
+      "poster": "assets/posters/anime-65323.webp",
+      "posterCredit": "AniList",
+      "scoreBy": "AniList",
+      "malUrl": "https://myanimelist.net/anime/65323"
+    },
+    {
       "malId": 36064,
       "title": "Fate/Grand Order CMs",
       "titleOriginal": "Fate/Grand Order CMs",
@@ -263,30 +265,6 @@
       "malUrl": "https://myanimelist.net/anime/36064"
     },
     {
-      "malId": 65323,
-      "title": "Spirit Circle",
-      "titleOriginal": "Spirit Circle",
-      "synopsis": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.\n\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.\n\nKouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
-      "synopsisBy": "AniList",
-      "synopsisLang": "en",
-      "genres": [
-        "액션",
-        "코미디",
-        "로맨스",
-        "SF",
-        "초자연"
-      ],
-      "episodes": 18,
-      "score": null,
-      "members": 9401,
-      "studio": "EOTA",
-      "season": "2027 winter",
-      "poster": "assets/posters/anime-65323.webp",
-      "posterCredit": "AniList",
-      "scoreBy": "AniList",
-      "malUrl": "https://myanimelist.net/anime/65323"
-    },
-    {
       "malId": 65170,
       "title": "DemVAMPS",
       "titleOriginal": "DemVAMPS",
@@ -299,7 +277,7 @@
       ],
       "episodes": null,
       "score": 6.6,
-      "members": 9270,
+      "members": 9365,
       "studio": "HEVN STAGE",
       "season": "2026 fall",
       "poster": "assets/posters/anime-65170.webp",
@@ -463,6 +441,29 @@
       "posterCredit": "AniList",
       "scoreBy": "AniList",
       "malUrl": "https://myanimelist.net/anime/47904"
+    },
+    {
+      "malId": 56566,
+      "title": "베이블레이드 X",
+      "titleKo": "베이블레이드 X",
+      "titleOriginal": "BEYBLADE X",
+      "synopsis": "프로를 목표로 하는 카자미 버드는 전직 챔피언이었던 크로스 엑스⸻ 「가면 X」와 만나 팀을 결성하고 X타워의 『정상』을 목표로 한다. 하지만 그들을 기다리는 건 본 적 없는 장렬한 배틀이었다. 아직 보지 못한 것, 그리고 보이지 않는⸻ \"X\". 최고로 가속한 베이블레이드가 신시대를 달려나간다!",
+      "synopsisBy": "TMDB",
+      "synopsisLang": "ko",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "스포츠"
+      ],
+      "episodes": null,
+      "score": 6.5,
+      "members": 5157,
+      "studio": "OLM",
+      "season": "2023 fall",
+      "poster": "assets/posters/anime-56566.webp",
+      "posterCredit": "AniList",
+      "scoreBy": "AniList",
+      "malUrl": "https://myanimelist.net/anime/56566"
     }
   ]
 }
