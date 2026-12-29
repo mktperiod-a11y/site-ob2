@@ -3,6 +3,48 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20266589",
+      "title": "프레셔",
+      "titleEn": "Pressure",
+      "titleOriginal": "",
+      "openedAt": "2026-11-11",
+      "audienceAcc": 15655,
+      "genres": [
+        "스릴러"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261111",
+      "lastSeenAt": "20261113",
+      "days": 3,
+      "bestRank": 7,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 100,
+      "directors": [
+        "앤소니 마라스"
+      ],
+      "cast": [
+        "앤드류 스캇",
+        "브렌든 프레이저"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)디스테이션"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20266589.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "D-데이 전 72시간 동안, 자유 세계의 운명이 위태로운 가운데, 드와이트 D. 아이젠하워 장군과 제임스 스태그 대위는 역사상 가장 대규모이자 가장 위험한 해상 상륙 작전을 감행할 것인지, 아니면 전쟁에서 완전히 패배할 위험을 감수할 것인지라는 불가능한 선택의 기로에 서게 된다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1318413,
+      "score": 7.7,
+      "scoreBy": "TMDB",
+      "voteCount": 540,
+      "showing": false
+    },
+    {
       "movieCd": "20231795",
       "title": "수능, 출제의 비밀",
       "titleEn": "Ugly Duckling Ms. Maeng",
