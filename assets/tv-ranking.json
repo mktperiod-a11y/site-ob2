@@ -2,7 +2,7 @@
   "note": "TMDB 최근 한국 TV 후보를 한국형 예외 필터로 드라마/예능 분류한 자동 데이터입니다.",
   "source": "TMDB",
   "rankedBy": "TMDB popularity 순",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "lookbackDays": 35,
   "rules": {
     "whitelistVarietyIds": [
@@ -24,7 +24,7 @@
       "originalTitle": "천천히 강렬하게",
       "type": "드라마",
       "rank": 1,
-      "popularity": 158.5358,
+      "popularity": 164.4546,
       "genres": [
         18
       ],
@@ -55,7 +55,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 1,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -65,7 +65,7 @@
       "originalTitle": "시그널",
       "type": "드라마",
       "rank": 2,
-      "popularity": 58.0035,
+      "popularity": 55.396,
       "genres": [
         80,
         9648,
@@ -74,7 +74,7 @@
       ],
       "overview": "“제발 범인을 잡아주세요!”\n\n시간이 지나도, 아픔은 치유되지 않는다... 죄도 사라지지 않는다!  1999년, 대구에서 누군가 7살 소년 김태완 군에게 황산을 뿌렸고,\n\n온몸에 화상을 입은 김태완 군은 결국 49일만에 사망했다.\n\n하지만 끝내 범인은 잡지 못했고... 공소시효 15년이 지나자\n\n태완이 부모님의 눈물겨운 호소에도 불구하고 결국 이 사건은 영구미제로 남게 되었다.\n\n그 외에도 열 명의 피해자를 남긴 화성 연쇄 살인 사건, 개구리 소년 실종 사건, 이형호군 유괴사건 등\n\n수많은 사건들이 미제처리 되어 서서히 사람들에게서 잊혀져갔다.\n\n하지만 내 아이, 내 가족을 잃은 유가족들은 수 십년 세월이 흘러도 그 억울한 죽음을 결코 잊지 못한다.\n\n그리고 어딘가에서 유유자적 활보할 범인을 생각하며 비통함에 가슴을 치고 있다.  “절대 포기하지 마세요. 과거는 바뀔 수 있습니다.”\n\n무전으로 연결된 과거와 현재...\n\n과거 형사와 현재 형사, 그들의 간절함이 미제사건을 해결한다!  이 드라마는 더 이상 상처받는 피해자 가족들이 있어서는 안 된다는 희망과 바람을 토대로 기획되었다.\n\n완전 범죄는 결코 존재할 수 없으며, 죄에 대한 대가는 반드시 치러야 하는 법.\n\n이제 우리는, 정의와 진실을 위해 그들의 시그널에 귀를 기울여야 할 때이다.",
       "firstAirDate": "2016-01-22",
-      "lastAirDate": "2026-12-22",
+      "lastAirDate": "2026-12-28",
       "status": "Ended",
       "inProduction": false,
       "nextAirDate": "",
@@ -101,7 +101,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 2,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -111,7 +111,7 @@
       "originalTitle": "기프트",
       "type": "드라마",
       "rank": 3,
-      "popularity": 50.7955,
+      "popularity": 50.4936,
       "genres": [
         18
       ],
@@ -142,7 +142,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 3,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -152,7 +152,7 @@
       "originalTitle": "KBS 드라마 스페셜",
       "type": "드라마",
       "rank": 4,
-      "popularity": 43.0192,
+      "popularity": 46.716,
       "genres": [
         18
       ],
@@ -179,7 +179,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 4,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -189,7 +189,7 @@
       "originalTitle": "신의 구슬",
       "type": "드라마",
       "rank": 5,
-      "popularity": 41.2464,
+      "popularity": 38.226,
       "genres": [
         18,
         10759
@@ -218,45 +218,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 5,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 279246,
-      "title": "재혼 황후",
-      "originalTitle": "재혼 황후",
-      "type": "드라마",
-      "rank": 6,
-      "popularity": 36.0154,
-      "genres": [
-        18,
-        10765
-      ],
-      "overview": "명석함과 타고난 기품으로 제국을 단단히 지탱해 온 동대제국의 황후 나비에는 황제이자 평생의 동반자라 믿었던 소비에슈와 함께 완벽한 제국을 이끌어왔다. 그러나 어느 날, 황제는 도망 노예 출신 라스타를 궁으로 들이며 그녀를 곁에 두겠다고 선언한다. 황후의 자리와 사랑이 동시에 흔들리는 순간에도 나비에는 감정에 휘둘리지 않는다. 그리고 신년제를 맞아 방문한 서왕국의 왕자 하인리는 그녀의 완벽함 뒤에 숨겨진 외로움과 강인함을 단번에 꿰뚫어 본다. 소비에슈가 라스타를 다음 황후로 세우겠다는 약속을 한 순간, 나비에는 깨닫는다. 지키는 것만으로는 더 이상 황후일 수 없다는 것을. 버려지는 황후가 아니라, 스스로 선택하는 황후가 되기 위해 그녀는 인생을 건 결단을 내린다.",
-      "firstAirDate": "2026-11-03",
-      "lastAirDate": "2026-11-25",
-      "status": "Ended",
-      "inProduction": false,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 10,
-      "score": 8.8,
-      "scoreBy": "TMDB",
-      "networks": [
-        "Disney+"
-      ],
-      "creators": [],
-      "providers": [
-        "Disney Plus"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/9mVhSAIZERTDw7dWbbGuJegCDjl.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 6,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -265,15 +227,15 @@
       "title": "가족계획",
       "originalTitle": "가족계획",
       "type": "드라마",
-      "rank": 7,
-      "popularity": 31.884,
+      "rank": 6,
+      "popularity": 32.5674,
       "genres": [
         18,
         80,
         35,
         9648
       ],
-      "overview": "기억을 자유자재로 편집할 수 있는 특수한 능력을 가진 엄마가 가족들과 합심하여 악당들에게 지옥을 선사하는 이야기",
+      "overview": "노란 승합차 지붕에 동물병원 간판을 얹고 금수시로 이사 온 다섯 식구. 무뚝뚝한 엄마 영수와 걱정 많은 아빠 철희, 능청스러운 할아버지 강성, 고등학생 쌍둥이 지훈과 지우는 여느 가족처럼 보이지만 사실 피 한 방울 섞이지 않았다. 사람의 기억을 마음대로 고쳐 쓰는 영수는 인간 병기를 길러 내는 비밀 기관 특교대에서 자랐고, 갓난아기였던 쌍둥이를 품에 안은 채 철희, 강성과 함께 그곳을 탈출했다. 추적을 피해 조용히 살아가려던 이들의 바람은 도시에서 실종 사건이 일어나면서 흔들린다. 악인들이 가족의 울타리를 건드리는 순간, 영수는 그들을 집으로 데려와 누구도 상상하지 못한 방식으로 벌하기 시작한다.  \"우리 집 교육 방침, 나쁜 놈은 엄마가 해결한다\"",
       "firstAirDate": "2024-11-29",
       "lastAirDate": "2026-12-25",
       "status": "Returning Series",
@@ -297,8 +259,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 7,
-        "observedAt": "2026-12-30"
+        "rank": 6,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -307,8 +269,8 @@
       "title": "100일의 거짓말",
       "originalTitle": "100일의 거짓말",
       "type": "드라마",
-      "rank": 8,
-      "popularity": 31.8326,
+      "rank": 7,
+      "popularity": 31.0946,
       "genres": [
         10759,
         18
@@ -341,8 +303,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 8,
-        "observedAt": "2026-12-30"
+        "rank": 7,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -351,8 +313,8 @@
       "title": "굿파트너",
       "originalTitle": "굿파트너",
       "type": "드라마",
-      "rank": 9,
-      "popularity": 26.3329,
+      "rank": 8,
+      "popularity": 26.9352,
       "genres": [
         18,
         35
@@ -383,8 +345,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 9,
-        "observedAt": "2026-12-30"
+        "rank": 8,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -393,8 +355,8 @@
       "title": "너의 그라운드",
       "originalTitle": "너의 그라운드",
       "type": "드라마",
-      "rank": 10,
-      "popularity": 21.5745,
+      "rank": 9,
+      "popularity": 22.5851,
       "genres": [
         18
       ],
@@ -421,8 +383,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 10,
-        "observedAt": "2026-12-30"
+        "rank": 9,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -431,13 +393,13 @@
       "title": "나인 투 식스",
       "originalTitle": "나인 투 식스",
       "type": "드라마",
-      "rank": 11,
-      "popularity": 16.8068,
+      "rank": 10,
+      "popularity": 17.7442,
       "genres": [
         18,
         35
       ],
-      "overview": "억울한 누명으로 직장을 잃을 위기에 처한 차장. 그녀의 잠재력을 알아본 본부장, 그리고 다정한 인턴과 함께 치열한 사내 경쟁을 헤쳐 나간다.",
+      "overview": "자동차 회사 크로닉모터스의 법무팀 차장 강이지는 꼼수를 모르는 워커홀릭이다. 차량 화재 사고를 서둘러 합의로 덮으려는 회사에 맞서 원인 규명이 먼저라고 버티지만, 주어진 시간은 고작 일주일 남짓. 설상가상으로 남자친구는 상의도 없이 공개 청혼을 벌이고, 술에 취한 낯선 남자까지 끼어들어 그 자리를 엉망으로 만든다. 이튿날 이지는 인턴 면접장에서 바로 그 남자, 한선우와 마주친다. 최악의 첫인상을 남긴 선우는 뜻밖에도 화재 사건의 결정적인 단서를 알아보고, 새로 부임한 본부장 박현태는 이지의 능력을 눈여겨본다. 일로만 자신을 증명해 온 이지는 퇴근 시간 이후의 행복도 정석대로 찾아낼 수 있을까?  \"일은 완벽하게, 사랑은 아직 수습 중\"",
       "firstAirDate": "2026-11-25",
       "lastAirDate": "2026-12-24",
       "status": "Returning Series",
@@ -462,8 +424,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 11,
-        "observedAt": "2026-12-30"
+        "rank": 10,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -472,8 +434,8 @@
       "title": "가족관계증명서",
       "originalTitle": "가족관계증명서",
       "type": "드라마",
-      "rank": 12,
-      "popularity": 15.3563,
+      "rank": 11,
+      "popularity": 15.7317,
       "genres": [
         18,
         10751
@@ -483,7 +445,7 @@
       "lastAirDate": "2026-10-23",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-30",
+      "nextAirDate": "2026-12-31",
       "runtime": null,
       "episodes": 120,
       "score": 10,
@@ -503,8 +465,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 12,
-        "observedAt": "2026-12-30"
+        "rank": 11,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -513,8 +475,8 @@
       "title": "사랑이 온다",
       "originalTitle": "사랑이 온다",
       "type": "드라마",
-      "rank": 13,
-      "popularity": 14.7565,
+      "rank": 12,
+      "popularity": 14.6029,
       "genres": [
         10751,
         18
@@ -544,8 +506,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 13,
-        "observedAt": "2026-12-30"
+        "rank": 12,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -554,8 +516,8 @@
       "title": "라이어",
       "originalTitle": "라이어",
       "type": "드라마",
-      "rank": 14,
-      "popularity": 13.6869,
+      "rank": 13,
+      "popularity": 14.5588,
       "genres": [
         80,
         18,
@@ -583,8 +545,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 14,
-        "observedAt": "2026-12-30"
+        "rank": 13,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -593,8 +555,8 @@
       "title": "욕망의 덫",
       "originalTitle": "욕망의 덫",
       "type": "드라마",
-      "rank": 15,
-      "popularity": 13.1915,
+      "rank": 14,
+      "popularity": 13.4176,
       "genres": [
         9648,
         80,
@@ -605,7 +567,7 @@
       "lastAirDate": "2026-10-23",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-30",
+      "nextAirDate": "2026-12-31",
       "runtime": null,
       "episodes": 100,
       "score": 10,
@@ -620,8 +582,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 15,
-        "observedAt": "2026-12-30"
+        "rank": 14,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -630,8 +592,8 @@
       "title": "대리수능",
       "originalTitle": "대리수능",
       "type": "드라마",
-      "rank": 16,
-      "popularity": 12.3785,
+      "rank": 15,
+      "popularity": 13.1899,
       "genres": [
         80,
         9648,
@@ -661,8 +623,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 16,
-        "observedAt": "2026-12-30"
+        "rank": 15,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -671,8 +633,8 @@
       "title": "박한후의 매니저",
       "originalTitle": "박한후의 매니저",
       "type": "드라마",
-      "rank": 17,
-      "popularity": 8.7062,
+      "rank": 16,
+      "popularity": 12.5831,
       "genres": [
         18,
         80,
@@ -683,7 +645,7 @@
       "lastAirDate": "",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-30",
+      "nextAirDate": "2027-01-06",
       "runtime": null,
       "episodes": 10,
       "score": null,
@@ -702,8 +664,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 17,
-        "observedAt": "2026-12-30"
+        "rank": 16,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -712,13 +674,13 @@
       "title": "보스의 노골적 취향",
       "originalTitle": "보스의 노골적 취향",
       "type": "드라마",
-      "rank": 18,
-      "popularity": 8.6824,
+      "rank": 17,
+      "popularity": 9.0518,
       "genres": [
         18,
         35
       ],
-      "overview": "한 장의 앨범 속 'Her'를 찾아 나선 취향 Zero 재벌 보스 권도혁과 그의 완벽한 인생에 유일한 변수로 등장한 인디밴드 보컬 이은채가 펼치는 로맨스",
+      "overview": "무엇이든 계획대로 통제해야 직성이 풀리는 재벌가 아들 권도혁은 사업 실패 끝에 경영난에 빠진 연예 기획사를 떠맡는다. 사람은 사고를 치지만 데이터는 배신하지 않는다고 믿는 그가 내놓은 해법은 스캔들 없는 AI 가수. 그런데 도혁은 우연히 본 인디밴드의 앨범에서 자신이 만들어 낸 가상의 얼굴과 똑 닮은 보컬 '수'를 발견한다. 무대 위 수의 정체는 낮에 콜센터에서 일하는 취업 준비생 이은채. 진료실에서 의사 행세를 하다 도혁에게 들키고 면접장에서 다시 만나 악연을 쌓은 바로 그 여자다. 은채는 수가 친구일 뿐이라고 둘러대며 이중생활을 숨기지만, 취향이라고는 없던 남자의 눈길은 이미 그녀를 좇고 있는데...  \"완벽한 알고리즘에 그녀라는 오류가 발생했다\"",
       "firstAirDate": "2026-11-11",
       "lastAirDate": "2026-12-17",
       "status": "Ended",
@@ -746,8 +708,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 18,
-        "observedAt": "2026-12-30"
+        "rank": 17,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -756,8 +718,8 @@
       "title": "엄마가 미쳤어요",
       "originalTitle": "엄마가 미쳤어요",
       "type": "드라마",
-      "rank": 19,
-      "popularity": 8.6793,
+      "rank": 18,
+      "popularity": 8.7161,
       "genres": [
         18,
         10751
@@ -767,7 +729,7 @@
       "lastAirDate": "2026-12-29",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-30",
+      "nextAirDate": "2026-12-31",
       "runtime": null,
       "episodes": 120,
       "score": null,
@@ -786,8 +748,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 19,
-        "observedAt": "2026-12-30"
+        "rank": 18,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -796,8 +758,8 @@
       "title": "밑도 끝도 없이, 너다",
       "originalTitle": "밑도 끝도 없이, 너다",
       "type": "드라마",
-      "rank": 20,
-      "popularity": 7.8045,
+      "rank": 19,
+      "popularity": 8.5521,
       "genres": [
         18,
         35,
@@ -811,7 +773,7 @@
       "nextAirDate": "",
       "runtime": null,
       "episodes": 16,
-      "score": 7,
+      "score": 7.3,
       "scoreBy": "TMDB",
       "networks": [
         "Lifetime",
@@ -826,8 +788,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 20,
-        "observedAt": "2026-12-30"
+        "rank": 19,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -836,8 +798,8 @@
       "title": "동절기",
       "originalTitle": "동절기",
       "type": "드라마",
-      "rank": 21,
-      "popularity": 6.8512,
+      "rank": 20,
+      "popularity": 6.1843,
       "genres": [
         18
       ],
@@ -865,8 +827,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 21,
-        "observedAt": "2026-12-30"
+        "rank": 20,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -875,8 +837,8 @@
       "title": "사운드:트랙",
       "originalTitle": "사운드:트랙",
       "type": "드라마",
-      "rank": 22,
-      "popularity": 6.5526,
+      "rank": 21,
+      "popularity": 6.1569,
       "genres": [
         18
       ],
@@ -900,8 +862,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 22,
-        "observedAt": "2026-12-30"
+        "rank": 21,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -910,15 +872,15 @@
       "title": "유일무이 로맨스",
       "originalTitle": "유일무이 로맨스",
       "type": "드라마",
-      "rank": 23,
-      "popularity": 5.6642,
+      "rank": 22,
+      "popularity": 5.9668,
       "genres": [
         35,
         18
       ],
-      "overview": "평범한 취준생 공유일의 일상에 톱 배우 탁무이와 아이돌 류민이 침범해 오면서 벌어지는 사심 가득 로맨스",
+      "overview": "취업 준비생 공유일은 번번이 면접에서 떨어지면서도 편의점 야간 아르바이트로 씩씩하게 하루를 버틴다. 한 푼이 아쉬운 유일은 드라마 PD인 친구의 부탁으로 자신이 사는 옥탑방 옥상을 촬영 장소로 내준다. 그런데 그곳에 나타난 주인공은 얼마 전 편의점에서 진상 손님을 쫓아 준 남자, 톱스타 탁무이였다. 정체 모를 스토커에게 시달리던 무이는 가는 곳마다 마주치는 유일을 범인으로 단정하고, 유일은 억울함에 펄쩍 뛴다. 오해가 극에 달한 순간, 무이는 유일의 손에서 세상에 나온 적 없는 소설 한 편을 발견한다. 고된 연예계 생활을 버티게 해 준 '별이와 반달'의 미공개 3편이 하필이면 그녀에게 있었다.  \"스토커인 줄 알았던 그녀가 내 인생의 작가라니\"",
       "firstAirDate": "2026-11-09",
-      "lastAirDate": "2026-12-07",
+      "lastAirDate": "2026-12-14",
       "status": "Ended",
       "inProduction": false,
       "nextAirDate": "",
@@ -940,8 +902,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 23,
-        "observedAt": "2026-12-30"
+        "rank": 22,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -950,8 +912,8 @@
       "title": "스마일 클리닉",
       "originalTitle": "스마일 클리닉",
       "type": "드라마",
-      "rank": 24,
-      "popularity": 5.6503,
+      "rank": 23,
+      "popularity": 4.7341,
       "genres": [
         18,
         35
@@ -978,8 +940,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 24,
-        "observedAt": "2026-12-30"
+        "rank": 23,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -988,8 +950,8 @@
       "title": "뜨거운 안녕",
       "originalTitle": "뜨거운 안녕",
       "type": "드라마",
-      "rank": 25,
-      "popularity": 4.019,
+      "rank": 24,
+      "popularity": 4.2309,
       "genres": [
         18,
         35
@@ -1018,8 +980,79 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
+        "rank": 24,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 346632,
+      "title": "하우스 룰",
+      "originalTitle": "하우스 룰",
+      "type": "드라마",
+      "rank": 25,
+      "popularity": 1.8075,
+      "genres": [
+        18
+      ],
+      "overview": "",
+      "firstAirDate": "2026-12-31",
+      "lastAirDate": "",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2026-12-31",
+      "runtime": null,
+      "episodes": 2,
+      "score": null,
+      "scoreBy": "TMDB",
+      "networks": [
+        "True Film"
+      ],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/z2HD0r13hZsfegCt1rXfBVsFhy1.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
         "rank": 25,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 347398,
+      "title": "미션: 당신을 사랑하지 않을 것",
+      "originalTitle": "미션: 당신을 사랑하지 않을 것",
+      "type": "드라마",
+      "rank": 26,
+      "popularity": 0.5446,
+      "genres": [
+        18
+      ],
+      "overview": "",
+      "firstAirDate": "2026-12-31",
+      "lastAirDate": "",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2026-12-31",
+      "runtime": null,
+      "episodes": 1,
+      "score": null,
+      "scoreBy": "TMDB",
+      "networks": [
+        "SoonShot",
+        "ONE store"
+      ],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/wZGJXBpluvvYzqDzxgP2MvrkevJ.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 26,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     }
@@ -1031,7 +1064,7 @@
       "originalTitle": "런닝맨",
       "type": "예능",
       "rank": 1,
-      "popularity": 450.7247,
+      "popularity": 426.0092,
       "genres": [
         35,
         10764
@@ -1065,7 +1098,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 1,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1075,7 +1108,7 @@
       "originalTitle": "라디오스타",
       "type": "예능",
       "rank": 2,
-      "popularity": 277.258,
+      "popularity": 262.5242,
       "genres": [
         10767
       ],
@@ -1084,7 +1117,7 @@
       "lastAirDate": "2026-12-16",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-30",
+      "nextAirDate": "2027-01-06",
       "runtime": 80,
       "episodes": 996,
       "score": 5.3,
@@ -1106,7 +1139,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 2,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1116,7 +1149,7 @@
       "originalTitle": "나 혼자 산다",
       "type": "예능",
       "rank": 3,
-      "popularity": 236.923,
+      "popularity": 244.1777,
       "genres": [
         10764
       ],
@@ -1147,89 +1180,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 3,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 72896,
-      "title": "미운 우리 새끼",
-      "originalTitle": "미운 우리 새끼",
-      "type": "예능",
-      "rank": 4,
-      "popularity": 215.8254,
-      "genres": [
-        10764,
-        10767
-      ],
-      "overview": "* 당신은 아들에 대해 얼마나 알고 있습니까?  오늘 내 아들이 누구를 만나서 어떤 이야기를 들었는지...  왜 오늘따라 얼굴이 어두워 보이는지, 혹은 왜 이렇게 들떠 보이는지~  식탐은 갑자기 왜 이렇게 늘어난거며, 쉬는 날은 왜 이렇게 잠만 자는 건지...  당신은.. 당신의 아들에 대해 얼마나 알고 있습니까? * 엄마의 다시 쓰는 육아일기!",
-      "firstAirDate": "2016-08-26",
-      "lastAirDate": "2026-10-25",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "2027-01-03",
-      "runtime": 100,
-      "episodes": 520,
-      "score": 7.3,
-      "scoreBy": "TMDB",
-      "networks": [
-        "SBS"
-      ],
-      "creators": [
-        "Kwak Seung-young"
-      ],
-      "providers": [
-        "Netflix",
-        "Watcha",
-        "Netflix Standard with Ads"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/eFxC1aItvr2xGfG2Z7lXQt6CfnB.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 4,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 70672,
-      "title": "아는 형님",
-      "originalTitle": "아는 형님",
-      "type": "예능",
-      "rank": 5,
-      "popularity": 204.5061,
-      "genres": [
-        10764,
-        35
-      ],
-      "overview": "2015년 12월 JTBC에서 방영을 시작한 버라이어티 쇼. 세상의 모든 질문을 그들만의 방식으로 풀어주는 아는 형님. 인생을 살다 보면 마주치게 되는 사소하지만 궁금해 견딜 수 없는 질문들. 그럴 땐 질문하라. 아는 형님이 답할 것이다. 나이도, 출신도, 성격도, 외모도 전혀 다르지만 인생 좀 살아 본, 그래서 인생을 좀 아는 형님들이 모여 그들만의 방식으로 추측하고 실험하고 전해주는 아는 형님만의 인생 해답. 지금부터 우리에게 속 시원한 답을 주기 위해 벌이는 형님들의 고군분투가 시작된다.",
-      "firstAirDate": "2015-12-05",
-      "lastAirDate": "2026-12-05",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "2027-01-02",
-      "runtime": 90,
-      "episodes": 555,
-      "score": 7.1,
-      "scoreBy": "TMDB",
-      "networks": [
-        "JTBC"
-      ],
-      "creators": [],
-      "providers": [
-        "wavve",
-        "Watcha",
-        "TVING"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 5,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1238,8 +1189,8 @@
       "title": "유 퀴즈 온 더 블럭",
       "originalTitle": "유 퀴즈 온 더 블럭",
       "type": "예능",
-      "rank": 6,
-      "popularity": 196.4782,
+      "rank": 4,
+      "popularity": 218.6396,
       "genres": [
         10767,
         35
@@ -1271,8 +1222,90 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
+        "rank": 4,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 70672,
+      "title": "아는 형님",
+      "originalTitle": "아는 형님",
+      "type": "예능",
+      "rank": 5,
+      "popularity": 217.1025,
+      "genres": [
+        10764,
+        35
+      ],
+      "overview": "2015년 12월 JTBC에서 방영을 시작한 버라이어티 쇼. 세상의 모든 질문을 그들만의 방식으로 풀어주는 아는 형님. 인생을 살다 보면 마주치게 되는 사소하지만 궁금해 견딜 수 없는 질문들. 그럴 땐 질문하라. 아는 형님이 답할 것이다. 나이도, 출신도, 성격도, 외모도 전혀 다르지만 인생 좀 살아 본, 그래서 인생을 좀 아는 형님들이 모여 그들만의 방식으로 추측하고 실험하고 전해주는 아는 형님만의 인생 해답. 지금부터 우리에게 속 시원한 답을 주기 위해 벌이는 형님들의 고군분투가 시작된다.",
+      "firstAirDate": "2015-12-05",
+      "lastAirDate": "2026-12-05",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2027-01-02",
+      "runtime": 90,
+      "episodes": 555,
+      "score": 7.1,
+      "scoreBy": "TMDB",
+      "networks": [
+        "JTBC"
+      ],
+      "creators": [],
+      "providers": [
+        "wavve",
+        "Watcha",
+        "TVING"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zak7mqMxJGnnWplSdbjDtV7bg2Y.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 5,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 72896,
+      "title": "미운 우리 새끼",
+      "originalTitle": "미운 우리 새끼",
+      "type": "예능",
+      "rank": 6,
+      "popularity": 216.7405,
+      "genres": [
+        10764,
+        10767
+      ],
+      "overview": "* 당신은 아들에 대해 얼마나 알고 있습니까?  오늘 내 아들이 누구를 만나서 어떤 이야기를 들었는지...  왜 오늘따라 얼굴이 어두워 보이는지, 혹은 왜 이렇게 들떠 보이는지~  식탐은 갑자기 왜 이렇게 늘어난거며, 쉬는 날은 왜 이렇게 잠만 자는 건지...  당신은.. 당신의 아들에 대해 얼마나 알고 있습니까? * 엄마의 다시 쓰는 육아일기!",
+      "firstAirDate": "2016-08-26",
+      "lastAirDate": "2026-10-25",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2027-01-03",
+      "runtime": 100,
+      "episodes": 520,
+      "score": 7.3,
+      "scoreBy": "TMDB",
+      "networks": [
+        "SBS"
+      ],
+      "creators": [
+        "Kwak Seung-young"
+      ],
+      "providers": [
+        "Netflix",
+        "Watcha",
+        "Netflix Standard with Ads"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/eFxC1aItvr2xGfG2Z7lXQt6CfnB.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
         "rank": 6,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1282,7 +1315,7 @@
       "originalTitle": "놀라운 토요일",
       "type": "예능",
       "rank": 7,
-      "popularity": 177.149,
+      "popularity": 192.3632,
       "genres": [
         35,
         10764
@@ -1313,7 +1346,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 7,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1323,7 +1356,7 @@
       "originalTitle": "놀면 뭐하니?",
       "type": "예능",
       "rank": 8,
-      "popularity": 161.9779,
+      "popularity": 176.8741,
       "genres": [
         10764,
         35
@@ -1355,7 +1388,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 8,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1365,7 +1398,7 @@
       "originalTitle": "전지적 참견 시점",
       "type": "예능",
       "rank": 9,
-      "popularity": 132.7205,
+      "popularity": 144.4236,
       "genres": [
         10764
       ],
@@ -1396,7 +1429,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 9,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1406,7 +1439,7 @@
       "originalTitle": "냉장고를 부탁해",
       "type": "예능",
       "rank": 10,
-      "popularity": 104.1729,
+      "popularity": 119.5802,
       "genres": [
         10764
       ],
@@ -1435,7 +1468,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 10,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1445,7 +1478,7 @@
       "originalTitle": "달려라 방탄!",
       "type": "예능",
       "rank": 11,
-      "popularity": 84.39,
+      "popularity": 91.0853,
       "genres": [
         10764
       ],
@@ -1472,7 +1505,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 11,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1482,7 +1515,7 @@
       "originalTitle": "1박 2일",
       "type": "예능",
       "rank": 12,
-      "popularity": 84.0604,
+      "popularity": 79.5093,
       "genres": [
         35,
         10764
@@ -1513,7 +1546,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 12,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1523,7 +1556,7 @@
       "originalTitle": "더 시즌즈",
       "type": "예능",
       "rank": 13,
-      "popularity": 68.3445,
+      "popularity": 77.9811,
       "genres": [
         10767
       ],
@@ -1551,7 +1584,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 13,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1561,7 +1594,7 @@
       "originalTitle": "핑계고",
       "type": "예능",
       "rank": 14,
-      "popularity": 63.8018,
+      "popularity": 58.8879,
       "genres": [
         10767
       ],
@@ -1589,7 +1622,7 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 14,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1599,7 +1632,7 @@
       "originalTitle": "벌거벗은 세계사",
       "type": "예능",
       "rank": 15,
-      "popularity": 55.9374,
+      "popularity": 46.1955,
       "genres": [
         10767
       ],
@@ -1626,83 +1659,44 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 15,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
     {
-      "tmdbId": 80585,
-      "title": "대탈출",
-      "originalTitle": "대탈출",
+      "tmdbId": 94694,
+      "title": "워크맨",
+      "originalTitle": "워크맨",
       "type": "예능",
       "rank": 16,
-      "popularity": 41.5934,
+      "popularity": 44.7162,
       "genres": [
-        35,
-        10764
+        10764,
+        10767
       ],
-      "overview": "한 번 갇히면, 빠져나올 수 없다?! 극한의 탈출 버라이어티.  그들이 믿을 거라곤.. 오직 동료들뿐!  체력, 정신력, 근성, 재치, 두뇌.. 이 모든 것을 불살라 미스터리로 가득한 ‘초대형 밀실’을 탈출해야 한다!  에피소드마다 새롭게 구현되는 테마와 밀실 공간! 외부와 완벽히 차단된 이곳에서 빈틈투성이 여섯 멤버들은 과연 탈출 할 수 있을까?",
-      "firstAirDate": "2018-07-01",
-      "lastAirDate": "2026-12-09",
+      "overview": "🔔 NOW On-Air 🔔  [워크맨] 매주 금 오후 6시  ❤꿀잼영상 상시대기❤업계 최고 재미 보장❤\n\n✔청소.인력.식당.요리.철거.공장.물류\n\n✔그 외 모든 job것들  ✔200% 부려먹기 가능 ❌장난사절❌\n\n☎상세 비즈니스 문의☎  lululala.ad@jtbc.co.kr\n\n☎제보/출연/제작진 관련 문의☎  workman@jtbc.co.kr\n\n익숙하지만 새로운 즐거움, JTBC 디지털 스튜디오 룰루랄라 (studio lululala)",
+      "firstAirDate": "2019-05-17",
+      "lastAirDate": "2026-12-18",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-30",
-      "runtime": null,
-      "episodes": 67,
-      "score": 8.7,
+      "nextAirDate": "",
+      "runtime": 10,
+      "episodes": 227,
+      "score": 7,
       "scoreBy": "TMDB",
       "networks": [
-        "tvN",
-        "TVING"
+        "NAVER TV",
+        "YouTube"
       ],
-      "creators": [
-        "정종연"
-      ],
-      "providers": [
-        "wavve",
-        "TVING"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/lQsx7uDIacnkZvPTECCnd5BESC4.jpg",
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/eRzxmFggLzKgaQjOGTgQWNTrgAA.jpg",
       "posterCredit": "TMDB",
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 16,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 208960,
-      "title": "돌박이일",
-      "originalTitle": "돌박이일",
-      "type": "예능",
-      "rank": 17,
-      "popularity": 39.32,
-      "genres": [
-        10764,
-        35
-      ],
-      "overview": "스튜디오 K에서 제작하는 웹예능. KBS Kpop 채널에 업로드 된다.\n\n콘셉트는 1박 2일이며 아이돌판 1박 2일을 모토로 한다. 아마 KBS 웹 콘텐츠 팀에서 처음 선보이는 리얼 야생 로드 버라이어티인 듯하다. 메인 로고와 재생 목록은 돌박 2일로 표기하고 영상 제목에는 돌박 이일로 표기한다.",
-      "firstAirDate": "2022-08-29",
-      "lastAirDate": "2026-11-29",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 161,
-      "score": 9,
-      "scoreBy": "TMDB",
-      "networks": [],
-      "creators": [],
-      "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/riSLmvAcHbHPBXqXSDku9C4369C.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 17,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1711,8 +1705,8 @@
       "title": "틈만나면,",
       "originalTitle": "틈만나면,",
       "type": "예능",
-      "rank": 18,
-      "popularity": 36.3838,
+      "rank": 17,
+      "popularity": 43.5893,
       "genres": [
         10764
       ],
@@ -1742,45 +1736,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 18,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 94694,
-      "title": "워크맨",
-      "originalTitle": "워크맨",
-      "type": "예능",
-      "rank": 19,
-      "popularity": 35.792,
-      "genres": [
-        10764,
-        10767
-      ],
-      "overview": "🔔 NOW On-Air 🔔  [워크맨] 매주 금 오후 6시  ❤꿀잼영상 상시대기❤업계 최고 재미 보장❤\n\n✔청소.인력.식당.요리.철거.공장.물류\n\n✔그 외 모든 job것들  ✔200% 부려먹기 가능 ❌장난사절❌\n\n☎상세 비즈니스 문의☎  lululala.ad@jtbc.co.kr\n\n☎제보/출연/제작진 관련 문의☎  workman@jtbc.co.kr\n\n익숙하지만 새로운 즐거움, JTBC 디지털 스튜디오 룰루랄라 (studio lululala)",
-      "firstAirDate": "2019-05-17",
-      "lastAirDate": "2026-12-18",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": 10,
-      "episodes": 227,
-      "score": 7,
-      "scoreBy": "TMDB",
-      "networks": [
-        "NAVER TV",
-        "YouTube"
-      ],
-      "creators": [],
-      "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/eRzxmFggLzKgaQjOGTgQWNTrgAA.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 19,
-        "observedAt": "2026-12-30"
+        "rank": 17,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1789,8 +1746,8 @@
       "title": "니돈내산 독박투어",
       "originalTitle": "니돈내산 독박투어",
       "type": "예능",
-      "rank": 20,
-      "popularity": 33.4334,
+      "rank": 18,
+      "popularity": 35.9977,
       "genres": [
         10764
       ],
@@ -1820,8 +1777,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 20,
-        "observedAt": "2026-12-30"
+        "rank": 18,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1830,8 +1787,8 @@
       "title": "데블스 플랜",
       "originalTitle": "데블스 플랜",
       "type": "예능",
-      "rank": 21,
-      "popularity": 31.4687,
+      "rank": 19,
+      "popularity": 35.6141,
       "genres": [
         10764
       ],
@@ -1860,8 +1817,123 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
+        "rank": 19,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 80585,
+      "title": "대탈출",
+      "originalTitle": "대탈출",
+      "type": "예능",
+      "rank": 20,
+      "popularity": 35.0786,
+      "genres": [
+        35,
+        10764
+      ],
+      "overview": "한 번 갇히면, 빠져나올 수 없다?! 극한의 탈출 버라이어티.  그들이 믿을 거라곤.. 오직 동료들뿐!  체력, 정신력, 근성, 재치, 두뇌.. 이 모든 것을 불살라 미스터리로 가득한 ‘초대형 밀실’을 탈출해야 한다!  에피소드마다 새롭게 구현되는 테마와 밀실 공간! 외부와 완벽히 차단된 이곳에서 빈틈투성이 여섯 멤버들은 과연 탈출 할 수 있을까?",
+      "firstAirDate": "2018-07-01",
+      "lastAirDate": "2026-12-09",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "",
+      "runtime": null,
+      "episodes": 67,
+      "score": 8.7,
+      "scoreBy": "TMDB",
+      "networks": [
+        "tvN",
+        "TVING"
+      ],
+      "creators": [
+        "정종연"
+      ],
+      "providers": [
+        "wavve",
+        "TVING"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lQsx7uDIacnkZvPTECCnd5BESC4.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 20,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 208960,
+      "title": "돌박이일",
+      "originalTitle": "돌박이일",
+      "type": "예능",
+      "rank": 21,
+      "popularity": 34.8473,
+      "genres": [
+        10764,
+        35
+      ],
+      "overview": "스튜디오 K에서 제작하는 웹예능. KBS Kpop 채널에 업로드 된다.\n\n콘셉트는 1박 2일이며 아이돌판 1박 2일을 모토로 한다. 아마 KBS 웹 콘텐츠 팀에서 처음 선보이는 리얼 야생 로드 버라이어티인 듯하다. 메인 로고와 재생 목록은 돌박 2일로 표기하고 영상 제목에는 돌박 이일로 표기한다.",
+      "firstAirDate": "2022-08-29",
+      "lastAirDate": "2026-11-29",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "",
+      "runtime": null,
+      "episodes": 161,
+      "score": 9,
+      "scoreBy": "TMDB",
+      "networks": [],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/riSLmvAcHbHPBXqXSDku9C4369C.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
         "rank": 21,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 283645,
+      "title": "미친맛집: 미식가 친구의 맛집",
+      "originalTitle": "미친맛집: 미식가 친구의 맛집",
+      "type": "예능",
+      "rank": 22,
+      "popularity": 30.8722,
+      "genres": [
+        10764,
+        10767
+      ],
+      "overview": "한국과 일본을 대표하는 미식가 성시경과 마츠시게 유타카가 밥친구가 되어 서로의 추천 맛집을 공유한다.",
+      "firstAirDate": "2025-02-27",
+      "lastAirDate": "2026-11-05",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2026-12-31",
+      "runtime": null,
+      "episodes": 87,
+      "score": 6.2,
+      "scoreBy": "TMDB",
+      "networks": [
+        "Netflix"
+      ],
+      "creators": [],
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/99JldizwZEvXelt6p5igcKTm0pK.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 22,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1870,8 +1942,8 @@
       "title": "뮤직뱅크",
       "originalTitle": "뮤직뱅크",
       "type": "예능",
-      "rank": 22,
-      "popularity": 27.702,
+      "rank": 23,
+      "popularity": 27.3448,
       "genres": [
         10764
       ],
@@ -1898,8 +1970,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 22,
-        "observedAt": "2026-12-30"
+        "rank": 23,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1908,8 +1980,8 @@
       "title": "전현무계획",
       "originalTitle": "전현무계획",
       "type": "예능",
-      "rank": 23,
-      "popularity": 25.4845,
+      "rank": 24,
+      "popularity": 26.5955,
       "genres": [
         10767
       ],
@@ -1940,8 +2012,91 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 23,
-        "observedAt": "2026-12-30"
+        "rank": 24,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 262400,
+      "title": "이혼숙려캠프",
+      "originalTitle": "이혼숙려캠프",
+      "type": "예능",
+      "rank": 25,
+      "popularity": 21.6124,
+      "genres": [
+        10764
+      ],
+      "overview": "인생을 새로고침하기 위한 부부들의 이야기 <이혼숙려캠프> - 정규편성",
+      "firstAirDate": "2024-08-15",
+      "lastAirDate": "2026-11-26",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2027-01-07",
+      "runtime": 90,
+      "episodes": 110,
+      "score": 10,
+      "scoreBy": "TMDB",
+      "networks": [
+        "JTBC"
+      ],
+      "creators": [
+        "김민종"
+      ],
+      "providers": [
+        "Netflix",
+        "wavve",
+        "Watcha",
+        "Netflix Standard with Ads",
+        "TVING"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wuSVbPZcWSymdZTPu8I46R9blov.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 25,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 270746,
+      "title": "무쇠소녀단",
+      "originalTitle": "무쇠소녀단",
+      "type": "예능",
+      "rank": 26,
+      "popularity": 21.3295,
+      "genres": [
+        10764
+      ],
+      "overview": "2024년 9월  tvN에서 방영을 시작한 리얼리티쇼. 운동, 어디까지 해봤니? 우리는 끝까지 간다. 어디까지? 철인이 될 때까지. 이것은 진정한 무쇠적 사고. 수영 1.5km, 사이클 40km, 달리기 10km. 무려 세 가지 종목을 해내야만 하는 극한의 스포츠, 철인 3종에 도전하는 그녀들. 삼시 세끼? 삼시 운동. 열정은 이미 완주? 맏언니 진서연. 수영 선수 출신, 체육인 포스 철철. 이대로 에이스 등극? 유이. 극복해야 할 것 천지지만, 포기란 없다. 악바리 박주현. 휘슬만 울리면 180도 변신, 타고난 운동 천재. 철인아? 아니, 설인아. 그리고 본업인 운동선수 모드 돌입, 무쇠소녀단의 완주를 책임질 든든한 단장 김동현까지. 한계를 극복하고 철인으로 레벨 업, 무쇠소녀단의 피, 땀, 눈물이 담긴 철인 3종 도전기. 과연 무쇠소녀단은 무사히 완주할 수 있을까?",
+      "firstAirDate": "2024-09-07",
+      "lastAirDate": "2026-12-24",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2026-12-31",
+      "runtime": null,
+      "episodes": 33,
+      "score": 8.7,
+      "scoreBy": "TMDB",
+      "networks": [
+        "tvN"
+      ],
+      "creators": [
+        "방글이"
+      ],
+      "providers": [
+        "wavve",
+        "TVING"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/26DCkXEg4JnuAtesOrBvmsVGBAo.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 26,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -1950,8 +2105,8 @@
       "title": "미스터트롯",
       "originalTitle": "미스터트롯",
       "type": "예능",
-      "rank": 24,
-      "popularity": 22.7815,
+      "rank": 27,
+      "popularity": 20.4051,
       "genres": [
         10764
       ],
@@ -1981,131 +2136,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 24,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 262400,
-      "title": "이혼숙려캠프",
-      "originalTitle": "이혼숙려캠프",
-      "type": "예능",
-      "rank": 25,
-      "popularity": 21.1494,
-      "genres": [
-        10764
-      ],
-      "overview": "인생을 새로고침하기 위한 부부들의 이야기 <이혼숙려캠프> - 정규편성",
-      "firstAirDate": "2024-08-15",
-      "lastAirDate": "2026-11-26",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": 90,
-      "episodes": 110,
-      "score": 10,
-      "scoreBy": "TMDB",
-      "networks": [
-        "JTBC"
-      ],
-      "creators": [
-        "김민종"
-      ],
-      "providers": [
-        "Netflix",
-        "wavve",
-        "Watcha",
-        "Netflix Standard with Ads",
-        "TVING"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/wuSVbPZcWSymdZTPu8I46R9blov.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 25,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 207924,
-      "title": "나는 SOLO, 그 후 사랑은 계속된다",
-      "originalTitle": "나는 SOLO, 그 후 사랑은 계속된다",
-      "type": "예능",
-      "rank": 26,
-      "popularity": 19.568,
-      "genres": [
-        10764
-      ],
-      "overview": "<나는 SOLO> 출연자들의 사랑은 솔로 나라 밖에서도 계속된다! 솔로 탈출을 꿈꾸며 솔로 나라에 입성한 청춘 남녀의 그 후, 그들의 사랑 이야기를 담은 극사실주의 리얼리티 프로그램",
-      "firstAirDate": "2022-08-11",
-      "lastAirDate": "2026-10-22",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "2026-12-31",
-      "runtime": 45,
-      "episodes": 188,
-      "score": 7.5,
-      "scoreBy": "TMDB",
-      "networks": [
-        "SBS Plus"
-      ],
-      "creators": [],
-      "providers": [
-        "Netflix",
-        "wavve",
-        "Watcha",
-        "Netflix Standard with Ads"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/9Qn4sQBubVbRnLI9zk8YyUHimcm.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 26,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 270746,
-      "title": "무쇠소녀단",
-      "originalTitle": "무쇠소녀단",
-      "type": "예능",
-      "rank": 27,
-      "popularity": 18.1587,
-      "genres": [
-        10764
-      ],
-      "overview": "2024년 9월  tvN에서 방영을 시작한 리얼리티쇼. 운동, 어디까지 해봤니? 우리는 끝까지 간다. 어디까지? 철인이 될 때까지. 이것은 진정한 무쇠적 사고. 수영 1.5km, 사이클 40km, 달리기 10km. 무려 세 가지 종목을 해내야만 하는 극한의 스포츠, 철인 3종에 도전하는 그녀들. 삼시 세끼? 삼시 운동. 열정은 이미 완주? 맏언니 진서연. 수영 선수 출신, 체육인 포스 철철. 이대로 에이스 등극? 유이. 극복해야 할 것 천지지만, 포기란 없다. 악바리 박주현. 휘슬만 울리면 180도 변신, 타고난 운동 천재. 철인아? 아니, 설인아. 그리고 본업인 운동선수 모드 돌입, 무쇠소녀단의 완주를 책임질 든든한 단장 김동현까지. 한계를 극복하고 철인으로 레벨 업, 무쇠소녀단의 피, 땀, 눈물이 담긴 철인 3종 도전기. 과연 무쇠소녀단은 무사히 완주할 수 있을까?",
-      "firstAirDate": "2024-09-07",
-      "lastAirDate": "2026-12-24",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "2026-12-31",
-      "runtime": null,
-      "episodes": 33,
-      "score": 9,
-      "scoreBy": "TMDB",
-      "networks": [
-        "tvN"
-      ],
-      "creators": [
-        "방글이"
-      ],
-      "providers": [
-        "wavve",
-        "TVING"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/26DCkXEg4JnuAtesOrBvmsVGBAo.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
         "rank": 27,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2115,7 +2147,7 @@
       "originalTitle": "연애남매",
       "type": "예능",
       "rank": 28,
-      "popularity": 16.9848,
+      "popularity": 18.8611,
       "genres": [
         10764
       ],
@@ -2146,78 +2178,43 @@
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 28,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
     {
-      "tmdbId": 298101,
-      "title": "살롱드립",
-      "originalTitle": "살롱드립",
+      "tmdbId": 240247,
+      "title": "워크돌",
+      "originalTitle": "워크돌",
       "type": "예능",
       "rank": 29,
-      "popularity": 16.2501,
+      "popularity": 16.7275,
       "genres": [
         10764,
-        10767
+        35
       ],
       "overview": "",
-      "firstAirDate": "2023-03-23",
-      "lastAirDate": "2026-10-20",
+      "firstAirDate": "2023-05-25",
+      "lastAirDate": "2026-12-09",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "",
-      "runtime": null,
-      "episodes": 170,
-      "score": 4.5,
+      "runtime": 15,
+      "episodes": 122,
+      "score": 9.5,
       "scoreBy": "TMDB",
       "networks": [
         "YouTube"
       ],
       "creators": [],
       "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/VJu1NBtzFjhllXtpLhjJH3PtV8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ji9KKycDoG9EjPRJjxe04pKjvJ5.jpg",
       "posterCredit": "TMDB",
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 29,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 195488,
-      "title": "리무진서비스",
-      "originalTitle": "리무진서비스",
-      "type": "예능",
-      "rank": 30,
-      "popularity": 16.1984,
-      "genres": [
-        10767
-      ],
-      "overview": "",
-      "firstAirDate": "2022-02-22",
-      "lastAirDate": "2026-10-22",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 238,
-      "score": 8.5,
-      "scoreBy": "TMDB",
-      "networks": [
-        "KBS2"
-      ],
-      "creators": [],
-      "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/ofABMllzstkOtrEy8LOX51kYkY3.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 30,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2226,8 +2223,8 @@
       "title": "남겨서 뭐하게",
       "originalTitle": "남겨서 뭐하게",
       "type": "예능",
-      "rank": 31,
-      "popularity": 15.8253,
+      "rank": 30,
+      "popularity": 16.4304,
       "genres": [
         10764
       ],
@@ -2254,8 +2251,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 31,
-        "observedAt": "2026-12-30"
+        "rank": 30,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2264,8 +2261,8 @@
       "title": "비서진",
       "originalTitle": "비서진",
       "type": "예능",
-      "rank": 32,
-      "popularity": 15.5988,
+      "rank": 31,
+      "popularity": 15.9448,
       "genres": [
         10764,
         35,
@@ -2294,44 +2291,119 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 32,
-        "observedAt": "2026-12-30"
+        "rank": 31,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
     {
-      "tmdbId": 240247,
-      "title": "워크돌",
-      "originalTitle": "워크돌",
+      "tmdbId": 298101,
+      "title": "살롱드립",
+      "originalTitle": "살롱드립",
       "type": "예능",
-      "rank": 33,
-      "popularity": 15.5235,
+      "rank": 32,
+      "popularity": 15.2831,
       "genres": [
         10764,
-        35
+        10767
       ],
       "overview": "",
-      "firstAirDate": "2023-05-25",
-      "lastAirDate": "2026-12-09",
+      "firstAirDate": "2023-03-23",
+      "lastAirDate": "2026-10-20",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "",
-      "runtime": 15,
-      "episodes": 122,
-      "score": 9.5,
+      "runtime": null,
+      "episodes": 170,
+      "score": 4.5,
       "scoreBy": "TMDB",
       "networks": [
         "YouTube"
       ],
       "creators": [],
       "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/ji9KKycDoG9EjPRJjxe04pKjvJ5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/VJu1NBtzFjhllXtpLhjJH3PtV8.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 32,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 195488,
+      "title": "리무진서비스",
+      "originalTitle": "리무진서비스",
+      "type": "예능",
+      "rank": 33,
+      "popularity": 14.0128,
+      "genres": [
+        10767
+      ],
+      "overview": "",
+      "firstAirDate": "2022-02-22",
+      "lastAirDate": "2026-10-22",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "",
+      "runtime": null,
+      "episodes": 238,
+      "score": 8.5,
+      "scoreBy": "TMDB",
+      "networks": [
+        "KBS2"
+      ],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/ofABMllzstkOtrEy8LOX51kYkY3.jpg",
       "posterCredit": "TMDB",
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
         "rank": 33,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 207924,
+      "title": "나는 SOLO, 그 후 사랑은 계속된다",
+      "originalTitle": "나는 SOLO, 그 후 사랑은 계속된다",
+      "type": "예능",
+      "rank": 34,
+      "popularity": 13.1308,
+      "genres": [
+        10764
+      ],
+      "overview": "<나는 SOLO> 출연자들의 사랑은 솔로 나라 밖에서도 계속된다! 솔로 탈출을 꿈꾸며 솔로 나라에 입성한 청춘 남녀의 그 후, 그들의 사랑 이야기를 담은 극사실주의 리얼리티 프로그램",
+      "firstAirDate": "2022-08-11",
+      "lastAirDate": "2026-10-22",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2026-12-31",
+      "runtime": 45,
+      "episodes": 188,
+      "score": 7.5,
+      "scoreBy": "TMDB",
+      "networks": [
+        "SBS Plus"
+      ],
+      "creators": [],
+      "providers": [
+        "Netflix",
+        "wavve",
+        "Watcha",
+        "Netflix Standard with Ads"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/9Qn4sQBubVbRnLI9zk8YyUHimcm.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 34,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2340,8 +2412,8 @@
       "title": "대탈출: 도시괴담",
       "originalTitle": "대탈출: 도시괴담",
       "type": "예능",
-      "rank": 34,
-      "popularity": 13.9367,
+      "rank": 35,
+      "popularity": 12.8588,
       "genres": [
         10759,
         10764
@@ -2351,7 +2423,7 @@
       "lastAirDate": "2026-12-23",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-30",
+      "nextAirDate": "",
       "runtime": null,
       "episodes": 10,
       "score": null,
@@ -2368,8 +2440,43 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 34,
-        "observedAt": "2026-12-30"
+        "rank": 35,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 96054,
+      "title": "KBS 연기대상",
+      "originalTitle": "KBS 연기대상",
+      "type": "예능",
+      "rank": 36,
+      "popularity": 12.3117,
+      "genres": [
+        10764
+      ],
+      "overview": "KBS 연기대상은 한 해 동안 KBS 드라마에서 연기를 한 연기자를 그 대상으로 하여 1987년부터 시작하여 매년 12월 31일 밤에 생방송으로 진행하는 시상식 프로그램이다.",
+      "firstAirDate": "1987-12-31",
+      "lastAirDate": "2022-12-31",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2026-12-31",
+      "runtime": null,
+      "episodes": 28,
+      "score": 8,
+      "scoreBy": "TMDB",
+      "networks": [
+        "KBS2"
+      ],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/zgtYqwcyA4XW5vGI4HofZZrqJun.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 36,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2378,8 +2485,8 @@
       "title": "파이널 테이블",
       "originalTitle": "파이널 테이블",
       "type": "예능",
-      "rank": 35,
-      "popularity": 11.039,
+      "rank": 37,
+      "popularity": 11.4006,
       "genres": [
         18
       ],
@@ -2391,7 +2498,7 @@
       "nextAirDate": "",
       "runtime": null,
       "episodes": 12,
-      "score": 8,
+      "score": 7.9,
       "scoreBy": "TMDB",
       "networks": [
         "JTBC"
@@ -2405,49 +2512,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 35,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 129236,
-      "title": "나는 SOLO",
-      "originalTitle": "나는 SOLO",
-      "type": "예능",
-      "rank": 36,
-      "popularity": 10.5996,
-      "genres": [
-        10764
-      ],
-      "overview": "나가자~! 커플로!!! 눈물 없이 볼 수 없는 청춘남녀들의 달콤살벌한 로맨스가 시작된다!결혼을 간절히 원하는 솔로 남녀들이 모여 사랑을 찾기 위해 고군분투하는 극사실주의 솔로탈출 대서사시!'SOLO'인 자는 누구나 출연 자격이 있다! 능력, 매력 캐릭터 장착자 일반인 출연자들이 사랑 앞에 더욱 솔직해진 복잡 미묘한 사랑이야기가 온몸의 연애세포를 깨어나게 만든다",
-      "firstAirDate": "2021-07-14",
-      "lastAirDate": "2026-10-28",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 277,
-      "score": 7,
-      "scoreBy": "TMDB",
-      "networks": [
-        "SBS Plus",
-        "ENA"
-      ],
-      "creators": [],
-      "providers": [
-        "Netflix",
-        "wavve",
-        "Watcha",
-        "Netflix Standard with Ads"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/ee5oS2TMiImM4m1rYTn1GpnCLTZ.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 36,
-        "observedAt": "2026-12-30"
+        "rank": 37,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2456,8 +2522,8 @@
       "title": "보검 매직컬",
       "originalTitle": "보검 매직컬",
       "type": "예능",
-      "rank": 37,
-      "popularity": 9.719,
+      "rank": 38,
+      "popularity": 11.168,
       "genres": [
         10764
       ],
@@ -2488,8 +2554,49 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 37,
-        "observedAt": "2026-12-30"
+        "rank": 38,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 129236,
+      "title": "나는 SOLO",
+      "originalTitle": "나는 SOLO",
+      "type": "예능",
+      "rank": 39,
+      "popularity": 9.7912,
+      "genres": [
+        10764
+      ],
+      "overview": "나가자~! 커플로!!! 눈물 없이 볼 수 없는 청춘남녀들의 달콤살벌한 로맨스가 시작된다!결혼을 간절히 원하는 솔로 남녀들이 모여 사랑을 찾기 위해 고군분투하는 극사실주의 솔로탈출 대서사시!'SOLO'인 자는 누구나 출연 자격이 있다! 능력, 매력 캐릭터 장착자 일반인 출연자들이 사랑 앞에 더욱 솔직해진 복잡 미묘한 사랑이야기가 온몸의 연애세포를 깨어나게 만든다",
+      "firstAirDate": "2021-07-14",
+      "lastAirDate": "2026-10-28",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "",
+      "runtime": null,
+      "episodes": 277,
+      "score": 7,
+      "scoreBy": "TMDB",
+      "networks": [
+        "SBS Plus",
+        "ENA"
+      ],
+      "creators": [],
+      "providers": [
+        "Netflix",
+        "wavve",
+        "Watcha",
+        "Netflix Standard with Ads"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ee5oS2TMiImM4m1rYTn1GpnCLTZ.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 39,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2498,8 +2605,8 @@
       "title": "내 새끼의 연애",
       "originalTitle": "내 새끼의 연애",
       "type": "예능",
-      "rank": 38,
-      "popularity": 9.0069,
+      "rank": 40,
+      "popularity": 9.6286,
       "genres": [
         10764
       ],
@@ -2508,7 +2615,7 @@
       "lastAirDate": "2026-11-18",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "2026-12-30",
+      "nextAirDate": "2027-01-06",
       "runtime": null,
       "episodes": 28,
       "score": 8,
@@ -2526,8 +2633,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 38,
-        "observedAt": "2026-12-30"
+        "rank": 40,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2536,8 +2643,8 @@
       "title": "전과자",
       "originalTitle": "전과자",
       "type": "예능",
-      "rank": 39,
-      "popularity": 8.6476,
+      "rank": 41,
+      "popularity": 8.2754,
       "genres": [
         10767,
         10764
@@ -2547,7 +2654,7 @@
       "lastAirDate": "2026-10-22",
       "status": "Returning Series",
       "inProduction": true,
-      "nextAirDate": "",
+      "nextAirDate": "2026-12-31",
       "runtime": null,
       "episodes": 202,
       "score": 10,
@@ -2564,46 +2671,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 39,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 76084,
-      "title": "SBS 연예대상",
-      "originalTitle": "SBS 연예대상",
-      "type": "예능",
-      "rank": 40,
-      "popularity": 8.2883,
-      "genres": [
-        10764
-      ],
-      "overview": "마지막 밤! SBS 예능의 마법같은 순간이 펼쳐진다 누군가에게는 설렘을 느끼게 하는 마법! 어떤 이에게는 웃음과 활력을 되찾아줄 마법! SBS 예능인들과 함께하는 대축제!! <연예대상>으로 여러분들을 초대합니다!",
-      "firstAirDate": "2007-12-28",
-      "lastAirDate": "2025-01-29",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "2026-12-30",
-      "runtime": 120,
-      "episodes": 27,
-      "score": 6.5,
-      "scoreBy": "TMDB",
-      "networks": [
-        "SBS"
-      ],
-      "creators": [],
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/66fnXEiAIcoQ0LlJk7hlMJlXK9h.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 40,
-        "observedAt": "2026-12-30"
+        "rank": 41,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2612,8 +2681,8 @@
       "title": "저스트 메이크업",
       "originalTitle": "저스트 메이크업",
       "type": "예능",
-      "rank": 41,
-      "popularity": 6.961,
+      "rank": 42,
+      "popularity": 8.026,
       "genres": [
         10764
       ],
@@ -2637,8 +2706,43 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 41,
-        "observedAt": "2026-12-30"
+        "rank": 42,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 345795,
+      "title": "우리 지금 떠나Na",
+      "originalTitle": "우리 지금 떠나Na",
+      "type": "예능",
+      "rank": 43,
+      "popularity": 6.7252,
+      "genres": [
+        10764
+      ],
+      "overview": "",
+      "firstAirDate": "2026-12-04",
+      "lastAirDate": "2026-12-18",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "",
+      "runtime": null,
+      "episodes": 3,
+      "score": null,
+      "scoreBy": "TMDB",
+      "networks": [
+        "YouTube"
+      ],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/5EJKQ9ZJhFXJZsezzYqbOKnpCjU.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 43,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2647,8 +2751,8 @@
       "title": "홍.건.데",
       "originalTitle": "홍.건.데",
       "type": "예능",
-      "rank": 42,
-      "popularity": 6.8547,
+      "rank": 44,
+      "popularity": 6.4735,
       "genres": [
         10764
       ],
@@ -2672,45 +2776,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 42,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 331336,
-      "title": "무엇이든 해줄지니 - 비서진",
-      "originalTitle": "무엇이든 해줄지니 - 비서진",
-      "type": "예능",
-      "rank": 43,
-      "popularity": 6.1301,
-      "genres": [
-        10764,
-        35,
-        10767
-      ],
-      "overview": "전편 \"내겐 너무 까칠한 매니저 - 비서진\"의 폭발적인 인기에 힘입어, 이서진과 김광규 콤비가 완전히 업그레이드된 콘셉트의 스핀오프 예능으로 돌아왔다! <무엇이든 해줄지니 - 비서진>에서 두 사람은 단순한 일회성 매니저를 넘어, 대한민국 탑스타들의 일상을 구원할 진짜 '램프의 요정 지니' 비서로 변신한다. 이제는 단순한 공식 스케줄 관리를 넘어 스타들의 사적인 고민, 숨겨진 두려움, 그리고 초밀착 일상 수발까지 한계 없는 올케어 서비스를 선보인다. 대형 음악 페스티벌에서의 상상 초월 미션부터 숨 막히는 복권 긁기 순간까지, 연예계 절친들의 리얼한 티격태격 케미와 한층 더 커진 스케일로 시청자들에게 압도적인 웃음과 도파민을 선사할 예정이다.",
-      "firstAirDate": "2026-08-28",
-      "lastAirDate": "2026-11-27",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 16,
-      "score": 9,
-      "scoreBy": "TMDB",
-      "networks": [
-        "SBS"
-      ],
-      "creators": [],
-      "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/upCwVnTr8vrdMGuMfkv4pfVidHn.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 43,
-        "observedAt": "2026-12-30"
+        "rank": 44,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2719,8 +2786,8 @@
       "title": "유재석 캠프",
       "originalTitle": "유재석 캠프",
       "type": "예능",
-      "rank": 44,
-      "popularity": 5.1235,
+      "rank": 45,
+      "popularity": 5.7794,
       "genres": [
         10764,
         35
@@ -2752,8 +2819,46 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 44,
-        "observedAt": "2026-12-30"
+        "rank": 45,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 76065,
+      "title": "SBS 연기대상",
+      "originalTitle": "SBS 연기대상",
+      "type": "예능",
+      "rank": 46,
+      "popularity": 5.7319,
+      "genres": [
+        10764
+      ],
+      "overview": "올 한 해 많은 사랑을 받은 드라마 속 주인공들을 다시 만날 수 있는 SBS 연기대상",
+      "firstAirDate": "1992-12-31",
+      "lastAirDate": "2025-12-31",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2026-12-31",
+      "runtime": null,
+      "episodes": 29,
+      "score": 9,
+      "scoreBy": "TMDB",
+      "networks": [
+        "SBS"
+      ],
+      "creators": [],
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6XF7VSrTxhrMjycxWnGN2WgaTKU.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 46,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2762,8 +2867,8 @@
       "title": "TOMORROW X TOGETHER OFFICIAL",
       "originalTitle": "TOMORROW X TOGETHER OFFICIAL",
       "type": "예능",
-      "rank": 45,
-      "popularity": 4.9121,
+      "rank": 47,
+      "popularity": 5.5597,
       "genres": [
         10764
       ],
@@ -2785,43 +2890,81 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 45,
-        "observedAt": "2026-12-30"
+        "rank": 47,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
     {
-      "tmdbId": 345795,
-      "title": "우리 지금 떠나Na",
-      "originalTitle": "우리 지금 떠나Na",
+      "tmdbId": 331336,
+      "title": "무엇이든 해줄지니 - 비서진",
+      "originalTitle": "무엇이든 해줄지니 - 비서진",
       "type": "예능",
-      "rank": 46,
-      "popularity": 4.8124,
+      "rank": 48,
+      "popularity": 5.3756,
       "genres": [
-        10764
+        10764,
+        35,
+        10767
       ],
-      "overview": "",
-      "firstAirDate": "2026-12-04",
-      "lastAirDate": "2026-12-18",
+      "overview": "전편 \"내겐 너무 까칠한 매니저 - 비서진\"의 폭발적인 인기에 힘입어, 이서진과 김광규 콤비가 완전히 업그레이드된 콘셉트의 스핀오프 예능으로 돌아왔다! <무엇이든 해줄지니 - 비서진>에서 두 사람은 단순한 일회성 매니저를 넘어, 대한민국 탑스타들의 일상을 구원할 진짜 '램프의 요정 지니' 비서로 변신한다. 이제는 단순한 공식 스케줄 관리를 넘어 스타들의 사적인 고민, 숨겨진 두려움, 그리고 초밀착 일상 수발까지 한계 없는 올케어 서비스를 선보인다. 대형 음악 페스티벌에서의 상상 초월 미션부터 숨 막히는 복권 긁기 순간까지, 연예계 절친들의 리얼한 티격태격 케미와 한층 더 커진 스케일로 시청자들에게 압도적인 웃음과 도파민을 선사할 예정이다.",
+      "firstAirDate": "2026-08-28",
+      "lastAirDate": "2026-11-27",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "",
       "runtime": null,
-      "episodes": 3,
-      "score": null,
+      "episodes": 16,
+      "score": 9,
       "scoreBy": "TMDB",
       "networks": [
-        "YouTube"
+        "SBS"
       ],
       "creators": [],
       "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/5EJKQ9ZJhFXJZsezzYqbOKnpCjU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/upCwVnTr8vrdMGuMfkv4pfVidHn.jpg",
       "posterCredit": "TMDB",
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 46,
-        "observedAt": "2026-12-30"
+        "rank": 48,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 336472,
+      "title": "IDOL'S TABLE",
+      "originalTitle": "IDOL'S TABLE",
+      "type": "예능",
+      "rank": 49,
+      "popularity": 4.5592,
+      "genres": [
+        10764,
+        10767
+      ],
+      "overview": "",
+      "firstAirDate": "2026-10-06",
+      "lastAirDate": "2026-12-15",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "",
+      "runtime": null,
+      "episodes": 24,
+      "score": null,
+      "scoreBy": "TMDB",
+      "networks": [
+        "Mnet Plus"
+      ],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/fhm89sEMV0LeUYboYo8HYnruquJ.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 49,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2830,8 +2973,8 @@
       "title": "런 투게더",
       "originalTitle": "런 투게더",
       "type": "예능",
-      "rank": 47,
-      "popularity": 4.7938,
+      "rank": 50,
+      "popularity": 4.5348,
       "genres": [
         10764
       ],
@@ -2859,77 +3002,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 47,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 336472,
-      "title": "IDOL'S TABLE",
-      "originalTitle": "IDOL'S TABLE",
-      "type": "예능",
-      "rank": 48,
-      "popularity": 4.7598,
-      "genres": [
-        10764,
-        10767
-      ],
-      "overview": "",
-      "firstAirDate": "2026-10-06",
-      "lastAirDate": "2026-12-15",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 24,
-      "score": null,
-      "scoreBy": "TMDB",
-      "networks": [
-        "Mnet Plus"
-      ],
-      "creators": [],
-      "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/fhm89sEMV0LeUYboYo8HYnruquJ.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 48,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 328499,
-      "title": "투바투 Episode",
-      "originalTitle": "투바투 Episode",
-      "type": "예능",
-      "rank": 49,
-      "popularity": 4.4184,
-      "genres": [
-        10764
-      ],
-      "overview": "투바투 Episode",
-      "firstAirDate": "2019-03-05",
-      "lastAirDate": "2026-09-15",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 178,
-      "score": null,
-      "scoreBy": "TMDB",
-      "networks": [],
-      "creators": [],
-      "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/ldjk2m15RJQdzNgZ0DVaqwcPTik.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 49,
-        "observedAt": "2026-12-30"
+        "rank": 50,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2938,8 +3012,8 @@
       "title": "연애기숙학교 돌싱N모솔",
       "originalTitle": "연애기숙학교 돌싱N모솔",
       "type": "예능",
-      "rank": 50,
-      "popularity": 4.1906,
+      "rank": 51,
+      "popularity": 4.0954,
       "genres": [
         10764
       ],
@@ -2970,8 +3044,76 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 50,
-        "observedAt": "2026-12-30"
+        "rank": 51,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 96038,
+      "title": "MBC 가요대제전",
+      "originalTitle": "MBC 가요대제전",
+      "type": "예능",
+      "rank": 52,
+      "popularity": 4.0721,
+      "genres": [
+        10764
+      ],
+      "overview": "MBC에서 진행하는 연말 가요대제전",
+      "firstAirDate": "2005-12-31",
+      "lastAirDate": "2025-12-31",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "2026-12-31",
+      "runtime": null,
+      "episodes": 22,
+      "score": 7,
+      "scoreBy": "TMDB",
+      "networks": [
+        "MBC"
+      ],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/rQcn4QK1cq8yKSZtW2RkRbQmwnO.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 52,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 328499,
+      "title": "투바투 Episode",
+      "originalTitle": "투바투 Episode",
+      "type": "예능",
+      "rank": 53,
+      "popularity": 3.7454,
+      "genres": [
+        10764
+      ],
+      "overview": "투바투 Episode",
+      "firstAirDate": "2019-03-05",
+      "lastAirDate": "2026-09-15",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "",
+      "runtime": null,
+      "episodes": 178,
+      "score": null,
+      "scoreBy": "TMDB",
+      "networks": [],
+      "creators": [],
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/ldjk2m15RJQdzNgZ0DVaqwcPTik.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 53,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -2980,8 +3122,8 @@
       "title": "EN-loG",
       "originalTitle": "EN-loG",
       "type": "예능",
-      "rank": 51,
-      "popularity": 4.0037,
+      "rank": 54,
+      "popularity": 3.5963,
       "genres": [
         10764
       ],
@@ -3003,8 +3145,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 51,
-        "observedAt": "2026-12-30"
+        "rank": 54,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -3013,8 +3155,8 @@
       "title": "그냥사람친구",
       "originalTitle": "그냥사람친구",
       "type": "예능",
-      "rank": 52,
-      "popularity": 3.6594,
+      "rank": 55,
+      "popularity": 3.491,
       "genres": [
         10764
       ],
@@ -3042,85 +3184,45 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 52,
-        "observedAt": "2026-12-30"
+        "rank": 55,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
     {
-      "tmdbId": 206509,
-      "title": "SBS 가요대전",
-      "originalTitle": "SBS 가요대전",
+      "tmdbId": 344838,
+      "title": "복면가왕: 황금마스크",
+      "originalTitle": "복면가왕: 황금마스크",
       "type": "예능",
-      "rank": 53,
-      "popularity": 3.4464,
+      "rank": 56,
+      "popularity": 3.3786,
       "genres": [
         10764
       ],
-      "overview": "SBS 예능본부에서 주최하는 연말 특집 가요 프로그램이다. 1992년부터 1995년까지는 SBS 스타상의 가수 부문으로 시상하였으며, 1996년부터 2006년까지 가요 시상식 체제를 거쳐 2007년부터 시상을 폐지하는 대신, 축제 형식으로 진행된다.",
-      "firstAirDate": "1996-12-29",
-      "lastAirDate": "2026-12-24",
+      "overview": "최후의 '황금마스크'를 차지하기 위해 모인 18인의 복면가수가 펼치는 초대형 음악 경연 프로그램",
+      "firstAirDate": "2026-12-06",
+      "lastAirDate": "2026-12-06",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "",
       "runtime": null,
-      "episodes": 81,
+      "episodes": 1,
       "score": null,
       "scoreBy": "TMDB",
       "networks": [
-        "SBS"
+        "MBC"
       ],
-      "creators": [],
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
+      "creators": [
+        "최행호"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/1MXEqRSqhj45QugqHJxAehle6HM.jpg",
+      "providers": [],
+      "poster": "https://image.tmdb.org/t/p/w500/nK5OKebAThsw9MGwKyYEf6wydUB.jpg",
       "posterCredit": "TMDB",
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 53,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 297561,
-      "title": "개와 늑대의 시간",
-      "originalTitle": "개와 늑대의 시간",
-      "type": "예능",
-      "rank": 54,
-      "popularity": 3.3776,
-      "genres": [
-        10764
-      ],
-      "overview": "당신이 모르는 불편한(?) 진실. 당신의 반려견은 수만 년 전, 늑대였다! 그런데 2025년. 다시 수만 년을 거슬러 ‘늑대’로 돌아갔다는 반려견들이 나타났다?! 물고, 뜯고, 맛보고 즐기며(?) 가족의 행복을 부수는 ‘우리 집 늑대’ 때문에 고민인 보호자들을 위해 ‘개 전문가’ 개통령 강형욱과 ‘사람 전문가’ 국민 MC 김성주가 뭉쳤다! 반려 가족의 일상을 밀착 관찰, 분석하고 개는 물론 반려인을 위한 맞춤형 솔루션까지 제공하는 견생X인생 개선 프로젝트! 당신의 반려견은 개일까, 늑대일까? 당신은 반려견에게 보호자일까, 주인일까?\n\n나와 반려견의 문제가 무엇인지 마주하고 고민하며 진짜 문제의 원인을 찾아가는 시간. '개'의 시선으로 보고 '인간'의 입장에서 듣는 극사실 밀착 관찰 & 행동 교정 솔루션. 문제견들의 늑대 탈출 프로젝트 ‘개와 늑대의 시간‘",
-      "firstAirDate": "2025-08-05",
-      "lastAirDate": "2026-11-25",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 56,
-      "score": null,
-      "scoreBy": "TMDB",
-      "networks": [
-        "Channel A"
-      ],
-      "creators": [],
-      "providers": [
-        "wavve",
-        "Watcha",
-        "TVING"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/xsG3v9Tc3qtiJLamawu7D8NCybH.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 54,
-        "observedAt": "2026-12-30"
+        "rank": 56,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -3129,8 +3231,8 @@
       "title": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
       "originalTitle": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
       "type": "예능",
-      "rank": 55,
-      "popularity": 3.3598,
+      "rank": 57,
+      "popularity": 3.3446,
       "genres": [
         10764
       ],
@@ -3158,83 +3260,85 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 55,
-        "observedAt": "2026-12-30"
+        "rank": 57,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
     {
-      "tmdbId": 85403,
-      "title": "MBC 연기대상",
-      "originalTitle": "MBC 연기대상",
+      "tmdbId": 297561,
+      "title": "개와 늑대의 시간",
+      "originalTitle": "개와 늑대의 시간",
       "type": "예능",
-      "rank": 56,
-      "popularity": 3.2076,
+      "rank": 58,
+      "popularity": 2.9397,
       "genres": [
         10764
       ],
-      "overview": "",
-      "firstAirDate": "1974-12-02",
-      "lastAirDate": "2025-12-30",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "2026-12-30",
-      "runtime": null,
-      "episodes": 26,
-      "score": 5.5,
-      "scoreBy": "TMDB",
-      "networks": [
-        "MBC"
-      ],
-      "creators": [],
-      "providers": [],
-      "poster": "https://image.tmdb.org/t/p/w500/gljzv2mnSDxLJf9fTTfn50wmQW.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 56,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 301798,
-      "title": "신인감독 김연경",
-      "originalTitle": "신인감독 김연경",
-      "type": "예능",
-      "rank": 57,
-      "popularity": 2.8894,
-      "genres": [
-        10764
-      ],
-      "overview": "2025년 9월 MBC에서 방영을 시작한 리얼리티쇼. 20년 차 베테랑 선수 김연경이 0년 차 신인감독이 되어 돌아왔다. 프로팀 방출 선수, 프로팀이 꿈인 실업팀 선수, 그리고 은퇴한 선수까지 배구계의 숨은 보석들을 찾아 김연경 감독이 직접 창단한 신생 배구단, 필승 원더독스의 최종 목표는 배구계 판도를 뒤흔들 프로팀 제8구단이 되는 것. 패배는 곧 팀 해체 위기, 진짜 구단주가 나타날 때까지 오직 승리로만 경쟁력을 증명해야 한다. 필승 원더독스는 Under에서 Wonder로 도약해 제8구단의 주인공이 될 수 있을까?",
-      "firstAirDate": "2025-09-28",
-      "lastAirDate": "2026-11-29",
+      "overview": "당신이 모르는 불편한(?) 진실. 당신의 반려견은 수만 년 전, 늑대였다! 그런데 2025년. 다시 수만 년을 거슬러 ‘늑대’로 돌아갔다는 반려견들이 나타났다?! 물고, 뜯고, 맛보고 즐기며(?) 가족의 행복을 부수는 ‘우리 집 늑대’ 때문에 고민인 보호자들을 위해 ‘개 전문가’ 개통령 강형욱과 ‘사람 전문가’ 국민 MC 김성주가 뭉쳤다! 반려 가족의 일상을 밀착 관찰, 분석하고 개는 물론 반려인을 위한 맞춤형 솔루션까지 제공하는 견생X인생 개선 프로젝트! 당신의 반려견은 개일까, 늑대일까? 당신은 반려견에게 보호자일까, 주인일까?\n\n나와 반려견의 문제가 무엇인지 마주하고 고민하며 진짜 문제의 원인을 찾아가는 시간. '개'의 시선으로 보고 '인간'의 입장에서 듣는 극사실 밀착 관찰 & 행동 교정 솔루션. 문제견들의 늑대 탈출 프로젝트 ‘개와 늑대의 시간‘",
+      "firstAirDate": "2025-08-05",
+      "lastAirDate": "2026-11-25",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "",
       "runtime": null,
-      "episodes": 21,
-      "score": 7.5,
+      "episodes": 56,
+      "score": null,
       "scoreBy": "TMDB",
       "networks": [
-        "MBC"
+        "Channel A"
       ],
       "creators": [],
       "providers": [
-        "Netflix",
         "wavve",
-        "Netflix Standard with Ads",
+        "Watcha",
         "TVING"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/7P4p3DlHi6PAYPBZ4V6EYqGrEto.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xsG3v9Tc3qtiJLamawu7D8NCybH.jpg",
       "posterCredit": "TMDB",
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 57,
-        "observedAt": "2026-12-30"
+        "rank": 58,
+        "observedAt": "2026-12-31"
+      },
+      "metadataSource": "TMDB"
+    },
+    {
+      "tmdbId": 206509,
+      "title": "SBS 가요대전",
+      "originalTitle": "SBS 가요대전",
+      "type": "예능",
+      "rank": 59,
+      "popularity": 2.8333,
+      "genres": [
+        10764
+      ],
+      "overview": "SBS 예능본부에서 주최하는 연말 특집 가요 프로그램이다. 1992년부터 1995년까지는 SBS 스타상의 가수 부문으로 시상하였으며, 1996년부터 2006년까지 가요 시상식 체제를 거쳐 2007년부터 시상을 폐지하는 대신, 축제 형식으로 진행된다.",
+      "firstAirDate": "1996-12-29",
+      "lastAirDate": "2026-12-24",
+      "status": "Returning Series",
+      "inProduction": true,
+      "nextAirDate": "",
+      "runtime": null,
+      "episodes": 81,
+      "score": null,
+      "scoreBy": "TMDB",
+      "networks": [
+        "SBS"
+      ],
+      "creators": [],
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/1MXEqRSqhj45QugqHJxAehle6HM.jpg",
+      "posterCredit": "TMDB",
+      "rankingSource": {
+        "provider": "TMDB",
+        "metric": "popularity",
+        "rank": 59,
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     },
@@ -3243,8 +3347,8 @@
       "title": "태권보이",
       "originalTitle": "태권보이",
       "type": "예능",
-      "rank": 58,
-      "popularity": 2.8869,
+      "rank": 60,
+      "popularity": 2.7823,
       "genres": [
         10764
       ],
@@ -3270,86 +3374,8 @@
       "rankingSource": {
         "provider": "TMDB",
         "metric": "popularity",
-        "rank": 58,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 340321,
-      "title": "스타일 워즈",
-      "originalTitle": "스타일 워즈",
-      "type": "예능",
-      "rank": 59,
-      "popularity": 2.7167,
-      "genres": [
-        10764
-      ],
-      "overview": "인간의 생존을 위한 필수 요소이자 나를 증명하는 가장 강력한 무기 ‘옷’. 옷에 미친 72인이 오직 ‘스타일’ 하나로 맞붙는다! 외모, 나이, 직업, 경력, 유명세가 통하지 않는 단 하나의 무대에서 가장 옷을 잘 입는 최후의 1인은 과연 누가 될 것인가? 입는 순간, 패션 생존 게임이 시작된다!",
-      "firstAirDate": "2026-11-11",
-      "lastAirDate": "2026-12-09",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 10,
-      "score": null,
-      "scoreBy": "TMDB",
-      "networks": [
-        "Disney+"
-      ],
-      "creators": [
-        "윤신혜"
-      ],
-      "providers": [
-        "Disney Plus"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/4TPb5YUlD957jPjVh3pSQMgeFnb.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
-        "rank": 59,
-        "observedAt": "2026-12-30"
-      },
-      "metadataSource": "TMDB"
-    },
-    {
-      "tmdbId": 238888,
-      "title": "성적을 부탁해 티처스",
-      "originalTitle": "성적을 부탁해 티처스",
-      "type": "예능",
-      "rank": 60,
-      "popularity": 2.6475,
-      "genres": [
-        10764,
-        10767
-      ],
-      "overview": "공부와 성적이 고민인 중•고등학생에게 대한민국 최고의 강사진이 직접 코칭해 성적을 올려주는 에듀 솔루션 버라이어티",
-      "firstAirDate": "2023-11-05",
-      "lastAirDate": "2026-10-16",
-      "status": "Returning Series",
-      "inProduction": true,
-      "nextAirDate": "",
-      "runtime": null,
-      "episodes": 47,
-      "score": 10,
-      "scoreBy": "TMDB",
-      "networks": [
-        "Channel A"
-      ],
-      "creators": [],
-      "providers": [
-        "Disney Plus",
-        "wavve"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/vmJcd2u690KwZFZq4SmF5JBIR7D.jpg",
-      "posterCredit": "TMDB",
-      "rankingSource": {
-        "provider": "TMDB",
-        "metric": "popularity",
         "rank": 60,
-        "observedAt": "2026-12-30"
+        "observedAt": "2026-12-31"
       },
       "metadataSource": "TMDB"
     }
