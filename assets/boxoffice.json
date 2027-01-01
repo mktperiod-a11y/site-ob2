@@ -2,8 +2,8 @@
   "note": "일별 박스오피스를 작품 단위로 누적한 목록입니다. 콘텐츠ZONE 의 영화·애니 탭에서 씁니다.",
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
-  "updatedAt": "2026-12-30",
-  "latestDt": "20261230",
+  "updatedAt": "2027-01-01",
+  "latestDt": "20261231",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 575614,
+      "audienceAcc": 586808,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261230",
-      "days": 29,
+      "lastSeenAt": "20261231",
+      "days": 30,
       "bestRank": 1,
       "rank": 5,
-      "audienceDay": 9146,
+      "audienceDay": 11191,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3371556,
+      "audienceAcc": 3377958,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261230",
-      "days": 93,
+      "lastSeenAt": "20261231",
+      "days": 94,
       "bestRank": 1,
-      "rank": 7,
-      "audienceDay": 4208,
+      "rank": 6,
+      "audienceDay": 6404,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,7 +103,7 @@
       "titleEn": "Avengers: Doomsday",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 4866592,
+      "audienceAcc": 4983821,
       "genres": [
         "액션",
         "어드벤처",
@@ -111,11 +111,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261230",
-      "days": 15,
+      "lastSeenAt": "20261231",
+      "days": 16,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 99804,
+      "audienceDay": 117148,
       "runtime": 149,
       "directors": [
         "안소니 루소",
@@ -152,17 +152,17 @@
       "titleEn": "Dune: Part Three",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 1332715,
+      "audienceAcc": 1404169,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261230",
-      "days": 15,
+      "lastSeenAt": "20261231",
+      "days": 16,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 59581,
+      "audienceDay": 71447,
       "runtime": 150,
       "directors": [
         "드니 빌뇌브"
@@ -193,22 +193,72 @@
       "showing": true
     },
     {
+      "movieCd": "20267725",
+      "title": "신병 더 무비: 군병원에 귀신이 산다",
+      "titleEn": "New Recruit: Haunted Military Hospital",
+      "titleOriginal": "",
+      "openedAt": "2026-12-30",
+      "audienceAcc": 95117,
+      "genres": [
+        "공포(호러)",
+        "코미디"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261221",
+      "lastSeenAt": "20261231",
+      "days": 3,
+      "bestRank": 3,
+      "rank": 3,
+      "audienceDay": 48503,
+      "runtime": 96,
+      "directors": [
+        "민진기"
+      ],
+      "cast": [
+        "김민호",
+        "류경수",
+        "유정연",
+        "남태우",
+        "김요한",
+        "이정현"
+      ],
+      "producers": [
+        "주식회사 스토리아일랜드",
+        "주식회사 케이티스튜디오지니"
+      ],
+      "distributors": [
+        "주식회사 케이티스튜디오지니"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20267725.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "예상치 못한 사고로 달콤한 휴식을 꿈꾸며 군병원에 입원한 신병즈. 하지만 그들을 기다린 건 천국이 아닌, 또 다른 지옥이었다. 밤마다 벌어지는 기괴한 사건들과 정체를 알 수 없는 의문의 환자까지 설명할 수 없는 사건들에 휘말린 신병즈는 군병원이 숨기고 있던 비밀을 마주하게 되는데...",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1691865,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": true
+    },
+    {
       "movieCd": "20240822",
       "title": "실연당한 사람들을 위한 일곱 시 조찬모임",
       "titleEn": "Seven O′Clock Breakfast Club for the Brokenhearted",
       "titleOriginal": "",
       "openedAt": "2026-12-30",
-      "audienceAcc": 64521,
+      "audienceAcc": 110660,
       "genres": [
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261222",
-      "lastSeenAt": "20261230",
-      "days": 5,
+      "lastSeenAt": "20261231",
+      "days": 6,
       "bestRank": 3,
-      "rank": 3,
-      "audienceDay": 50200,
+      "rank": 4,
+      "audienceDay": 46131,
       "runtime": 106,
       "directors": [
         "임선애"
@@ -247,17 +297,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 107632,
+      "audienceAcc": 111767,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261230",
-      "days": 21,
+      "lastSeenAt": "20261231",
+      "days": 22,
       "bestRank": 3,
       "rank": 8,
-      "audienceDay": 3584,
+      "audienceDay": 4135,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -282,72 +332,22 @@
       "showing": true
     },
     {
-      "movieCd": "20267725",
-      "title": "신병 더 무비: 군병원에 귀신이 산다",
-      "titleEn": "New Recruit: Haunted Military Hospital",
-      "titleOriginal": "",
-      "openedAt": "2026-12-30",
-      "audienceAcc": 46600,
-      "genres": [
-        "공포(호러)",
-        "코미디"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261221",
-      "lastSeenAt": "20261230",
-      "days": 2,
-      "bestRank": 4,
-      "rank": 4,
-      "audienceDay": 42628,
-      "runtime": 96,
-      "directors": [
-        "민진기"
-      ],
-      "cast": [
-        "김민호",
-        "류경수",
-        "유정연",
-        "남태우",
-        "김요한",
-        "이정현"
-      ],
-      "producers": [
-        "주식회사 스토리아일랜드",
-        "주식회사 케이티스튜디오지니"
-      ],
-      "distributors": [
-        "주식회사 케이티스튜디오지니"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20267725.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "예상치 못한 사고로 달콤한 휴식을 꿈꾸며 군병원에 입원한 신병즈. 하지만 그들을 기다린 건 천국이 아닌, 또 다른 지옥이었다. 밤마다 벌어지는 기괴한 사건들과 정체를 알 수 없는 의문의 환자까지 설명할 수 없는 사건들에 휘말린 신병즈는 군병원이 숨기고 있던 비밀을 마주하게 되는데...",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1691865,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
-      "showing": true
-    },
-    {
       "movieCd": "20264944",
       "title": "앵그리버드 3: 버드 아일랜드를 지켜라!",
       "titleEn": "The Angry Birds Movie 3",
       "titleOriginal": "",
       "openedAt": "2026-12-24",
-      "audienceAcc": 97340,
+      "audienceAcc": 102639,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261224",
-      "lastSeenAt": "20261230",
-      "days": 7,
+      "lastSeenAt": "20261231",
+      "days": 8,
       "bestRank": 4,
-      "rank": 6,
-      "audienceDay": 5127,
+      "rank": 7,
+      "audienceDay": 5297,
       "runtime": 97,
       "directors": [
         "존 라이스"
@@ -378,22 +378,72 @@
       "showing": true
     },
     {
+      "movieCd": "20030404",
+      "title": "러브 액츄얼리",
+      "titleEn": "Love Actually",
+      "titleOriginal": "Love Actually",
+      "openedAt": "2003-12-05",
+      "audienceAcc": 363062,
+      "genres": [
+        "멜로/로맨스",
+        "드라마",
+        "코미디"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261223",
+      "lastSeenAt": "20261231",
+      "days": 8,
+      "bestRank": 5,
+      "rank": 10,
+      "audienceDay": 1433,
+      "runtime": 130,
+      "directors": [
+        "리차드 커티스"
+      ],
+      "cast": [
+        "휴 그랜트",
+        "콜린 퍼스",
+        "알란 릭맨",
+        "엠마 톰슨",
+        "리암 니슨",
+        "로라 린니"
+      ],
+      "producers": [],
+      "distributors": [
+        "(주)콘텐츠판다",
+        "(주)제이앤씨미디어그룹",
+        "와이드 릴리즈(주)"
+      ],
+      "rating": "15세관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20030404.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "크리스마스를 앞둔 런던, 다우닝가에 둥지를 튼 총리는 식음료 담당자 나탈리에게 호감을 가지며, 작가 제이미는 파출부 오렐리아에게 매력을 느낀다. 대니얼은 아내를 잃은 슬픔에 빠져 있고, 양아들 샘은 미국에서 온 조안나에게 잘 보이려고 고민 중이며, 총리의 여동생 캐런은 남편의 부정을 눈치챈다. 새라는 동료 칼을 짝사랑하며, 친구 피터와 줄리엣의 결혼을 접하는 마크의 표정은 우울하다. 여기에 마약중독에서 빠져나온 록 가수 빌리 맥, 미국 여자들과 즐기기 위해 미국행을 결심하는 콜린 등이 뒤얽히며 사랑의 갖가지 모습이 펼쳐진다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 508,
+      "score": 7.1,
+      "scoreBy": "TMDB",
+      "voteCount": 7826,
+      "showing": true
+    },
+    {
       "movieCd": "20268588",
       "title": "파더랜드",
       "titleEn": "Fatherland",
       "titleOriginal": "",
       "openedAt": "2026-12-23",
-      "audienceAcc": 19397,
+      "audienceAcc": 21668,
       "genres": [
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261223",
-      "lastSeenAt": "20261230",
-      "days": 3,
+      "lastSeenAt": "20261231",
+      "days": 4,
       "bestRank": 8,
-      "rank": 10,
-      "audienceDay": 2318,
+      "rank": 9,
+      "audienceDay": 2271,
       "runtime": 82,
       "directors": [
         "파벨 파블리코프스키"
@@ -435,8 +485,8 @@
       "lastSeenAt": "20261230",
       "days": 1,
       "bestRank": 9,
-      "rank": 9,
-      "audienceDay": 2468,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 71,
       "directors": [
         "오시이 마모루"
@@ -452,15 +502,15 @@
       "rating": "12세이상관람가",
       "koficDetailFetched": true,
       "koficDetailVersion": 3,
-      "showing": true,
+      "poster": "assets/posters/20258714.webp",
+      "posterCredit": "TMDB",
       "synopsis": "“그 알에는 무엇이 들어있니?” 황량하고 신비로운 느낌이 감도는 세상, 잠에서 깨어난 어린 소녀가 알을 품고 있다. 화석이 되어버린 동물들의 뼈와 거대한 물고기 그림자가 넘실대는 폐허 사이에서 십자가를 든 한 소년이 나타난다. “알을 깨보지 않으면 안에 무엇이 들어 있는지 알 수가 없단다”",
       "synopsisCredit": "TMDB",
       "tmdbId": 15916,
       "score": 7.7,
       "scoreBy": "TMDB",
       "voteCount": 656,
-      "poster": "assets/posters/20258714.webp",
-      "posterCredit": "TMDB"
+      "showing": false
     },
     {
       "movieCd": "20247221",
@@ -510,56 +560,6 @@
       "score": 6,
       "scoreBy": "TMDB",
       "voteCount": 1,
-      "showing": false
-    },
-    {
-      "movieCd": "20030404",
-      "title": "러브 액츄얼리",
-      "titleEn": "Love Actually",
-      "titleOriginal": "Love Actually",
-      "openedAt": "2003-12-05",
-      "audienceAcc": 360448,
-      "genres": [
-        "멜로/로맨스",
-        "드라마",
-        "코미디"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261223",
-      "lastSeenAt": "20261229",
-      "days": 7,
-      "bestRank": 5,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 130,
-      "directors": [
-        "리차드 커티스"
-      ],
-      "cast": [
-        "휴 그랜트",
-        "콜린 퍼스",
-        "알란 릭맨",
-        "엠마 톰슨",
-        "리암 니슨",
-        "로라 린니"
-      ],
-      "producers": [],
-      "distributors": [
-        "(주)콘텐츠판다",
-        "(주)제이앤씨미디어그룹",
-        "와이드 릴리즈(주)"
-      ],
-      "rating": "15세관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20030404.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "크리스마스를 앞둔 런던, 다우닝가에 둥지를 튼 총리는 식음료 담당자 나탈리에게 호감을 가지며, 작가 제이미는 파출부 오렐리아에게 매력을 느낀다. 대니얼은 아내를 잃은 슬픔에 빠져 있고, 양아들 샘은 미국에서 온 조안나에게 잘 보이려고 고민 중이며, 총리의 여동생 캐런은 남편의 부정을 눈치챈다. 새라는 동료 칼을 짝사랑하며, 친구 피터와 줄리엣의 결혼을 접하는 마크의 표정은 우울하다. 여기에 마약중독에서 빠져나온 록 가수 빌리 맥, 미국 여자들과 즐기기 위해 미국행을 결심하는 콜린 등이 뒤얽히며 사랑의 갖가지 모습이 펼쳐진다.",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 508,
-      "score": 7.1,
-      "scoreBy": "TMDB",
-      "voteCount": 7826,
       "showing": false
     },
     {
