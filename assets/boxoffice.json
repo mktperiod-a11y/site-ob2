@@ -3,7 +3,7 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "sourceUrl": "https://www.kobis.or.kr/kobisopenapi/",
   "updatedAt": "2027-01-01",
-  "latestDt": "20261231",
+  "latestDt": "20270101",
   "keepDays": 45,
   "movies": [
     {
@@ -12,17 +12,17 @@
       "titleEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation",
       "titleOriginal": "映画クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
       "openedAt": "2026-12-03",
-      "audienceAcc": 586808,
+      "audienceAcc": 601726,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261128",
-      "lastSeenAt": "20261231",
-      "days": 30,
+      "lastSeenAt": "20270101",
+      "days": 31,
       "bestRank": 1,
-      "rank": 5,
-      "audienceDay": 11191,
+      "rank": 6,
+      "audienceDay": 14918,
       "runtime": 100,
       "directors": [
         "와타나베 마사키"
@@ -57,17 +57,17 @@
       "titleEn": "Chiikawa the Movie: The Secret of the Mermaid Island",
       "titleOriginal": "映画ちいかわ 人魚の島のひみつ",
       "openedAt": "2026-09-30",
-      "audienceAcc": 3377958,
+      "audienceAcc": 3390255,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20260919",
-      "lastSeenAt": "20261231",
-      "days": 94,
+      "lastSeenAt": "20270101",
+      "days": 95,
       "bestRank": 1,
-      "rank": 6,
-      "audienceDay": 6404,
+      "rank": 7,
+      "audienceDay": 12297,
       "runtime": 98,
       "directors": [
         "오이카와 케이"
@@ -103,7 +103,7 @@
       "titleEn": "Avengers: Doomsday",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 4983821,
+      "audienceAcc": 5143222,
       "genres": [
         "액션",
         "어드벤처",
@@ -111,11 +111,11 @@
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261231",
-      "days": 16,
+      "lastSeenAt": "20270101",
+      "days": 17,
       "bestRank": 1,
       "rank": 1,
-      "audienceDay": 117148,
+      "audienceDay": 159433,
       "runtime": 149,
       "directors": [
         "안소니 루소",
@@ -152,17 +152,17 @@
       "titleEn": "Dune: Part Three",
       "titleOriginal": "",
       "openedAt": "2026-12-16",
-      "audienceAcc": 1404169,
+      "audienceAcc": 1510129,
       "genres": [
         "액션"
       ],
       "type": "영화",
       "firstSeenAt": "20261216",
-      "lastSeenAt": "20261231",
-      "days": 16,
+      "lastSeenAt": "20270101",
+      "days": 17,
       "bestRank": 2,
       "rank": 2,
-      "audienceDay": 71447,
+      "audienceDay": 105966,
       "runtime": 150,
       "directors": [
         "드니 빌뇌브"
@@ -198,18 +198,18 @@
       "titleEn": "New Recruit: Haunted Military Hospital",
       "titleOriginal": "",
       "openedAt": "2026-12-30",
-      "audienceAcc": 95117,
+      "audienceAcc": 168305,
       "genres": [
         "공포(호러)",
         "코미디"
       ],
       "type": "영화",
       "firstSeenAt": "20261221",
-      "lastSeenAt": "20261231",
-      "days": 3,
+      "lastSeenAt": "20270101",
+      "days": 4,
       "bestRank": 3,
       "rank": 3,
-      "audienceDay": 48503,
+      "audienceDay": 73200,
       "runtime": 96,
       "directors": [
         "민진기"
@@ -248,17 +248,17 @@
       "titleEn": "Seven O′Clock Breakfast Club for the Brokenhearted",
       "titleOriginal": "",
       "openedAt": "2026-12-30",
-      "audienceAcc": 110660,
+      "audienceAcc": 157093,
       "genres": [
         "드라마"
       ],
       "type": "영화",
       "firstSeenAt": "20261222",
-      "lastSeenAt": "20261231",
-      "days": 6,
+      "lastSeenAt": "20270101",
+      "days": 7,
       "bestRank": 3,
       "rank": 4,
-      "audienceDay": 46131,
+      "audienceDay": 46439,
       "runtime": 106,
       "directors": [
         "임선애"
@@ -297,17 +297,17 @@
       "titleEn": "You Can See Everything",
       "titleOriginal": "",
       "openedAt": "2026-12-09",
-      "audienceAcc": 111767,
+      "audienceAcc": 117318,
       "genres": [
         "다큐멘터리"
       ],
       "type": "영화",
       "firstSeenAt": "20261209",
-      "lastSeenAt": "20261231",
-      "days": 22,
+      "lastSeenAt": "20270101",
+      "days": 23,
       "bestRank": 3,
-      "rank": 8,
-      "audienceDay": 4135,
+      "rank": 9,
+      "audienceDay": 5551,
       "runtime": 174,
       "directors": [
         "네이선 필더",
@@ -337,17 +337,17 @@
       "titleEn": "The Angry Birds Movie 3",
       "titleOriginal": "",
       "openedAt": "2026-12-24",
-      "audienceAcc": 102639,
+      "audienceAcc": 108807,
       "genres": [
         "애니메이션"
       ],
       "type": "영화",
       "firstSeenAt": "20261224",
-      "lastSeenAt": "20261231",
-      "days": 8,
+      "lastSeenAt": "20270101",
+      "days": 9,
       "bestRank": 4,
-      "rank": 7,
-      "audienceDay": 5297,
+      "rank": 8,
+      "audienceDay": 6168,
       "runtime": 97,
       "directors": [
         "존 라이스"
@@ -378,6 +378,95 @@
       "showing": true
     },
     {
+      "movieCd": "20268205",
+      "title": "뽀로로 극장판 하늘도시 대모험",
+      "titleEn": "Pororo Movie: Sky City Adventure",
+      "titleOriginal": "",
+      "openedAt": "2027-01-01",
+      "audienceAcc": 59312,
+      "genres": [
+        "애니메이션"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261225",
+      "lastSeenAt": "20270101",
+      "days": 4,
+      "bestRank": 5,
+      "rank": 5,
+      "audienceDay": 44562,
+      "runtime": 78,
+      "directors": [
+        "윤제완"
+      ],
+      "cast": [
+        "이선",
+        "김현지"
+      ],
+      "producers": [
+        "(주)오콘"
+      ],
+      "distributors": [
+        "(주)넥스트엔터테인먼트월드(NEW)"
+      ],
+      "rating": "전체관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20268205.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "슈퍼스타 콘서트를 마치고 우주선을 타고 집으로 돌아가던 뽀로로와 친구들은 우연한 사고로 AI 하늘도시 엘리시온에 불시착하고 만다! 엘리시온의 시장 칼디아는 에디의 발명품을 눈여겨보고 도시를 더 완벽하게 지킬 새로운 장치를 만들어 달라고 부탁한다. 에디의 발명이 완성을 앞둔 그때, 수수께끼의 천재 발명가 폭시가 나타나 하늘도시를 위협하기 시작한다. 게다가 알 수 없는 힘에 마음을 빼앗긴 친구들은 급기야 뽀로로를 기억하지 못하는데… 과연 뽀로로와 친구들은 소중한 마음을 되찾고 위기에 처한 하늘도시를 구할 수 있을까?",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1803870,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": true
+    },
+    {
+      "movieCd": "20250824",
+      "title": "고딩형사",
+      "titleEn": "Teen Cop",
+      "titleOriginal": "",
+      "openedAt": "2027-01-13",
+      "audienceAcc": 5555,
+      "genres": [
+        "코미디"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20270101",
+      "lastSeenAt": "20270101",
+      "days": 1,
+      "bestRank": 10,
+      "rank": 10,
+      "audienceDay": 3376,
+      "runtime": 106,
+      "directors": [
+        "양준호"
+      ],
+      "cast": [
+        "윤경호",
+        "김혜윤",
+        "이서환",
+        "유수빈"
+      ],
+      "producers": [
+        "(주)사나이픽처스",
+        "(주)바운드엔터테인먼트",
+        "(주)스토리루프탑"
+      ],
+      "distributors": [
+        "(주)넥스트엔터테인먼트월드(NEW)"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "showing": true,
+      "synopsis": "의문의 사건을 해결하기 위해 고등학교에 위장 잠입한 형사 희연. 동안 외모 때문에 억지로 고등학생 행세를 하는 것도 서러운데, 같은 반 아이들 사이에서는 유행에 뒤처져 낄 데 없는 신세가 된다. 한편, 같은 날 전학 온 진짜 고등학생 규진. 산전수전 다 겪은 외모 탓에 오히려 잠입형사로 오해 받기 시작하고 공부는 뒷전, 얼떨결에 위장 수사에 휘말려 희연과 한 팀이 된다. 공부가 가장 쉬운 형사, 수사가 제일 재밌는 고딩. 정반대의 처지가 된 두 사람 앞에 상상조차 못 한 거대한 사건이 펼쳐지는데!",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1603413,
+      "poster": "assets/posters/20250824.webp",
+      "posterCredit": "TMDB"
+    },
+    {
       "movieCd": "20030404",
       "title": "러브 액츄얼리",
       "titleEn": "Love Actually",
@@ -394,8 +483,8 @@
       "lastSeenAt": "20261231",
       "days": 8,
       "bestRank": 5,
-      "rank": 10,
-      "audienceDay": 1433,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 130,
       "directors": [
         "리차드 커티스"
@@ -425,7 +514,7 @@
       "score": 7.1,
       "scoreBy": "TMDB",
       "voteCount": 7826,
-      "showing": true
+      "showing": false
     },
     {
       "movieCd": "20268588",
@@ -442,8 +531,8 @@
       "lastSeenAt": "20261231",
       "days": 4,
       "bestRank": 8,
-      "rank": 9,
-      "audienceDay": 2271,
+      "rank": null,
+      "audienceDay": null,
       "runtime": 82,
       "directors": [
         "파벨 파블리코프스키"
@@ -468,7 +557,7 @@
       "score": 7,
       "scoreBy": "TMDB",
       "voteCount": 126,
-      "showing": true
+      "showing": false
     },
     {
       "movieCd": "20258714",
@@ -694,50 +783,6 @@
       "synopsis": "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”",
       "synopsisCredit": "TMDB",
       "tmdbId": 1791250,
-      "score": null,
-      "scoreBy": "",
-      "voteCount": null,
-      "showing": false
-    },
-    {
-      "movieCd": "20268205",
-      "title": "뽀로로 극장판 하늘도시 대모험",
-      "titleEn": "Pororo Movie: Sky City Adventure",
-      "titleOriginal": "",
-      "openedAt": "2027-01-01",
-      "audienceAcc": 14564,
-      "genres": [
-        "애니메이션"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261225",
-      "lastSeenAt": "20261227",
-      "days": 3,
-      "bestRank": 8,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 78,
-      "directors": [
-        "윤제완"
-      ],
-      "cast": [
-        "이선",
-        "김현지"
-      ],
-      "producers": [
-        "(주)오콘"
-      ],
-      "distributors": [
-        "(주)넥스트엔터테인먼트월드(NEW)"
-      ],
-      "rating": "전체관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20268205.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "슈퍼스타 콘서트를 마치고 우주선을 타고 집으로 돌아가던 뽀로로와 친구들은 우연한 사고로 AI 하늘도시 엘리시온에 불시착하고 만다! 엘리시온의 시장 칼디아는 에디의 발명품을 눈여겨보고 도시를 더 완벽하게 지킬 새로운 장치를 만들어 달라고 부탁한다. 에디의 발명이 완성을 앞둔 그때, 수수께끼의 천재 발명가 폭시가 나타나 하늘도시를 위협하기 시작한다. 게다가 알 수 없는 힘에 마음을 빼앗긴 친구들은 급기야 뽀로로를 기억하지 못하는데… 과연 뽀로로와 친구들은 소중한 마음을 되찾고 위기에 처한 하늘도시를 구할 수 있을까?",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 1803870,
       "score": null,
       "scoreBy": "",
       "voteCount": null,
@@ -2282,53 +2327,6 @@
       "score": null,
       "scoreBy": "",
       "voteCount": null,
-      "showing": false
-    },
-    {
-      "movieCd": "20266765",
-      "title": "와일드 호스 나인",
-      "titleEn": "Wild Horse Nine",
-      "titleOriginal": "",
-      "openedAt": "2026-11-04",
-      "audienceAcc": 41198,
-      "genres": [
-        "미스터리",
-        "범죄",
-        "스릴러"
-      ],
-      "type": "영화",
-      "firstSeenAt": "20261104",
-      "lastSeenAt": "20261116",
-      "days": 8,
-      "bestRank": 5,
-      "rank": null,
-      "audienceDay": null,
-      "runtime": 116,
-      "directors": [
-        "마틴 맥도나"
-      ],
-      "cast": [
-        "존 말코비치",
-        "샘 록웰",
-        "스티브 부세미",
-        "톰 웨이츠",
-        "파커 포시"
-      ],
-      "producers": [],
-      "distributors": [
-        "월트디즈니컴퍼니코리아 유한책임회사"
-      ],
-      "rating": "15세이상관람가",
-      "koficDetailFetched": true,
-      "koficDetailVersion": 3,
-      "poster": "assets/posters/20266765.webp",
-      "posterCredit": "TMDB",
-      "synopsis": "1973년 칠레 쿠데타를 앞두고 이스터섬으로 파견된 CIA 요원 ‘크리스’와 ‘리’가 임무를 수행하던 중 과거의 비밀과 정체불명의 음모에 휘말리게 되는 미스터리 첩보 스릴러",
-      "synopsisCredit": "TMDB",
-      "tmdbId": 891621,
-      "score": 8.8,
-      "scoreBy": "TMDB",
-      "voteCount": 20,
       "showing": false
     }
   ]

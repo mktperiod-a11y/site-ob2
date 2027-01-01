@@ -3,6 +3,53 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20266765",
+      "title": "와일드 호스 나인",
+      "titleEn": "Wild Horse Nine",
+      "titleOriginal": "",
+      "openedAt": "2026-11-04",
+      "audienceAcc": 41198,
+      "genres": [
+        "미스터리",
+        "범죄",
+        "스릴러"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261104",
+      "lastSeenAt": "20261116",
+      "days": 8,
+      "bestRank": 5,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 116,
+      "directors": [
+        "마틴 맥도나"
+      ],
+      "cast": [
+        "존 말코비치",
+        "샘 록웰",
+        "스티브 부세미",
+        "톰 웨이츠",
+        "파커 포시"
+      ],
+      "producers": [],
+      "distributors": [
+        "월트디즈니컴퍼니코리아 유한책임회사"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20266765.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "1973년 칠레 쿠데타를 앞두고 이스터섬으로 파견된 CIA 요원 ‘크리스’와 ‘리’가 임무를 수행하던 중 과거의 비밀과 정체불명의 음모에 휘말리게 되는 미스터리 첩보 스릴러",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 891621,
+      "score": 8.8,
+      "scoreBy": "TMDB",
+      "voteCount": 20,
+      "showing": false
+    },
+    {
       "movieCd": "20266589",
       "title": "프레셔",
       "titleEn": "Pressure",

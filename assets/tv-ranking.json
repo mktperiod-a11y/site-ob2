@@ -657,7 +657,9 @@
       ],
       "creators": [],
       "providers": [
-        "wavve"
+        "wavve",
+        "Watcha",
+        "TVING"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/faDUdylqBnxUnrrB0oyofPhubqw.jpg",
       "posterCredit": "TMDB",
@@ -2199,12 +2201,12 @@
       ],
       "overview": "",
       "firstAirDate": "2023-05-25",
-      "lastAirDate": "2026-12-09",
+      "lastAirDate": "2026-12-30",
       "status": "Returning Series",
       "inProduction": true,
       "nextAirDate": "",
       "runtime": 15,
-      "episodes": 122,
+      "episodes": 125,
       "score": 9.5,
       "scoreBy": "TMDB",
       "networks": [

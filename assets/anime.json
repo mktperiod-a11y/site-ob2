@@ -25,7 +25,7 @@
       ],
       "episodes": null,
       "score": 8.6,
-      "members": 781727,
+      "members": 781916,
       "studio": "Toei Animation",
       "season": "1999 fall",
       "poster": "assets/posters/anime-21.webp",
@@ -49,7 +49,7 @@
       ],
       "episodes": null,
       "score": 8.1,
-      "members": 82883,
+      "members": 82913,
       "studio": "TMS Entertainment",
       "season": "1996 winter",
       "poster": "assets/posters/anime-235.webp",
@@ -279,7 +279,7 @@
       ],
       "episodes": null,
       "score": 7.2,
-      "members": 9675,
+      "members": 9680,
       "studio": "A-1 Pictures",
       "season": "",
       "poster": "assets/posters/anime-36064.webp",
@@ -368,7 +368,7 @@
       ],
       "episodes": null,
       "score": 7.7,
-      "members": 8273,
+      "members": 8274,
       "studio": "Shin-Ei Animation",
       "season": "2005 spring",
       "poster": "assets/posters/anime-8687.webp",
@@ -446,24 +446,25 @@
       "malUrl": "https://myanimelist.net/anime/55809"
     },
     {
-      "malId": 47904,
-      "title": "HOLOLIVE ALTERNATIVE Teaser PVs",
-      "titleOriginal": "HOLOLIVE ALTERNATIVE Teaser PVs",
-      "synopsis": "Welcome to an alternative world.\n\nAnother possibility for hololive: hololive △lternative\n\nIncludes:\n\n1) 『ホロライブ・オルタナティブ』 ティザーPV（Fullver）/ [hololive Alternative] Teaser PV (full ver.), released May 21 2021.\n\n2) 『ホロライブ・オルタナティブ』 2ndティザーPV / [hololive Alternative] 2nd Teaser, released June 11, 2022.",
+      "malId": 63476,
+      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "titleOriginal": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "synopsis": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!\n\nWill Celine be able to find \"peaceful happiness\"?\n\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.",
       "synopsisBy": "AniList",
       "synopsisLang": "en",
       "genres": [
-        "판타지"
+        "판타지",
+        "로맨스"
       ],
       "episodes": null,
-      "score": 7.8,
-      "members": 5738,
-      "studio": "",
-      "season": "2021 spring",
-      "poster": "assets/posters/anime-47904.webp",
+      "score": null,
+      "members": 6497,
+      "studio": "Studio Lings",
+      "season": "2027 winter",
+      "poster": "assets/posters/anime-63476.webp",
       "posterCredit": "AniList",
       "scoreBy": "AniList",
-      "malUrl": "https://myanimelist.net/anime/47904"
+      "malUrl": "https://myanimelist.net/anime/63476"
     }
   ]
 }
