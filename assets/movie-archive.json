@@ -3,6 +3,144 @@
   "source": "영화진흥위원회 오픈API 일별 박스오피스",
   "movies": [
     {
+      "movieCd": "20265420",
+      "title": "스크루지: 크리스마스 캐럴",
+      "titleEn": "Ebenezer: A Christmas Carol",
+      "titleOriginal": "",
+      "openedAt": "2026-11-11",
+      "audienceAcc": 23553,
+      "genres": [
+        "드라마",
+        "판타지",
+        "스릴러"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261111",
+      "lastSeenAt": "20261117",
+      "days": 6,
+      "bestRank": 8,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 115,
+      "directors": [
+        "티 웨스트"
+      ],
+      "cast": [
+        "조니 뎁",
+        "이안 맥켈런",
+        "루퍼트 그린트",
+        "샘 클라플린",
+        "데이지 리들리"
+      ],
+      "producers": [],
+      "distributors": [
+        "롯데컬처웍스(주)롯데엔터테인먼트"
+      ],
+      "rating": "12세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20265420.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "거지도 구걸하지 않을 만큼 괴팍한 구두쇠 영감 스크루지. 모두가 즐거운 크리스마스조차 그에겐 시끌벅적하고 성가신 하루일 뿐이다. 그러던 크리스마스 이브, 그의 앞에 죽은 동업자의 유령이 나타나 지금처럼 살아간다면 끔찍한 운명을 맞이하게 될 것이라 경고하고, 이를 증명하기라도 하듯 곧이어 과거, 현재, 미래의 유령들이 차례로 스크루지를 찾아오며 그는 자신의 삶을 뒤바꿀 기묘한 모험을 하게 되는데…",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1567605,
+      "score": 8.3,
+      "scoreBy": "TMDB",
+      "voteCount": 6,
+      "showing": false
+    },
+    {
+      "movieCd": "20265410",
+      "title": "아더 마미",
+      "titleEn": "Other Mommy",
+      "titleOriginal": "",
+      "openedAt": "2026-11-18",
+      "audienceAcc": 3121,
+      "genres": [
+        "공포(호러)"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261117",
+      "lastSeenAt": "20261117",
+      "days": 1,
+      "bestRank": 8,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 92,
+      "directors": [
+        "롭 새비지"
+      ],
+      "cast": [
+        "제시카 차스테인",
+        "제이 듀플래스",
+        "아라벨라 올리비아 클락",
+        "디첸 라크맨",
+        "아리안 모아이드",
+        "카렌 알렌"
+      ],
+      "producers": [],
+      "distributors": [
+        "유니버설픽쳐스인터내셔널 코리아(유)"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20265410.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "여덟 살 소녀 벨라의 집은 겉보기엔 평온하지만, 일에 쫓겨 늘 집을 비우는 엄마 어슐라와 집안을 돌보는 아빠 러스 사이에는 말하지 못한 균열이 깊어져 간다. 부모의 다툼을 숨죽여 듣는 밤이 늘어갈 무렵, 벨라의 방 옷장 속에서 엄마와 똑같은 얼굴을 한 존재가 모습을 드러낸다. 벨라가 '아더 마미'라 부르게 된 그것은 자주 비어 있던 엄마의 자리를 대신하듯 아이의 곁을 맴돌며 끊임없이 속삭인다. \"네 마음속에 들어가도 될까?\" 벨라는 그때마다 고개를 젓지만 차마 그것을 쫓아내지는 못한다. 그리고 러스가 아내와 똑같이 생긴 낯선 침입자를 목격하면서, 옷장 속에 머물던 기척은 집 안 곳곳으로 번져가기 시작한다. 눈앞의 엄마가 진짜인지조차 분간할 수 없게 된 가족, 아이의 마음을 원하는 그것이 노리는 것은 과연 무엇일까.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1400837,
+      "score": 6.4,
+      "scoreBy": "TMDB",
+      "voteCount": 471,
+      "showing": false
+    },
+    {
+      "movieCd": "20255110",
+      "title": "호루몽",
+      "titleEn": "HOROOMON",
+      "titleOriginal": "",
+      "openedAt": "2026-11-11",
+      "audienceAcc": 11255,
+      "genres": [
+        "다큐멘터리"
+      ],
+      "type": "영화",
+      "firstSeenAt": "20261117",
+      "lastSeenAt": "20261117",
+      "days": 1,
+      "bestRank": 10,
+      "rank": null,
+      "audienceDay": null,
+      "runtime": 100,
+      "directors": [
+        "이일하"
+      ],
+      "cast": [
+        "신숙옥",
+        "케이코",
+        "이백란"
+      ],
+      "producers": [
+        "익스포스필름"
+      ],
+      "distributors": [
+        "(주)엣나인필름"
+      ],
+      "rating": "15세이상관람가",
+      "koficDetailFetched": true,
+      "koficDetailVersion": 3,
+      "poster": "assets/posters/20255110.webp",
+      "posterCredit": "TMDB",
+      "synopsis": "2017년, 일본의 지상파 방송이 쏘아 올린 가짜 뉴스 한 발. 재일 코리안 3세 신숙옥은 순식간에 나라의 적이 됐다. 제지공장으로 팔려 온 할머니, 어디에도 뿌리내리지 못한 채 떠돌았던 어머니. 그리고 버려진 내장 ‘호루몽’을 씹어 삼키며 살아낸 사람들. 100년의 시간이 켜켜이 쌓여, 마침내 한 사람의 목소리로 터진다. 얌전히 당해주지 않은 반격이 시작된다. 550만 엔 배상 판결. 방송은 결국 폐지됐다. 끝까지 물러서지 않은 한 사람이 마침내 세상을 뒤흔든 순간. 그러나 신숙옥의 싸움은 아직 끝나지 않았다.",
+      "synopsisCredit": "TMDB",
+      "tmdbId": 1453303,
+      "score": null,
+      "scoreBy": "",
+      "voteCount": null,
+      "showing": false
+    },
+    {
       "movieCd": "20266765",
       "title": "와일드 호스 나인",
       "titleEn": "Wild Horse Nine",
@@ -46,8 +184,7 @@
       "tmdbId": 891621,
       "score": 8.8,
       "scoreBy": "TMDB",
-      "voteCount": 20,
-      "showing": false
+      "voteCount": 20
     },
     {
       "movieCd": "20266589",
